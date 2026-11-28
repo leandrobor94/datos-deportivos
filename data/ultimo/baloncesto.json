@@ -9,7 +9,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-11-28T22:00Z",
    "inicio_colombia": "2026-11-28 17:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Capital One Arena",
    "serie_temporada": [
     "WSH leads series 2-0"
@@ -28,13 +28,7 @@
      "Izaiyah Nelson: Out (Ankle)",
      "Noah Penda: Out (Hamstring)"
     ],
-    "ultimos_5": [
-     "2026-11-17 @ BOS W 115-105",
-     "2026-11-19 vs PHI L 121-116",
-     "2026-11-21 @ BKN W 113-111",
-     "2026-11-23 @ WSH L 116-96",
-     "2026-11-25 vs DET L 104-86"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Franz Wagner",
@@ -552,19 +546,13 @@
      "Road: 4-6"
     ],
     "lesiones": [
-     "Anthony Davis: Day-To-Day (Illness)",
+     "Anthony Davis: Out (Illness)",
      "Tristan Vukcevic: Out (Hip)",
      "Reece Beekman: Out (Shoulder)",
      "Justin Champagnie: Out (Foot)",
      "Jamir Watkins: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-11-17 vs MEM L 136-120",
-     "2026-11-19 @ TOR W 103-99",
-     "2026-11-21 @ CHI W 98-94",
-     "2026-11-23 vs ORL W 116-96",
-     "2026-11-25 vs BOS L 131-116"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "AJ Dybantsa",
@@ -1901,7 +1889,7 @@
      {
       "jugador": "Grayson Allen",
       "posicion": "G",
-      "lesion": "Out",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -5362,5 +5350,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-11-28T21:17:51.521Z"
+ "generado_utc": "2026-11-28T22:14:50.669Z"
 }
