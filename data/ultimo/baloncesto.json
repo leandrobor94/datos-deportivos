@@ -22,8 +22,8 @@
      "Road: 6-4"
     ],
     "lesiones": [
+     "Anthony Black: Out (Back)",
      "Kevin Porter Jr.: Out (Not Injury Related)",
-     "Anthony Black: Day-To-Day (Back)",
      "Jonathan Isaac: Out (Knee)",
      "Izaiyah Nelson: Out (Ankle)",
      "Noah Penda: Out (Hamstring)"
@@ -141,7 +141,7 @@
      {
       "jugador": "Anthony Black",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -552,6 +552,7 @@
      "Road: 4-6"
     ],
     "lesiones": [
+     "Anthony Davis: Day-To-Day (Illness)",
      "Tristan Vukcevic: Out (Hip)",
      "Reece Beekman: Out (Shoulder)",
      "Justin Champagnie: Out (Foot)",
@@ -670,7 +671,7 @@
      {
       "jugador": "Anthony Davis",
       "posicion": "F",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2169,8 +2170,9 @@
      "Road: 3-6"
     ],
     "lesiones": [
-     "Tyrese Haliburton: Out (Hamstring)",
+     "Quenton Jackson: Out (Personal)",
      "T.J. McConnell: Out (Hamstring)",
+     "Tyrese Haliburton: Out (Hamstring)",
      "Ben Sheppard: Out (Knee)"
     ],
     "ultimos_5": [
@@ -2487,7 +2489,7 @@
      {
       "jugador": "Quenton Jackson",
       "posicion": "G",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3766,7 +3768,10 @@
      "Road: 1-9"
     ],
     "lesiones": [
-     "Kasparas Jakucionis: Day-To-Day (Ankle)"
+     "Kasparas Jakucionis: Out (Ankle)",
+     "Jaime Jaquez Jr.: Out (Ankle)",
+     "Tyler Herro: Out (Foot)",
+     "Kyle Kuzma: Out (Foot)"
     ],
     "ultimos_5": [
      "2026-11-20 vs POR L 124-114",
@@ -3779,7 +3784,7 @@
      {
       "jugador": "Tyler Herro",
       "posicion": "G",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3830,7 +3835,7 @@
      {
       "jugador": "Kyle Kuzma",
       "posicion": "F",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3881,7 +3886,7 @@
      {
       "jugador": "Jaime Jaquez Jr.",
       "posicion": "F",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4309,11 +4314,11 @@
      "Road: 8-1"
     ],
     "lesiones": [
+     "Dean Wade: Out (Hamstring)",
+     "Kentavious Caldwell-Pope: Day-To-Day (Hand)",
+     "Dominick Barlow: Out (Back)",
      "Joel Embiid: Out (Foot)",
-     "Dean Wade: Day-To-Day (Hamstring)",
-     "LeBron James: Out (Back)",
-     "Jaylen Brown: Out (Hamstring)",
-     "Ariel Hukporti: Out (Achilles)"
+     "LeBron James: Out (Back)"
     ],
     "ultimos_5": [
      "2026-11-19 @ ORL W 121-116",
@@ -4581,7 +4586,7 @@
      {
       "jugador": "Dean Wade",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4632,7 +4637,7 @@
      {
       "jugador": "Kentavious Caldwell-Pope",
       "posicion": "G",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4785,7 +4790,7 @@
      {
       "jugador": "Dominick Barlow",
       "posicion": "F",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 4,
@@ -5357,5 +5362,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-11-28T18:49:28.122Z"
+ "generado_utc": "2026-11-28T21:17:51.521Z"
 }
