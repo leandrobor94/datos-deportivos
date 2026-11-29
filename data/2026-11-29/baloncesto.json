@@ -1069,7 +1069,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-11-29T21:00Z",
    "inicio_colombia": "2026-11-29 16:00",
-   "estado": "In Progress",
+   "estado": "Halftime",
    "estadio": "FedExForum",
    "serie_temporada": [
     "Regular Season Series"
@@ -2081,7 +2081,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-11-29T21:00Z",
    "inicio_colombia": "2026-11-29 16:00",
-   "estado": "In Progress",
+   "estado": "Halftime",
    "estadio": "Frost Bank Center",
    "serie_temporada": [
     "Regular Season Series"
@@ -3136,7 +3136,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-11-29T22:00Z",
    "inicio_colombia": "2026-11-29 17:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Delta Center",
    "serie_temporada": [
     "PHX leads series 1-0"
@@ -3151,13 +3151,7 @@
     "lesiones": [
      "Mark Williams: Out (Shoulder)"
     ],
-    "ultimos_5": [
-     "2026-11-19 @ SAC W 128-107",
-     "2026-11-21 @ UTAH W 111-101",
-     "2026-11-24 @ NO W 123-119 OT",
-     "2026-11-26 @ HOU L 116-104",
-     "2026-11-28 vs DAL L 113-109"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Devin Booker",
@@ -3683,13 +3677,7 @@
      "Lauri Markkanen: Out (Hand)",
      "Jaren Jackson Jr.: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-11-19 @ LAL W 109-97",
-     "2026-11-21 vs PHX L 111-101",
-     "2026-11-23 vs DAL L 116-114",
-     "2026-11-24 @ LAL L 109-94",
-     "2026-11-28 vs DEN L 120-107"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Keyonte George",
@@ -4290,7 +4278,7 @@
      {
       "jugador": "Anthony Black",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -6843,7 +6831,6 @@
      "Road: 4-4"
     ],
     "lesiones": [
-     "Immanuel Quickley: Day-To-Day (Foot)",
      "Kawhi Leonard: Out (Knee)",
      "RJ Barrett: Out (Hamstring)"
     ],
@@ -6960,7 +6947,7 @@
      {
       "jugador": "Immanuel Quickley",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -7500,7 +7487,7 @@
      {
       "jugador": "Zion Williamson",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -7915,8 +7902,8 @@
      "Road: 8-4"
     ],
     "lesiones": [
+     "Robert Williams III: Day-To-Day (Illness)",
      "Chris Youngblood: Out (Heel)",
-     "Ja Morant: Out (Hamstring)",
      "Yang Hansen: Out (Ankle)",
      "Damian Lillard: Out (Calf)",
      "Vit Krejci: Out (Ankle)"
@@ -8389,7 +8376,7 @@
      {
       "jugador": "Robert Williams III",
       "posicion": "C",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -10590,5 +10577,5 @@
   "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog",
   "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog"
  ],
- "generado_utc": "2026-11-29T21:27:22.072Z"
+ "generado_utc": "2026-11-29T22:15:27.404Z"
 }
