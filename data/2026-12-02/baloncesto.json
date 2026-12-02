@@ -22,7 +22,7 @@
      "Road: 10-2"
     ],
     "lesiones": [
-     "Zach Edey: Out (Ankle)",
+     "Zach Edey: Day-To-Day (Ankle)",
      "Scotty Pippen Jr.: Out (Back)",
      "Cameron Boozer: Out (Ankle)",
      "Jerami Grant: Out (Calf)",
@@ -498,7 +498,7 @@
      {
       "jugador": "Zach Edey",
       "posicion": "C",
-      "lesion": "Out",
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4302,8 +4302,8 @@
      "Road: 5-4"
     ],
     "lesiones": [
-     "Josh Hart: Out (Calf)",
-     "Jordan Clarkson: Out (Foot)",
+     "Josh Hart: Day-To-Day (Calf)",
+     "Jordan Clarkson: Day-To-Day (Foot)",
      "Andre Drummond: Out (Concussion)"
     ],
     "ultimos_5": [
@@ -4521,7 +4521,7 @@
      {
       "jugador": "Josh Hart",
       "posicion": "G",
-      "lesion": "Out",
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4783,7 +4783,7 @@
      "Road: 1-9"
     ],
     "lesiones": [
-     "Kasparas Jakucionis: Out (Ankle)",
+     "Cormac Ryan: Day-To-Day (Ankle)",
      "Jaime Jaquez Jr.: Day-To-Day (Ankle)",
      "Myles Turner: Out (Knee)"
     ],
@@ -5002,7 +5002,7 @@
      {
       "jugador": "Cormac Ryan",
       "posicion": "G",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -5807,11 +5807,11 @@
      "Road: 3-7"
     ],
     "lesiones": [
+     "Malik Dia: Day-To-Day (Hip)",
      "Yves Missi: Day-To-Day (Knee)",
      "Bennedict Mathurin: Day-To-Day (Foot)",
      "Trey Murphy III: Day-To-Day (Knee)",
-     "Herbert Jones: Day-To-Day (Knee)",
-     "Julian Reese: Day-To-Day (Knee)"
+     "Herbert Jones: Day-To-Day (Knee)"
     ],
     "ultimos_5": [
      "2026-11-22 @ SA L 114-91",
@@ -7421,8 +7421,8 @@
      "Road: 4-7"
     ],
     "lesiones": [
-     "Tyrese Haliburton: Out (Rest)",
      "Johnny Furphy: Out (Knee)",
+     "Tyrese Haliburton: Out (Rest)",
      "Ben Sheppard: Out (Knee)"
     ],
     "ultimos_5": [
@@ -11173,7 +11173,7 @@
      "Road: 1-10"
     ],
     "lesiones": [
-     "Yanic Konan Niederhauser: Out (Toe)",
+     "Yanic Konan Niederhauser: Day-To-Day (Toe)",
      "Bradley Beal: Out (Knee)",
      "Jordan Miller: Out (Shoulder)"
     ],
@@ -11695,5 +11695,5 @@
   "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog",
   "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog"
  ],
- "generado_utc": "2026-12-02T13:14:56.074Z"
+ "generado_utc": "2026-12-02T16:03:17.440Z"
 }
