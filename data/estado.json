@@ -1,18 +1,18 @@
 {
  "futbol": {
   "fecha": "2026-12-02",
-  "generado_utc": "2026-12-02T08:46:50.583Z",
+  "generado_utc": "2026-12-02T11:58:30.593Z",
   "partidos": 0,
   "errores": 2,
   "primeros_errores": [
-   "calendario 401 https://www.fotmob.com/api/data/matches?date=20261202",
-   "calendario 401 https://www.fotmob.com/api/data/matches?date=20261203"
+   "calendario 401 https://www.fotmob.com/api/data/matches?date=20261203",
+   "calendario 401 https://www.fotmob.com/api/data/matches?date=20261202"
   ],
-  "segundos": 10
+  "segundos": 13
  },
  "beisbol": {
   "fecha": "2026-12-02",
-  "generado_utc": "2026-12-02T08:46:50.834Z",
+  "generado_utc": "2026-12-02T11:58:30.788Z",
   "partidos": 0,
   "errores": 0,
   "primeros_errores": [],
@@ -20,13 +20,13 @@
  },
  "baloncesto": {
   "fecha": "2026-12-02",
-  "generado_utc": "2026-12-02T08:47:06.293Z",
+  "generado_utc": "2026-12-02T11:58:43.352Z",
   "partidos": 11,
   "errores": 2,
   "primeros_errores": [
    "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog",
    "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog"
   ],
-  "segundos": 15
+  "segundos": 13
  }
 }
