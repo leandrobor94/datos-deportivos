@@ -1616,11 +1616,11 @@
      "Road: 8-4"
     ],
     "lesiones": [
+     "Jrue Holiday: Out (Shoulder)",
      "Yang Hansen: Out (Ankle)",
-     "Robert Williams III: Out (Illness)",
-     "Jrue Holiday: Day-To-Day (Shoulder)",
      "Damian Lillard: Out (Calf)",
-     "Vit Krejci: Out (Ankle)"
+     "Vit Krejci: Out (Ankle)",
+     "Shaedon Sharpe: Out (Knee)"
     ],
     "ultimos_5": [
      "2026-11-26 vs SA W 116-111",
@@ -1735,7 +1735,7 @@
      {
       "jugador": "Jrue Holiday",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2092,7 +2092,7 @@
      {
       "jugador": "Robert Williams III",
       "posicion": "C",
-      "lesion": "Out",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2147,5 +2147,5 @@
  "errores": [
   "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog"
  ],
- "generado_utc": "2026-12-05T19:11:22.816Z"
+ "generado_utc": "2026-12-05T21:29:00.342Z"
 }
