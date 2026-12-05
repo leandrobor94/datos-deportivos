@@ -9,7 +9,7 @@
    "nota": "NBA Cup - Quarterfinals",
    "inicio_utc": "2026-12-05T00:00Z",
    "inicio_colombia": "2026-12-04 19:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "State Farm Arena",
    "serie_temporada": [
     "Regular Season Series"
@@ -26,13 +26,7 @@
      "Jaylen Brown: Out (Hamstring)",
      "Ariel Hukporti: Out (Achilles)"
     ],
-    "ultimos_5": [
-     "2026-11-25 vs MIA W 111-104",
-     "2026-11-28 @ IND W 111-87",
-     "2026-11-29 @ HOU L 131-93",
-     "2026-12-02 vs MEM W 103-97",
-     "2026-12-03 vs DEN W 119-103"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "VJ Edgecombe",
@@ -549,18 +543,13 @@
      "Road: 8-4"
     ],
     "lesiones": [
+     "Luguentz Dort: Out (Shoulder)",
      "Asa Newell: Out (Toe)",
      "CJ McCollum: Out (Calf)",
      "Mouhamed Gueye: Out (Foot)",
      "Henri Veesaar: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-11-22 vs DET W 107-97",
-     "2026-11-28 @ BOS W 87-86",
-     "2026-11-29 @ NY W 132-108",
-     "2026-12-02 @ MIA L 105-100",
-     "2026-12-03 vs IND L 127-119"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Jalen Johnson",
@@ -820,7 +809,7 @@
      {
       "jugador": "Luguentz Dort",
       "posicion": "G",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -1626,11 +1615,11 @@
      "Road: 5-5"
     ],
     "lesiones": [
-     "Marcus Sasser: Day-To-Day (Leg)",
-     "Caleb Martin: Day-To-Day (Ankle)",
-     "Tobi Lawal: Out (Groin)",
+     "Marcus Sasser: Out (Leg)",
+     "Caleb Martin: Out (Ankle)",
      "Tarik Biberovic: Out (Heel)",
-     "Dereck Lively II: Out (Foot)"
+     "Dereck Lively II: Out (Foot)",
+     "Sergio de Larrea: Out (Knee)"
     ],
     "ultimos_5": [
      "2026-11-23 @ UTAH W 116-114",
@@ -1847,7 +1836,7 @@
      {
       "jugador": "Caleb Martin",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2148,5 +2137,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-04T22:42:50.650Z"
+ "generado_utc": "2026-12-05T02:24:10.694Z"
 }
