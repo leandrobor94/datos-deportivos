@@ -1,1064 +1,1062 @@
 {
  "fuente": "ESPN (site.api.espn.com)",
- "fecha": "2026-12-04",
+ "fecha": "2026-12-05",
  "partidos": [
   {
    "liga": "NBA",
-   "id": "401909450",
-   "nombre": "Philadelphia 76ers at Atlanta Hawks",
+   "id": "401909452",
+   "nombre": "Boston Celtics at Detroit Pistons",
    "nota": "NBA Cup - Quarterfinals",
-   "inicio_utc": "2026-12-05T00:00Z",
-   "inicio_colombia": "2026-12-04 19:00",
-   "estado": "In Progress",
-   "estadio": "State Farm Arena",
+   "inicio_utc": "2026-12-06T00:30Z",
+   "inicio_colombia": "2026-12-05 19:30",
+   "estado": "Scheduled",
+   "estadio": "Little Caesars Arena",
    "serie_temporada": [
-    "Regular Season Series"
+    "DET leads series 1-0"
    ],
    "visitante": {
-    "nombre": "Philadelphia 76ers",
+    "nombre": "Boston Celtics",
     "record": [
-     "overall: 18-5",
-     "Home: 10-3",
-     "Road: 8-2"
+     "overall: 14-8",
+     "Home: 7-2",
+     "Road: 7-6"
     ],
-    "lesiones": [
-     "Dean Wade: Out (Hamstring)",
-     "Jaylen Brown: Out (Hamstring)",
-     "Ariel Hukporti: Out (Achilles)"
+    "lesiones": [],
+    "ultimos_5": [
+     "2026-11-25 @ WSH W 131-116",
+     "2026-11-28 vs ATL L 87-86",
+     "2026-11-29 @ SA L 126-105",
+     "2026-12-01 @ DAL W 125-101",
+     "2026-12-03 vs CHA W 105-99"
     ],
-    "ultimos_5": [],
     "rotacion": [
      {
-      "jugador": "VJ Edgecombe",
-      "posicion": "G",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 33,
-        "pts": 15.6,
-        "reb": 4.8,
-        "ast": 5.8,
-        "triples": 2
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 34.5,
-        "pts": 15.5,
-        "reb": 5.5,
-        "ast": 5.8,
-        "triples": 1.7
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 34,
-        "pts": 14.5,
-        "reb": 6.05,
-        "ast": 4.65,
-        "triples": 1.8
-       },
-       "temporada": {
-        "pj": 25,
-        "min": 32.68,
-        "pts": 14.08,
-        "reb": 5.76,
-        "ast": 4.48,
-        "triples": 1.56
-       }
-      },
-      "ultimos_10": [
-       "2026-11-15 vs IND: 31min 11p 4r 6a 0t",
-       "2026-11-17 vs BKN: 33min 14p 9r 4a 1t",
-       "2026-11-19 vs ORL: 43min 24p 8r 6a 4t",
-       "2026-11-21 vs MIL: 38min 16p 3r 6a 1t",
-       "2026-11-24 vs POR: 35min 12p 7r 7a 1t",
-       "2026-11-25 vs MIA: 36min 18p 6r 5a 2t",
-       "2026-11-28 vs IND: 32min 9p 5r 7a 1t",
-       "2026-11-29 vs HOU: 31min 14p 4r 7a 1t",
-       "2026-12-02 vs MEM: 34min 11p 6r 6a 1t",
-       "2026-12-03 vs DEN: 32min 26p 3r 4a 5t"
-      ]
-     },
-     {
-      "jugador": "Tyrese Maxey",
-      "posicion": "G",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 32.6,
-        "pts": 23.2,
-        "reb": 4,
-        "ast": 6,
-        "triples": 1.6
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 34,
-        "pts": 23.3,
-        "reb": 3.3,
-        "ast": 6.2,
-        "triples": 2
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 34.7,
-        "pts": 24.65,
-        "reb": 3.4,
-        "ast": 5.75,
-        "triples": 2.35
-       },
-       "temporada": {
-        "pj": 25,
-        "min": 33.72,
-        "pts": 23.88,
-        "reb": 3.32,
-        "ast": 5.52,
-        "triples": 2.2
-       }
-      },
-      "ultimos_10": [
-       "2026-11-13 vs TOR: 35min 27p 2r 8a 1t",
-       "2026-11-15 vs IND: 36min 27p 4r 6a 5t",
-       "2026-11-17 vs BKN: 35min 24p 1r 9a 4t",
-       "2026-11-21 vs MIL: 36min 17p 4r 4a 0t",
-       "2026-11-24 vs POR: 35min 22p 2r 5a 2t",
-       "2026-11-25 vs MIA: 37min 30p 4r 6a 3t",
-       "2026-11-28 vs IND: 29min 14p 1r 6a 0t",
-       "2026-11-29 vs HOU: 26min 17p 2r 7a 2t",
-       "2026-12-02 vs MEM: 38min 29p 2r 4a 2t",
-       "2026-12-03 vs DEN: 33min 26p 11r 7a 1t"
-      ]
-     },
-     {
-      "jugador": "LeBron James",
+      "jugador": "Jayson Tatum",
       "posicion": "F",
       "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
-        "min": 33,
-        "pts": 22,
-        "reb": 7.2,
-        "ast": 6.8,
-        "triples": 2.6
+        "min": 35.4,
+        "pts": 24.6,
+        "reb": 8,
+        "ast": 7.4,
+        "triples": 2
        },
        "ult10": {
         "pj": 10,
-        "min": 32.3,
-        "pts": 18.8,
-        "reb": 6.6,
+        "min": 35.6,
+        "pts": 25.4,
+        "reb": 8.3,
         "ast": 6.4,
-        "triples": 1.7
+        "triples": 2.7
        },
        "ult20": {
-        "pj": 19,
-        "min": 31.42,
-        "pts": 16.63,
-        "reb": 6.84,
-        "ast": 6.74,
-        "triples": 1.21
+        "pj": 20,
+        "min": 34.6,
+        "pts": 25.95,
+        "reb": 7.15,
+        "ast": 6.9,
+        "triples": 2.55
        },
        "temporada": {
-        "pj": 19,
-        "min": 31.42,
-        "pts": 16.63,
-        "reb": 6.84,
-        "ast": 6.74,
-        "triples": 1.21
+        "pj": 22,
+        "min": 34,
+        "pts": 25.5,
+        "reb": 7.09,
+        "ast": 6.73,
+        "triples": 2.64
        }
       },
       "ultimos_10": [
-       "2026-11-07 vs CLE: 32min 8p 7r 3a 0t",
-       "2026-11-08 vs CHI: 33min 22p 5r 5a 2t",
-       "2026-11-11 vs BOS: 29min 11p 8r 5a 1t",
-       "2026-11-15 vs IND: 33min 15p 7r 11a 0t",
-       "2026-11-19 vs ORL: 31min 22p 3r 6a 1t",
-       "2026-11-21 vs MIL: 35min 21p 6r 6a 0t",
-       "2026-11-24 vs POR: 30min 23p 6r 3a 4t",
-       "2026-11-25 vs MIA: 35min 25p 10r 12a 4t",
-       "2026-11-28 vs IND: 27min 21p 7r 6a 3t",
-       "2026-12-02 vs MEM: 38min 20p 7r 7a 2t"
+       "2026-11-12 vs TOR: 38min 24p 7r 8a 2t",
+       "2026-11-15 vs DAL: 30min 32p 6r 6a 5t",
+       "2026-11-17 vs ORL: 36min 24p 12r 4a 3t",
+       "2026-11-19 vs DEN: 37min 24p 8r 3a 3t",
+       "2026-11-23 vs GS: 38min 27p 10r 6a 4t",
+       "2026-11-25 vs WSH: 37min 41p 6r 8a 6t",
+       "2026-11-28 vs ATL: 38min 20p 9r 5a 1t",
+       "2026-11-29 vs SA: 31min 23p 7r 7a 1t",
+       "2026-12-01 vs DAL: 33min 22p 7r 10a 2t",
+       "2026-12-03 vs CHA: 38min 17p 11r 7a 0t"
       ]
      },
      {
-      "jugador": "Jaylen Brown",
+      "jugador": "Derrick White",
       "posicion": "G",
-      "lesion": "Out",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
-        "min": 29.4,
-        "pts": 21.2,
-        "reb": 4.8,
-        "ast": 2.6,
-        "triples": 1.4
+        "min": 28.8,
+        "pts": 12.6,
+        "reb": 3.6,
+        "ast": 4.4,
+        "triples": 2.4
        },
        "ult10": {
         "pj": 10,
-        "min": 31.2,
-        "pts": 22.3,
-        "reb": 5.9,
-        "ast": 3,
-        "triples": 1.9
+        "min": 30.4,
+        "pts": 13.3,
+        "reb": 3.2,
+        "ast": 4.6,
+        "triples": 2.2
        },
        "ult20": {
-        "pj": 19,
-        "min": 31.79,
-        "pts": 21.16,
-        "reb": 5.68,
-        "ast": 3.26,
-        "triples": 1.74
+        "pj": 20,
+        "min": 29.4,
+        "pts": 12.5,
+        "reb": 3.25,
+        "ast": 4.7,
+        "triples": 1.85
        },
        "temporada": {
-        "pj": 19,
-        "min": 31.79,
-        "pts": 21.16,
-        "reb": 5.68,
-        "ast": 3.26,
-        "triples": 1.74
+        "pj": 23,
+        "min": 29.13,
+        "pts": 13,
+        "reb": 3.17,
+        "ast": 4.61,
+        "triples": 1.83
        }
       },
       "ultimos_10": [
-       "2026-11-03 vs CHI: 33min 25p 11r 5a 4t",
-       "2026-11-05 vs DET: 37min 30p 7r 1a 3t",
-       "2026-11-07 vs CLE: 34min 20p 5r 5a 2t",
-       "2026-11-08 vs CHI: 35min 29p 7r 4a 2t",
-       "2026-11-11 vs BOS: 26min 13p 5r 2a 1t",
-       "2026-11-13 vs TOR: 36min 18p 6r 2a 0t",
-       "2026-11-15 vs IND: 32min 31p 2r 2a 3t",
-       "2026-11-17 vs BKN: 33min 31p 13r 4a 3t",
-       "2026-11-24 vs POR: 29min 20p 2r 4a 1t",
-       "2026-11-25 vs MIA: 17min 6p 1r 1a 0t"
+       "2026-11-12 vs TOR: 38min 19p 1r 7a 3t",
+       "2026-11-15 vs DAL: 23min 16p 4r 2a 4t",
+       "2026-11-17 vs ORL: 32min 9p 3r 2a 1t",
+       "2026-11-19 vs DEN: 35min 12p 3r 8a 0t",
+       "2026-11-23 vs GS: 32min 14p 3r 5a 2t",
+       "2026-11-25 vs WSH: 30min 6p 7r 5a 2t",
+       "2026-11-28 vs ATL: 31min 13p 3r 0a 2t",
+       "2026-11-29 vs SA: 27min 14p 5r 5a 2t",
+       "2026-12-01 vs DAL: 28min 12p 1r 8a 2t",
+       "2026-12-03 vs CHA: 28min 18p 2r 4a 4t"
       ]
      },
      {
-      "jugador": "Joel Embiid",
+      "jugador": "Paul George",
+      "posicion": "F",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 31.6,
+        "pts": 17.6,
+        "reb": 3.8,
+        "ast": 4.8,
+        "triples": 2.8
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 30,
+        "pts": 19,
+        "reb": 4.6,
+        "ast": 3.6,
+        "triples": 3.2
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 29.6,
+        "pts": 18.25,
+        "reb": 5.05,
+        "ast": 4,
+        "triples": 3.05
+       },
+       "temporada": {
+        "pj": 20,
+        "min": 29.6,
+        "pts": 18.25,
+        "reb": 5.05,
+        "ast": 4,
+        "triples": 3.05
+       }
+      },
+      "ultimos_10": [
+       "2026-11-09 vs MIL: 28min 27p 3r 1a 5t",
+       "2026-11-11 vs PHI: 30min 36p 5r 1a 6t",
+       "2026-11-15 vs DAL: 25min 7p 7r 6a 1t",
+       "2026-11-17 vs ORL: 36min 22p 8r 3a 5t",
+       "2026-11-19 vs DEN: 23min 10p 4r 1a 1t",
+       "2026-11-22 vs SAC: 37min 19p 8r 5a 2t",
+       "2026-11-25 vs WSH: 33min 28p 4r 9a 6t",
+       "2026-11-28 vs ATL: 29min 8p 3r 1a 2t",
+       "2026-11-29 vs SA: 26min 12p 3r 4a 1t",
+       "2026-12-03 vs CHA: 33min 21p 1r 5a 3t"
+      ]
+     },
+     {
+      "jugador": "Payton Pritchard",
+      "posicion": "G",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 28.6,
+        "pts": 13.2,
+        "reb": 2.6,
+        "ast": 4.4,
+        "triples": 3
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 28.6,
+        "pts": 12.6,
+        "reb": 2.6,
+        "ast": 4.7,
+        "triples": 2.5
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 27.75,
+        "pts": 13.25,
+        "reb": 3.05,
+        "ast": 4.3,
+        "triples": 2.45
+       },
+       "temporada": {
+        "pj": 24,
+        "min": 27.75,
+        "pts": 13.25,
+        "reb": 3.04,
+        "ast": 4.54,
+        "triples": 2.42
+       }
+      },
+      "ultimos_10": [
+       "2026-11-15 vs DAL: 19min 10p 1r 6a 2t",
+       "2026-11-17 vs ORL: 32min 21p 4r 5a 4t",
+       "2026-11-19 vs DEN: 30min 15p 1r 2a 3t",
+       "2026-11-22 vs SAC: 34min 9p 6r 8a 0t",
+       "2026-11-23 vs GS: 28min 5p 1r 4a 1t",
+       "2026-11-25 vs WSH: 28min 14p 4r 2a 4t",
+       "2026-11-28 vs ATL: 35min 10p 3r 4a 2t",
+       "2026-11-29 vs SA: 27min 9p 2r 9a 3t",
+       "2026-12-01 vs DAL: 27min 17p 1r 2a 4t",
+       "2026-12-03 vs CHA: 26min 16p 3r 5a 2t"
+      ]
+     },
+     {
+      "jugador": "Neemias Queta",
       "posicion": "C",
       "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
-        "min": 33,
-        "pts": 23.4,
-        "reb": 10,
-        "ast": 5.8,
-        "triples": 0.6
+        "min": 24.8,
+        "pts": 13.6,
+        "reb": 8.4,
+        "ast": 1.4,
+        "triples": 0
        },
        "ult10": {
         "pj": 10,
-        "min": 31.1,
-        "pts": 20.3,
-        "reb": 9.2,
-        "ast": 4.1,
-        "triples": 0.4
+        "min": 25.7,
+        "pts": 12.5,
+        "reb": 8.8,
+        "ast": 2,
+        "triples": 0.3
        },
        "ult20": {
-        "pj": 18,
-        "min": 31.33,
-        "pts": 19.28,
-        "reb": 8.78,
-        "ast": 4.33,
-        "triples": 0.5
+        "pj": 20,
+        "min": 23.7,
+        "pts": 11.05,
+        "reb": 7.55,
+        "ast": 1.85,
+        "triples": 0.25
        },
        "temporada": {
-        "pj": 18,
-        "min": 31.33,
-        "pts": 19.28,
-        "reb": 8.78,
-        "ast": 4.33,
-        "triples": 0.5
+        "pj": 23,
+        "min": 23.43,
+        "pts": 10.7,
+        "reb": 7.22,
+        "ast": 1.78,
+        "triples": 0.22
        }
       },
       "ultimos_10": [
-       "2026-11-05 vs DET: 33min 26p 15r 2a 0t",
-       "2026-11-07 vs CLE: 25min 6p 7r 1a 0t",
-       "2026-11-08 vs CHI: 29min 18p 10r 5a 0t",
-       "2026-11-11 vs BOS: 31min 16p 6r 1a 1t",
-       "2026-11-13 vs TOR: 28min 20p 4r 3a 0t",
-       "2026-11-17 vs BKN: 32min 37p 5r 1a 2t",
-       "2026-11-19 vs ORL: 36min 26p 6r 7a 0t",
-       "2026-11-21 vs MIL: 34min 26p 17r 9a 0t",
-       "2026-11-28 vs IND: 28min 14p 11r 3a 1t",
-       "2026-12-02 vs MEM: 35min 14p 11r 9a 0t"
+       "2026-11-12 vs TOR: 31min 11p 13r 3a 1t",
+       "2026-11-15 vs DAL: 15min 8p 6r 2a 1t",
+       "2026-11-19 vs DEN: 27min 17p 10r 3a 0t",
+       "2026-11-22 vs SAC: 30min 15p 7r 1a 1t",
+       "2026-11-23 vs GS: 30min 6p 10r 4a 0t",
+       "2026-11-25 vs WSH: 25min 21p 5r 2a 0t",
+       "2026-11-28 vs ATL: 33min 11p 22r 3a 0t",
+       "2026-11-29 vs SA: 21min 12p 6r 0a 0t",
+       "2026-12-01 vs DAL: 21min 12p 4r 2a 0t",
+       "2026-12-03 vs CHA: 24min 12p 5r 0a 0t"
       ]
      },
      {
-      "jugador": "Kentavious Caldwell-Pope",
+      "jugador": "Sam Hauser",
+      "posicion": "F",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 21.4,
+        "pts": 7,
+        "reb": 2.8,
+        "ast": 1,
+        "triples": 2
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 21.3,
+        "pts": 8.1,
+        "reb": 2.5,
+        "ast": 1.3,
+        "triples": 2.4
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 21.2,
+        "pts": 8.05,
+        "reb": 3.05,
+        "ast": 1.15,
+        "triples": 2.3
+       },
+       "temporada": {
+        "pj": 24,
+        "min": 21,
+        "pts": 8.13,
+        "reb": 2.92,
+        "ast": 1.21,
+        "triples": 2.29
+       }
+      },
+      "ultimos_10": [
+       "2026-11-15 vs DAL: 11min 8p 1r 0a 2t",
+       "2026-11-17 vs ORL: 25min 12p 1r 2a 4t",
+       "2026-11-19 vs DEN: 17min 9p 2r 2a 3t",
+       "2026-11-22 vs SAC: 31min 14p 6r 2a 4t",
+       "2026-11-23 vs GS: 22min 3p 1r 2a 1t",
+       "2026-11-25 vs WSH: 22min 4p 3r 1a 1t",
+       "2026-11-28 vs ATL: 25min 8p 2r 0a 2t",
+       "2026-11-29 vs SA: 27min 8p 5r 1a 2t",
+       "2026-12-01 vs DAL: 14min 6p 3r 2a 2t",
+       "2026-12-03 vs CHA: 19min 9p 1r 1a 3t"
+      ]
+     },
+     {
+      "jugador": "Mitchell Robinson",
+      "posicion": "C",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 17.4,
+        "pts": 3.4,
+        "reb": 5.8,
+        "ast": 1,
+        "triples": 0
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 16.8,
+        "pts": 4.2,
+        "reb": 6.1,
+        "ast": 1,
+        "triples": 0
+       },
+       "ult20": {
+        "pj": 18,
+        "min": 17.44,
+        "pts": 5.39,
+        "reb": 5.56,
+        "ast": 0.83,
+        "triples": 0
+       },
+       "temporada": {
+        "pj": 18,
+        "min": 17.44,
+        "pts": 5.39,
+        "reb": 5.56,
+        "ast": 0.83,
+        "triples": 0
+       }
+      },
+      "ultimos_10": [
+       "2026-11-05 vs MIL: 20min 3p 10r 1a 0t",
+       "2026-11-07 vs CHA: 15min 6p 7r 0a 0t",
+       "2026-11-09 vs MIL: 18min 12p 7r 2a 0t",
+       "2026-11-11 vs PHI: 17min 2p 6r 2a 0t",
+       "2026-11-12 vs TOR: 11min 2p 2r 0a 0t",
+       "2026-11-15 vs DAL: 15min 0p 7r 1a 0t",
+       "2026-11-17 vs ORL: 18min 4p 5r 2a 0t",
+       "2026-11-19 vs DEN: 16min 6p 4r 1a 0t",
+       "2026-12-01 vs DAL: 20min 5p 8r 0a 0t",
+       "2026-12-03 vs CHA: 18min 2p 5r 1a 0t"
+      ]
+     },
+     {
+      "jugador": "Baylor Scheierman",
       "posicion": "G",
       "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
-        "min": 25.8,
-        "pts": 8.2,
-        "reb": 2.2,
-        "ast": 1.6,
+        "min": 17.2,
+        "pts": 8.4,
+        "reb": 3.6,
+        "ast": 1,
         "triples": 1.6
        },
        "ult10": {
         "pj": 10,
-        "min": 26.6,
-        "pts": 7.1,
-        "reb": 3,
-        "ast": 1.5,
-        "triples": 1.5
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 23.6,
-        "pts": 6,
-        "reb": 2.7,
-        "ast": 1.65,
-        "triples": 1.3
-       },
-       "temporada": {
-        "pj": 26,
-        "min": 22.96,
-        "pts": 6.19,
-        "reb": 2.62,
-        "ast": 1.54,
-        "triples": 1.35
-       }
-      },
-      "ultimos_10": [
-       "2026-11-15 vs IND: 22min 9p 5r 0a 2t",
-       "2026-11-17 vs BKN: 31min 0p 2r 3a 0t",
-       "2026-11-19 vs ORL: 32min 8p 8r 1a 2t",
-       "2026-11-21 vs MIL: 35min 11p 1r 2a 3t",
-       "2026-11-24 vs POR: 17min 2p 3r 1a 0t",
-       "2026-11-25 vs MIA: 28min 5p 1r 3a 1t",
-       "2026-11-28 vs IND: 21min 8p 0r 1a 2t",
-       "2026-11-29 vs HOU: 25min 14p 2r 4a 2t",
-       "2026-12-02 vs MEM: 21min 8p 4r 0a 1t",
-       "2026-12-03 vs DEN: 34min 6p 4r 0a 2t"
-      ]
-     },
-     {
-      "jugador": "Dean Wade",
-      "posicion": "F",
-      "lesion": "Out",
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 31,
-        "pts": 6.6,
-        "reb": 5.8,
-        "ast": 1.6,
-        "triples": 1.4
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 26.2,
-        "pts": 5.2,
-        "reb": 5.1,
+        "min": 16.1,
+        "pts": 6.1,
+        "reb": 3.2,
         "ast": 1.2,
         "triples": 1.1
        },
        "ult20": {
-        "pj": 19,
-        "min": 24.37,
-        "pts": 4.42,
-        "reb": 4.11,
-        "ast": 1.47,
-        "triples": 0.89
+        "pj": 20,
+        "min": 19,
+        "pts": 6.2,
+        "reb": 3.85,
+        "ast": 1.45,
+        "triples": 1.3
        },
        "temporada": {
-        "pj": 19,
-        "min": 24.37,
-        "pts": 4.42,
-        "reb": 4.11,
-        "ast": 1.47,
-        "triples": 0.89
+        "pj": 26,
+        "min": 18.73,
+        "pts": 6.35,
+        "reb": 3.62,
+        "ast": 1.81,
+        "triples": 1.35
        }
       },
       "ultimos_10": [
-       "2026-11-03 vs CHI: 23min 8p 2r 1a 2t",
-       "2026-11-05 vs DET: 22min 3p 5r 1a 0t",
-       "2026-11-07 vs CLE: 21min 0p 5r 1a 0t",
-       "2026-11-08 vs CHI: 18min 0p 1r 1a 0t",
-       "2026-11-11 vs BOS: 23min 8p 9r 0a 2t",
-       "2026-11-13 vs TOR: 34min 6p 5r 2a 2t",
-       "2026-11-15 vs IND: 35min 12p 7r 3a 3t",
-       "2026-11-17 vs BKN: 32min 8p 11r 1a 1t",
-       "2026-11-24 vs POR: 28min 2p 2r 2a 0t",
-       "2026-11-25 vs MIA: 26min 5p 4r 0a 1t"
+       "2026-11-15 vs DAL: 18min 12p 5r 3a 2t",
+       "2026-11-17 vs ORL: 11min 0p 1r 1a 0t",
+       "2026-11-19 vs DEN: 13min 0p 1r 1a 0t",
+       "2026-11-22 vs SAC: 18min 4p 3r 1a 0t",
+       "2026-11-23 vs GS: 15min 3p 4r 1a 1t",
+       "2026-11-25 vs WSH: 19min 8p 4r 1a 2t",
+       "2026-11-28 vs ATL: 12min 3p 3r 0a 1t",
+       "2026-11-29 vs SA: 18min 10p 2r 1a 2t",
+       "2026-12-01 vs DAL: 21min 19p 6r 3a 3t",
+       "2026-12-03 vs CHA: 16min 2p 3r 0a 0t"
       ]
      },
      {
-      "jugador": "Anfernee Simons",
+      "jugador": "Hugo Gonzalez",
+      "posicion": "G",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 16.4,
+        "pts": 3.6,
+        "reb": 3.2,
+        "ast": 1.6,
+        "triples": 0.6
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 15.9,
+        "pts": 4,
+        "reb": 3.5,
+        "ast": 1.1,
+        "triples": 0.8
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 15,
+        "pts": 4.4,
+        "reb": 2.85,
+        "ast": 0.85,
+        "triples": 0.65
+       },
+       "temporada": {
+        "pj": 26,
+        "min": 15.15,
+        "pts": 5.62,
+        "reb": 2.88,
+        "ast": 1.15,
+        "triples": 0.92
+       }
+      },
+      "ultimos_10": [
+       "2026-11-15 vs DAL: 18min 9p 5r 2a 2t",
+       "2026-11-17 vs ORL: 4min 0p 2r 0a 0t",
+       "2026-11-19 vs DEN: 16min 2p 6r 0a 0t",
+       "2026-11-22 vs SAC: 17min 5p 4r 1a 1t",
+       "2026-11-23 vs GS: 22min 6p 2r 0a 2t",
+       "2026-11-25 vs WSH: 9min 0p 5r 0a 0t",
+       "2026-11-28 vs ATL: 16min 9p 3r 1a 1t",
+       "2026-11-29 vs SA: 17min 0p 0r 1a 0t",
+       "2026-12-01 vs DAL: 30min 6p 7r 4a 1t",
+       "2026-12-03 vs CHA: 10min 3p 1r 2a 1t"
+      ]
+     },
+     {
+      "jugador": "Devin Carter",
+      "posicion": "G",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 3,
+        "min": 13.67,
+        "pts": 5.67,
+        "reb": 3,
+        "ast": 1.33,
+        "triples": 0.33
+       },
+       "ult10": {
+        "pj": 3,
+        "min": 13.67,
+        "pts": 5.67,
+        "reb": 3,
+        "ast": 1.33,
+        "triples": 0.33
+       },
+       "ult20": {
+        "pj": 3,
+        "min": 13.67,
+        "pts": 5.67,
+        "reb": 3,
+        "ast": 1.33,
+        "triples": 0.33
+       },
+       "temporada": {
+        "pj": 3,
+        "min": 13.67,
+        "pts": 5.67,
+        "reb": 3,
+        "ast": 1.33,
+        "triples": 0.33
+       }
+      },
+      "ultimos_10": [
+       "2026-10-08 vs CLE: 25min 17p 5r 3a 1t",
+       "2026-11-15 vs DAL: 12min 0p 2r 1a 0t",
+       "2026-11-22 vs SAC: 4min 0p 2r 0a 0t"
+      ]
+     }
+    ]
+   },
+   "local": {
+    "nombre": "Detroit Pistons",
+    "record": [
+     "overall: 14-7",
+     "Home: 6-4",
+     "Road: 8-3"
+    ],
+    "lesiones": [
+     "Cade Cunningham: Out (Knee)",
+     "Jalen Duren: Out (Ankle)",
+     "Taurean Prince: Out (Knee)"
+    ],
+    "ultimos_5": [
+     "2026-11-25 @ ORL W 104-86",
+     "2026-11-28 vs MIL W 113-98",
+     "2026-11-29 vs ORL L 108-101",
+     "2026-12-01 vs DEN W 112-99",
+     "2026-12-03 vs MEM W 97-89"
+    ],
+    "rotacion": [
+     {
+      "jugador": "Cade Cunningham",
+      "posicion": "G",
+      "lesion": "Out",
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 38.2,
+        "pts": 28,
+        "reb": 4.8,
+        "ast": 9.8,
+        "triples": 2
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 35.1,
+        "pts": 25,
+        "reb": 4.8,
+        "ast": 8.6,
+        "triples": 1.7
+       },
+       "ult20": {
+        "pj": 18,
+        "min": 32.83,
+        "pts": 22.5,
+        "reb": 4.5,
+        "ast": 7.89,
+        "triples": 1.94
+       },
+       "temporada": {
+        "pj": 18,
+        "min": 32.83,
+        "pts": 22.5,
+        "reb": 4.5,
+        "ast": 7.89,
+        "triples": 1.94
+       }
+      },
+      "ultimos_10": [
+       "2026-10-30 vs BKN: 28min 20p 5r 4a 1t",
+       "2026-11-03 vs CHA: 27min 33p 5r 7a 4t",
+       "2026-11-05 vs PHI: 40min 26p 7r 11a 1t",
+       "2026-11-08 vs LAL: 38min 14p 4r 8a 1t",
+       "2026-11-10 vs WSH: 27min 17p 3r 7a 0t",
+       "2026-11-13 vs WSH: 48min 52p 5r 11a 3t",
+       "2026-11-15 vs MIA: 36min 33p 5r 8a 3t",
+       "2026-11-18 vs SA: 38min 27p 5r 6a 1t",
+       "2026-11-21 vs TOR: 36min 23p 5r 9a 2t",
+       "2026-11-22 vs ATL: 33min 5p 4r 15a 1t"
+      ]
+     },
+     {
+      "jugador": "Daniss Jenkins",
+      "posicion": "G",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 33,
+        "pts": 13,
+        "reb": 3.4,
+        "ast": 4.6,
+        "triples": 1.4
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 35.1,
+        "pts": 14.2,
+        "reb": 3.5,
+        "ast": 4.6,
+        "triples": 1.7
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 31.85,
+        "pts": 14.35,
+        "reb": 3.75,
+        "ast": 4.5,
+        "triples": 2
+       },
+       "temporada": {
+        "pj": 25,
+        "min": 28.84,
+        "pts": 12.64,
+        "reb": 3.32,
+        "ast": 4.4,
+        "triples": 1.88
+       }
+      },
+      "ultimos_10": [
+       "2026-11-15 vs MIA: 35min 10p 1r 5a 1t",
+       "2026-11-18 vs SA: 38min 25p 5r 5a 3t",
+       "2026-11-19 vs NO: 36min 17p 4r 9a 3t",
+       "2026-11-21 vs TOR: 39min 14p 4r 1a 2t",
+       "2026-11-22 vs ATL: 38min 11p 4r 3a 1t",
+       "2026-11-25 vs ORL: 35min 15p 4r 10a 1t",
+       "2026-11-28 vs MIL: 28min 13p 2r 3a 3t",
+       "2026-11-29 vs ORL: 34min 9p 4r 4a 1t",
+       "2026-12-01 vs DEN: 33min 4p 4r 2a 0t",
+       "2026-12-03 vs MEM: 35min 24p 3r 4a 2t"
+      ]
+     },
+     {
+      "jugador": "Kevin Huerter",
+      "posicion": "G",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 27.8,
+        "pts": 7.8,
+        "reb": 4.2,
+        "ast": 3.8,
+        "triples": 0.6
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 30.9,
+        "pts": 11,
+        "reb": 3.7,
+        "ast": 3.7,
+        "triples": 1.1
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 27,
+        "pts": 9.9,
+        "reb": 3.1,
+        "ast": 3,
+        "triples": 1.35
+       },
+       "temporada": {
+        "pj": 24,
+        "min": 25,
+        "pts": 9,
+        "reb": 2.75,
+        "ast": 2.79,
+        "triples": 1.29
+       }
+      },
+      "ultimos_10": [
+       "2026-11-13 vs WSH: 24min 11p 1r 0a 1t",
+       "2026-11-15 vs MIA: 38min 20p 4r 7a 2t",
+       "2026-11-18 vs SA: 36min 9p 7r 1a 0t",
+       "2026-11-19 vs NO: 36min 11p 1r 7a 1t",
+       "2026-11-21 vs TOR: 36min 20p 3r 3a 4t",
+       "2026-11-22 vs ATL: 30min 2p 3r 1a 0t",
+       "2026-11-25 vs ORL: 32min 13p 6r 5a 1t",
+       "2026-11-28 vs MIL: 24min 6p 2r 5a 0t",
+       "2026-11-29 vs ORL: 27min 12p 2r 3a 2t",
+       "2026-12-03 vs MEM: 26min 6p 8r 5a 0t"
+      ]
+     },
+     {
+      "jugador": "Ausar Thompson",
+      "posicion": "G",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 31,
+        "pts": 10,
+        "reb": 6,
+        "ast": 6,
+        "triples": 0
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 30.7,
+        "pts": 11.5,
+        "reb": 7.2,
+        "ast": 5.9,
+        "triples": 0
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 29.7,
+        "pts": 10.8,
+        "reb": 7.95,
+        "ast": 5.5,
+        "triples": 0
+       },
+       "temporada": {
+        "pj": 24,
+        "min": 27.79,
+        "pts": 10.17,
+        "reb": 7.04,
+        "ast": 5.08,
+        "triples": 0
+       }
+      },
+      "ultimos_10": [
+       "2026-11-15 vs MIA: 18min 10p 8r 5a 0t",
+       "2026-11-18 vs SA: 29min 14p 9r 12a 0t",
+       "2026-11-19 vs NO: 34min 10p 7r 4a 0t",
+       "2026-11-21 vs TOR: 33min 13p 6r 3a 0t",
+       "2026-11-22 vs ATL: 38min 18p 12r 5a 0t",
+       "2026-11-25 vs ORL: 31min 6p 10r 7a 0t",
+       "2026-11-28 vs MIL: 26min 12p 6r 4a 0t",
+       "2026-11-29 vs ORL: 36min 11p 7r 7a 0t",
+       "2026-12-01 vs DEN: 29min 10p 3r 6a 0t",
+       "2026-12-03 vs MEM: 33min 11p 4r 6a 0t"
+      ]
+     },
+     {
+      "jugador": "Duncan Robinson",
+      "posicion": "F",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 28,
+        "pts": 12.6,
+        "reb": 2,
+        "ast": 1.4,
+        "triples": 2.4
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 29.5,
+        "pts": 15.5,
+        "reb": 1.7,
+        "ast": 1.9,
+        "triples": 3.2
+       },
+       "ult20": {
+        "pj": 18,
+        "min": 27.28,
+        "pts": 15.11,
+        "reb": 2.06,
+        "ast": 2.06,
+        "triples": 3.33
+       },
+       "temporada": {
+        "pj": 18,
+        "min": 27.28,
+        "pts": 15.11,
+        "reb": 2.06,
+        "ast": 2.06,
+        "triples": 3.33
+       }
+      },
+      "ultimos_10": [
+       "2026-10-28 vs NY: 33min 12p 0r 2a 2t",
+       "2026-10-30 vs BKN: 26min 17p 4r 2a 2t",
+       "2026-11-03 vs CHA: 32min 24p 2r 3a 6t",
+       "2026-11-05 vs PHI: 37min 27p 1r 2a 7t",
+       "2026-11-08 vs LAL: 27min 12p 0r 3a 3t",
+       "2026-11-10 vs WSH: 34min 22p 3r 2a 4t",
+       "2026-11-13 vs WSH: 41min 13p 3r 1a 3t",
+       "2026-11-15 vs MIA: 17min 10p 1r 1a 2t",
+       "2026-12-01 vs DEN: 21min 6p 2r 2a 2t",
+       "2026-12-03 vs MEM: 27min 12p 1r 1a 1t"
+      ]
+     },
+     {
+      "jugador": "Paul Reed",
+      "posicion": "F",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 24.8,
+        "pts": 12.8,
+        "reb": 5.8,
+        "ast": 1.6,
+        "triples": 0.6
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 25.8,
+        "pts": 12.1,
+        "reb": 6.9,
+        "ast": 2.1,
+        "triples": 0.3
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 25.9,
+        "pts": 11.75,
+        "reb": 7.15,
+        "ast": 2.1,
+        "triples": 0.4
+       },
+       "temporada": {
+        "pj": 24,
+        "min": 24.67,
+        "pts": 11.13,
+        "reb": 6.83,
+        "ast": 2.13,
+        "triples": 0.33
+       }
+      },
+      "ultimos_10": [
+       "2026-11-13 vs WSH: 38min 13p 11r 3a 0t",
+       "2026-11-15 vs MIA: 23min 9p 9r 1a 0t",
+       "2026-11-18 vs SA: 25min 10p 6r 5a 0t",
+       "2026-11-19 vs NO: 20min 17p 7r 1a 0t",
+       "2026-11-21 vs TOR: 28min 8p 7r 3a 0t",
+       "2026-11-22 vs ATL: 26min 16p 5r 2a 0t",
+       "2026-11-25 vs ORL: 22min 9p 6r 1a 0t",
+       "2026-11-28 vs MIL: 23min 14p 7r 1a 2t",
+       "2026-11-29 vs ORL: 28min 16p 4r 3a 1t",
+       "2026-12-03 vs MEM: 25min 9p 7r 1a 0t"
+      ]
+     },
+     {
+      "jugador": "John Collins",
+      "posicion": "F",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 25.6,
+        "pts": 14,
+        "reb": 4.4,
+        "ast": 0.8,
+        "triples": 1.8
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 24.9,
+        "pts": 13,
+        "reb": 4.9,
+        "ast": 0.7,
+        "triples": 2
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 25.65,
+        "pts": 12.05,
+        "reb": 5.45,
+        "ast": 0.7,
+        "triples": 1.6
+       },
+       "temporada": {
+        "pj": 25,
+        "min": 24.56,
+        "pts": 11.28,
+        "reb": 5.2,
+        "ast": 0.6,
+        "triples": 1.32
+       }
+      },
+      "ultimos_10": [
+       "2026-11-15 vs MIA: 26min 8p 7r 0a 2t",
+       "2026-11-18 vs SA: 23min 11p 1r 0a 1t",
+       "2026-11-19 vs NO: 30min 20p 7r 2a 4t",
+       "2026-11-21 vs TOR: 20min 3p 6r 1a 0t",
+       "2026-11-22 vs ATL: 22min 18p 6r 0a 4t",
+       "2026-11-25 vs ORL: 26min 12p 4r 0a 2t",
+       "2026-11-28 vs MIL: 25min 12p 8r 1a 1t",
+       "2026-11-29 vs ORL: 24min 5p 3r 1a 0t",
+       "2026-12-01 vs DEN: 30min 33p 4r 1a 6t",
+       "2026-12-03 vs MEM: 23min 8p 3r 1a 0t"
+      ]
+     },
+     {
+      "jugador": "Isaiah Joe",
+      "posicion": "G",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 31.4,
+        "pts": 19.8,
+        "reb": 3,
+        "ast": 3.6,
+        "triples": 4.4
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 23.9,
+        "pts": 15.2,
+        "reb": 2.3,
+        "ast": 2.4,
+        "triples": 3
+       },
+       "ult20": {
+        "pj": 15,
+        "min": 21.6,
+        "pts": 12.93,
+        "reb": 2.13,
+        "ast": 2,
+        "triples": 2.4
+       },
+       "temporada": {
+        "pj": 15,
+        "min": 21.6,
+        "pts": 12.93,
+        "reb": 2.13,
+        "ast": 2,
+        "triples": 2.4
+       }
+      },
+      "ultimos_10": [
+       "2026-10-24 vs MIA: 18min 12p 3r 1a 1t",
+       "2026-10-25 vs PHI: 4min 2p 0r 0a 0t",
+       "2026-11-19 vs NO: 16min 11p 2r 2a 3t",
+       "2026-11-21 vs TOR: 18min 9p 1r 0a 1t",
+       "2026-11-22 vs ATL: 26min 19p 2r 3a 3t",
+       "2026-11-25 vs ORL: 30min 21p 4r 0a 5t",
+       "2026-11-28 vs MIL: 27min 22p 1r 3a 5t",
+       "2026-11-29 vs ORL: 33min 23p 2r 4a 4t",
+       "2026-12-01 vs DEN: 31min 18p 8r 10a 4t",
+       "2026-12-03 vs MEM: 36min 15p 0r 1a 4t"
+      ]
+     },
+     {
+      "jugador": "Javonte Green",
       "posicion": "G",
       "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
         "min": 20.2,
-        "pts": 9.4,
-        "reb": 1,
-        "ast": 1.2,
-        "triples": 2.6
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 22.4,
-        "pts": 10.7,
-        "reb": 0.8,
-        "ast": 1.1,
-        "triples": 2.2
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 22.2,
-        "pts": 11.05,
-        "reb": 1.55,
-        "ast": 1.25,
-        "triples": 2.5
-       },
-       "temporada": {
-        "pj": 23,
-        "min": 22,
-        "pts": 10.43,
-        "reb": 1.61,
-        "ast": 1.17,
-        "triples": 2.35
-       }
-      },
-      "ultimos_10": [
-       "2026-11-15 vs IND: 15min 12p 0r 0a 1t",
-       "2026-11-17 vs BKN: 26min 9p 1r 2a 1t",
-       "2026-11-19 vs ORL: 38min 18p 2r 2a 3t",
-       "2026-11-21 vs MIL: 26min 18p 0r 1a 4t",
-       "2026-11-24 vs POR: 18min 3p 0r 0a 0t",
-       "2026-11-25 vs MIA: 15min 6p 1r 1a 2t",
-       "2026-11-28 vs IND: 25min 19p 2r 3a 5t",
-       "2026-11-29 vs HOU: 18min 9p 1r 0a 3t",
-       "2026-12-02 vs MEM: 20min 0p 1r 1a 0t",
-       "2026-12-03 vs DEN: 23min 13p 0r 1a 3t"
-      ]
-     },
-     {
-      "jugador": "Jabari Walker",
-      "posicion": "F",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 19.4,
-        "pts": 5.6,
-        "reb": 4.2,
-        "ast": 0.6,
-        "triples": 0.4
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 19.1,
-        "pts": 7.6,
-        "reb": 5,
-        "ast": 1.3,
-        "triples": 0.7
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 15.85,
-        "pts": 6.85,
-        "reb": 4.6,
-        "ast": 0.9,
-        "triples": 0.5
-       },
-       "temporada": {
-        "pj": 23,
-        "min": 16.43,
-        "pts": 7.39,
-        "reb": 5.04,
-        "ast": 0.91,
-        "triples": 0.65
-       }
-      },
-      "ultimos_10": [
-       "2026-11-15 vs IND: 25min 11p 7r 1a 3t",
-       "2026-11-17 vs BKN: 16min 12p 5r 1a 1t",
-       "2026-11-19 vs ORL: 13min 6p 5r 2a 1t",
-       "2026-11-21 vs MIL: 20min 9p 7r 4a 0t",
-       "2026-11-24 vs POR: 20min 10p 5r 2a 0t",
-       "2026-11-25 vs MIA: 17min 7p 2r 1a 1t",
-       "2026-11-28 vs IND: 23min 4p 4r 1a 1t",
-       "2026-11-29 vs HOU: 23min 6p 5r 0a 0t",
-       "2026-12-02 vs MEM: 10min 5p 3r 0a 0t",
-       "2026-12-03 vs DEN: 24min 6p 7r 1a 0t"
-      ]
-     },
-     {
-      "jugador": "Dominick Barlow",
-      "posicion": "F",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 18.2,
-        "pts": 11,
-        "reb": 6.2,
-        "ast": 0.6,
-        "triples": 0.2
-       },
-       "ult10": {
-        "pj": 5,
-        "min": 18.2,
-        "pts": 11,
-        "reb": 6.2,
-        "ast": 0.6,
-        "triples": 0.2
-       },
-       "ult20": {
-        "pj": 5,
-        "min": 18.2,
-        "pts": 11,
-        "reb": 6.2,
-        "ast": 0.6,
-        "triples": 0.2
-       },
-       "temporada": {
-        "pj": 5,
-        "min": 18.2,
-        "pts": 11,
-        "reb": 6.2,
-        "ast": 0.6,
-        "triples": 0.2
-       }
-      },
-      "ultimos_10": [
-       "2026-11-21 vs MIL: 11min 12p 4r 1a 1t",
-       "2026-11-24 vs POR: 16min 6p 2r 0a 0t",
-       "2026-11-25 vs MIA: 16min 9p 8r 0a 0t",
-       "2026-11-28 vs IND: 18min 12p 8r 1a 0t",
-       "2026-12-02 vs MEM: 30min 16p 9r 1a 0t"
-      ]
-     }
-    ]
-   },
-   "local": {
-    "nombre": "Atlanta Hawks",
-    "record": [
-     "overall: 13-8",
-     "Home: 5-4",
-     "Road: 8-4"
-    ],
-    "lesiones": [
-     "Luguentz Dort: Out (Shoulder)",
-     "Asa Newell: Out (Toe)",
-     "CJ McCollum: Out (Calf)",
-     "Mouhamed Gueye: Out (Foot)",
-     "Henri Veesaar: Out (Knee)"
-    ],
-    "ultimos_5": [],
-    "rotacion": [
-     {
-      "jugador": "Jalen Johnson",
-      "posicion": "F",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 33.2,
-        "pts": 23.4,
-        "reb": 10.4,
-        "ast": 4.2,
+        "pts": 7.8,
+        "reb": 4,
+        "ast": 0.4,
         "triples": 1.2
        },
        "ult10": {
         "pj": 10,
-        "min": 34.9,
-        "pts": 21.5,
-        "reb": 9.9,
-        "ast": 5.7,
-        "triples": 1
+        "min": 21.2,
+        "pts": 8.6,
+        "reb": 3.8,
+        "ast": 0.3,
+        "triples": 1.4
        },
        "ult20": {
         "pj": 20,
-        "min": 33.2,
-        "pts": 20.65,
-        "reb": 9.5,
-        "ast": 6.2,
+        "min": 19.25,
+        "pts": 6.7,
+        "reb": 2.95,
+        "ast": 0.45,
         "triples": 1.05
        },
        "temporada": {
-        "pj": 21,
-        "min": 32.48,
-        "pts": 20.05,
-        "reb": 9.29,
-        "ast": 6.05,
-        "triples": 1
-       }
-      },
-      "ultimos_10": [
-       "2026-11-10 vs LAL: 38min 15p 7r 4a 0t",
-       "2026-11-14 vs CHI: 40min 27p 11r 10a 0t",
-       "2026-11-16 vs MIL: 35min 14p 11r 5a 0t",
-       "2026-11-19 vs OKC: 34min 16p 12r 11a 1t",
-       "2026-11-21 vs CHA: 36min 26p 6r 6a 3t",
-       "2026-11-22 vs DET: 30min 12p 11r 0a 0t",
-       "2026-11-28 vs BOS: 36min 24p 12r 3a 2t",
-       "2026-11-29 vs NY: 29min 26p 12r 7a 1t",
-       "2026-12-02 vs MIA: 37min 29p 9r 7a 2t",
-       "2026-12-03 vs IND: 34min 26p 8r 4a 1t"
-      ]
-     },
-     {
-      "jugador": "Dyson Daniels",
-      "posicion": "G",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 35.2,
-        "pts": 8.6,
-        "reb": 9,
-        "ast": 6,
-        "triples": 1
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 34.2,
-        "pts": 8.9,
-        "reb": 8.8,
-        "ast": 6.1,
-        "triples": 0.7
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 32,
-        "pts": 8.85,
-        "reb": 8.15,
-        "ast": 5.95,
-        "triples": 0.4
-       },
-       "temporada": {
         "pj": 25,
-        "min": 30.52,
-        "pts": 9.24,
-        "reb": 7.6,
-        "ast": 5.28,
-        "triples": 0.4
+        "min": 17.8,
+        "pts": 6.84,
+        "reb": 2.88,
+        "ast": 0.48,
+        "triples": 1.2
        }
       },
       "ultimos_10": [
-       "2026-11-10 vs LAL: 31min 10p 6r 8a 1t",
-       "2026-11-14 vs CHI: 36min 6p 9r 4a 0t",
-       "2026-11-16 vs MIL: 27min 9p 10r 5a 0t",
-       "2026-11-19 vs OKC: 37min 10p 10r 4a 0t",
-       "2026-11-21 vs CHA: 35min 11p 8r 10a 1t",
-       "2026-11-22 vs DET: 39min 5p 14r 8a 0t",
-       "2026-11-28 vs BOS: 37min 5p 6r 5a 1t",
-       "2026-11-29 vs NY: 29min 17p 9r 6a 4t",
-       "2026-12-02 vs MIA: 35min 0p 9r 5a 0t",
-       "2026-12-03 vs IND: 36min 16p 7r 6a 0t"
+       "2026-11-15 vs MIA: 12min 5p 1r 0a 0t",
+       "2026-11-18 vs SA: 23min 6p 6r 0a 0t",
+       "2026-11-19 vs NO: 35min 18p 7r 0a 3t",
+       "2026-11-21 vs TOR: 23min 12p 1r 0a 3t",
+       "2026-11-22 vs ATL: 18min 6p 3r 1a 2t",
+       "2026-11-25 vs ORL: 27min 6p 2r 1a 2t",
+       "2026-11-28 vs MIL: 28min 10p 11r 0a 1t",
+       "2026-11-29 vs ORL: 18min 9p 1r 0a 1t",
+       "2026-12-01 vs DEN: 20min 14p 3r 1a 2t",
+       "2026-12-03 vs MEM: 8min 0p 3r 0a 0t"
       ]
      },
      {
-      "jugador": "Onyeka Okongwu",
-      "posicion": "F",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 30.8,
-        "pts": 9.4,
-        "reb": 7.8,
-        "ast": 2.4,
-        "triples": 1
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 32.5,
-        "pts": 14,
-        "reb": 8.1,
-        "ast": 1.9,
-        "triples": 1.9
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 31.05,
-        "pts": 14,
-        "reb": 8.2,
-        "ast": 2.15,
-        "triples": 1.75
-       },
-       "temporada": {
-        "pj": 25,
-        "min": 29.16,
-        "pts": 13.32,
-        "reb": 7.44,
-        "ast": 2.56,
-        "triples": 1.6
-       }
-      },
-      "ultimos_10": [
-       "2026-11-10 vs LAL: 30min 16p 9r 3a 2t",
-       "2026-11-14 vs CHI: 35min 17p 6r 1a 2t",
-       "2026-11-16 vs MIL: 36min 16p 11r 0a 3t",
-       "2026-11-19 vs OKC: 36min 28p 9r 2a 5t",
-       "2026-11-21 vs CHA: 34min 16p 7r 1a 2t",
-       "2026-11-22 vs DET: 29min 6p 9r 2a 1t",
-       "2026-11-28 vs BOS: 33min 4p 9r 2a 0t",
-       "2026-11-29 vs NY: 27min 11p 8r 5a 2t",
-       "2026-12-02 vs MIA: 34min 15p 10r 2a 1t",
-       "2026-12-03 vs IND: 31min 11p 3r 1a 1t"
-      ]
-     },
-     {
-      "jugador": "Nickeil Alexander-Walker",
-      "posicion": "G",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 30,
-        "pts": 18.4,
-        "reb": 2.4,
-        "ast": 2.4,
-        "triples": 2.6
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 32.2,
-        "pts": 18.4,
-        "reb": 3.5,
-        "ast": 3.3,
-        "triples": 2.5
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 31.45,
-        "pts": 19.8,
-        "reb": 3.3,
-        "ast": 2.85,
-        "triples": 3.15
-       },
-       "temporada": {
-        "pj": 25,
-        "min": 30,
-        "pts": 19.56,
-        "reb": 3.32,
-        "ast": 2.88,
-        "triples": 3.2
-       }
-      },
-      "ultimos_10": [
-       "2026-11-10 vs LAL: 34min 20p 4r 4a 4t",
-       "2026-11-14 vs CHI: 41min 16p 6r 3a 1t",
-       "2026-11-16 vs MIL: 33min 20p 5r 4a 2t",
-       "2026-11-19 vs OKC: 32min 19p 4r 7a 3t",
-       "2026-11-21 vs CHA: 32min 17p 4r 3a 2t",
-       "2026-11-22 vs DET: 28min 27p 2r 1a 6t",
-       "2026-11-28 vs BOS: 32min 20p 4r 3a 2t",
-       "2026-11-29 vs NY: 27min 19p 2r 2a 3t",
-       "2026-12-02 vs MIA: 31min 17p 2r 3a 2t",
-       "2026-12-03 vs IND: 32min 9p 2r 3a 0t"
-      ]
-     },
-     {
-      "jugador": "CJ McCollum",
-      "posicion": "G",
-      "lesion": "Out",
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 26,
-        "pts": 14.8,
-        "reb": 3.2,
-        "ast": 3.6,
-        "triples": 1.4
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 26.2,
-        "pts": 13.4,
-        "reb": 3.7,
-        "ast": 4.6,
-        "triples": 1.4
-       },
-       "ult20": {
-        "pj": 17,
-        "min": 25.24,
-        "pts": 13.88,
-        "reb": 3.24,
-        "ast": 3.65,
-        "triples": 1.88
-       },
-       "temporada": {
-        "pj": 17,
-        "min": 25.24,
-        "pts": 13.88,
-        "reb": 3.24,
-        "ast": 3.65,
-        "triples": 1.88
-       }
-      },
-      "ultimos_10": [
-       "2026-10-28 vs MIA: 20min 13p 2r 1a 1t",
-       "2026-10-30 vs CLE: 31min 5p 3r 8a 0t",
-       "2026-10-31 vs NO: 24min 14p 2r 2a 2t",
-       "2026-11-03 vs IND: 32min 13p 9r 12a 2t",
-       "2026-11-05 vs WSH: 25min 15p 5r 5a 2t",
-       "2026-11-07 vs WSH: 23min 4p 3r 4a 0t",
-       "2026-11-08 vs BKN: 21min 9p 4r 3a 1t",
-       "2026-11-10 vs LAL: 24min 21p 0r 4a 3t",
-       "2026-11-14 vs CHI: 32min 20p 5r 5a 2t",
-       "2026-11-16 vs MIL: 30min 20p 4r 2a 1t"
-      ]
-     },
-     {
-      "jugador": "Luguentz Dort",
-      "posicion": "G",
-      "lesion": "Out",
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 28.8,
-        "pts": 14,
-        "reb": 3.8,
-        "ast": 1,
-        "triples": 2
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 25.4,
-        "pts": 10.5,
-        "reb": 3.1,
-        "ast": 0.9,
-        "triples": 1.5
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 25.3,
-        "pts": 10.25,
-        "reb": 3.15,
-        "ast": 1.4,
-        "triples": 1.65
-       },
-       "temporada": {
-        "pj": 23,
-        "min": 25.26,
-        "pts": 9.91,
-        "reb": 3.35,
-        "ast": 1.39,
-        "triples": 1.65
-       }
-      },
-      "ultimos_10": [
-       "2026-11-10 vs LAL: 18min 4p 3r 2a 1t",
-       "2026-11-14 vs CHI: 20min 10p 1r 2a 1t",
-       "2026-11-16 vs MIL: 18min 3p 4r 0a 0t",
-       "2026-11-19 vs OKC: 31min 16p 3r 0a 3t",
-       "2026-11-21 vs CHA: 23min 2p 1r 0a 0t",
-       "2026-11-22 vs DET: 31min 16p 7r 1a 2t",
-       "2026-11-28 vs BOS: 29min 14p 2r 1a 2t",
-       "2026-11-29 vs NY: 28min 16p 6r 1a 3t",
-       "2026-12-02 vs MIA: 32min 17p 4r 1a 2t",
-       "2026-12-03 vs IND: 24min 7p 0r 1a 1t"
-      ]
-     },
-     {
-      "jugador": "Kingston Flemings",
-      "posicion": "G",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 25.6,
-        "pts": 5.8,
-        "reb": 3.8,
-        "ast": 4.4,
-        "triples": 0.2
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 24.4,
-        "pts": 7.2,
-        "reb": 2.9,
-        "ast": 3.8,
-        "triples": 0.5
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 22.65,
-        "pts": 7.35,
-        "reb": 2.8,
-        "ast": 4.25,
-        "triples": 0.6
-       },
-       "temporada": {
-        "pj": 22,
-        "min": 22.64,
-        "pts": 7.86,
-        "reb": 2.68,
-        "ast": 4.18,
-        "triples": 0.73
-       }
-      },
-      "ultimos_10": [
-       "2026-11-05 vs WSH: 23min 14p 3r 4a 2t",
-       "2026-11-07 vs WSH: 25min 11p 1r 6a 1t",
-       "2026-11-08 vs BKN: 27min 10p 2r 1a 0t",
-       "2026-11-10 vs LAL: 24min 8p 3r 4a 1t",
-       "2026-11-14 vs CHI: 17min 0p 1r 1a 0t",
-       "2026-11-22 vs DET: 27min 10p 5r 6a 1t",
-       "2026-11-28 vs BOS: 25min 2p 3r 2a 0t",
-       "2026-11-29 vs NY: 30min 4p 2r 7a 0t",
-       "2026-12-02 vs MIA: 21min 2p 4r 3a 0t",
-       "2026-12-03 vs IND: 25min 11p 5r 4a 0t"
-      ]
-     },
-     {
-      "jugador": "Aaron Wiggins",
-      "posicion": "G",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 21.8,
-        "pts": 12.4,
-        "reb": 2.8,
-        "ast": 1.8,
-        "triples": 2.4
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 24.2,
-        "pts": 12.6,
-        "reb": 2.9,
-        "ast": 2.2,
-        "triples": 2.6
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 24.95,
-        "pts": 13.7,
-        "reb": 3.35,
-        "ast": 2.4,
-        "triples": 2.75
-       },
-       "temporada": {
-        "pj": 25,
-        "min": 24.32,
-        "pts": 13.56,
-        "reb": 3.24,
-        "ast": 2.2,
-        "triples": 2.72
-       }
-      },
-      "ultimos_10": [
-       "2026-11-10 vs LAL: 23min 15p 3r 3a 4t",
-       "2026-11-14 vs CHI: 26min 9p 4r 3a 1t",
-       "2026-11-16 vs MIL: 24min 7p 3r 3a 1t",
-       "2026-11-19 vs OKC: 26min 14p 3r 1a 4t",
-       "2026-11-21 vs CHA: 34min 19p 2r 3a 4t",
-       "2026-11-22 vs DET: 19min 9p 6r 1a 1t",
-       "2026-11-28 vs BOS: 21min 11p 0r 2a 3t",
-       "2026-11-29 vs NY: 22min 15p 1r 4a 3t",
-       "2026-12-02 vs MIA: 21min 11p 3r 1a 2t",
-       "2026-12-03 vs IND: 26min 16p 4r 1a 3t"
-      ]
-     },
-     {
-      "jugador": "Jalen Wilson",
-      "posicion": "F",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 28.4,
-        "pts": 11.8,
-        "reb": 5.2,
-        "ast": 3.6,
-        "triples": 1
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 23.9,
-        "pts": 11.3,
-        "reb": 4.5,
-        "ast": 2.3,
-        "triples": 0.8
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 18.05,
-        "pts": 7.9,
-        "reb": 3.05,
-        "ast": 1.4,
-        "triples": 1
-       },
-       "temporada": {
-        "pj": 57,
-        "min": 15.75,
-        "pts": 6.32,
-        "reb": 2.11,
-        "ast": 0.91,
-        "triples": 1.04
-       }
-      },
-      "ultimos_10": [
-       "2026-03-18 vs OKC: 19min 15p 5r 0a 1t",
-       "2026-03-24 vs POR: 31min 11p 4r 1a 0t",
-       "2026-03-26 vs GS: 23min 15p 3r 2a 1t",
-       "2026-03-28 vs LAL: 15min 9p 6r 2a 1t",
-       "2026-03-31 vs CHA: 9min 4p 1r 0a 0t",
-       "2026-04-05 vs WSH: 26min 19p 5r 4a 2t",
-       "2026-04-07 vs MIL: 19min 7p 1r 2a 0t",
-       "2026-04-09 vs IND: 37min 11p 5r 2a 2t",
-       "2026-04-11 vs MIL: 34min 13p 7r 7a 1t",
-       "2026-04-12 vs TOR: 26min 9p 8r 3a 0t"
-      ]
-     },
-     {
-      "jugador": "Jock Landale",
+      "jugador": "Jalen Duren",
       "posicion": "C",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
-        "pj": 5,
-        "min": 13,
-        "pts": 6.6,
-        "reb": 5.2,
-        "ast": 0.4,
-        "triples": 0.8
+        "pj": 4,
+        "min": 18.25,
+        "pts": 16,
+        "reb": 5.25,
+        "ast": 1.5,
+        "triples": 0
        },
        "ult10": {
-        "pj": 10,
-        "min": 16,
-        "pts": 7.7,
-        "reb": 5,
-        "ast": 2,
-        "triples": 0.8
+        "pj": 4,
+        "min": 18.25,
+        "pts": 16,
+        "reb": 5.25,
+        "ast": 1.5,
+        "triples": 0
        },
        "ult20": {
-        "pj": 14,
-        "min": 15.71,
-        "pts": 7.86,
-        "reb": 5,
-        "ast": 2.21,
-        "triples": 0.79
+        "pj": 4,
+        "min": 18.25,
+        "pts": 16,
+        "reb": 5.25,
+        "ast": 1.5,
+        "triples": 0
        },
        "temporada": {
-        "pj": 14,
-        "min": 15.71,
-        "pts": 7.86,
-        "reb": 5,
-        "ast": 2.21,
-        "triples": 0.79
+        "pj": 4,
+        "min": 18.25,
+        "pts": 16,
+        "reb": 5.25,
+        "ast": 1.5,
+        "triples": 0
        }
       },
       "ultimos_10": [
-       "2026-10-17 vs DAL: 21min 16p 6r 5a 3t",
-       "2026-10-21 vs ORL: 19min 10p 2r 3a 0t",
-       "2026-10-23 vs CHA: 18min 8p 6r 4a 1t",
-       "2026-10-25 vs HOU: 19min 2p 4r 2a 0t",
-       "2026-10-27 vs HOU: 18min 8p 6r 4a 0t",
-       "2026-10-28 vs MIA: 17min 10p 6r 0a 0t",
-       "2026-10-30 vs CLE: 15min 6p 10r 1a 2t",
-       "2026-10-31 vs NO: 1min 0p 0r 0a 0t",
-       "2026-11-10 vs LAL: 14min 5p 5r 1a 1t",
-       "2026-11-14 vs CHI: 18min 12p 5r 0a 1t"
+       "2026-10-15 vs MIN: 15min 24p 3r 1a 0t",
+       "2026-10-16 vs TOR: 20min 14p 3r 1a 0t",
+       "2026-10-20 vs BOS: 28min 22p 9r 1a 0t",
+       "2026-10-24 vs MIA: 10min 4p 6r 3a 0t"
       ]
      }
     ]
@@ -1066,1076 +1064,1088 @@
   },
   {
    "liga": "NBA",
-   "id": "401909451",
-   "nombre": "San Antonio Spurs at Dallas Mavericks",
+   "id": "401909453",
+   "nombre": "Memphis Grizzlies at Portland Trail Blazers",
    "nota": "NBA Cup - Quarterfinals",
-   "inicio_utc": "2026-12-05T02:30Z",
-   "inicio_colombia": "2026-12-04 21:30",
+   "inicio_utc": "2026-12-06T03:00Z",
+   "inicio_colombia": "2026-12-05 22:00",
    "estado": "Scheduled",
-   "estadio": "American Airlines Center",
+   "estadio": "Moda Center",
    "serie_temporada": [
-    "SA leads series 2-0"
+    "MEM leads series 1-0"
    ],
    "visitante": {
-    "nombre": "San Antonio Spurs",
+    "nombre": "Memphis Grizzlies",
     "record": [
-     "overall: 18-5",
-     "Home: 10-3",
-     "Road: 8-2"
+     "overall: 15-8",
+     "Home: 5-5",
+     "Road: 10-3"
     ],
     "lesiones": [
-     "Tobias Harris: Out (Calf)",
-     "Jayden Quaintance: Out (Knee)"
+     "Scotty Pippen Jr.: Out (Back)",
+     "Cameron Boozer: Out (Ankle)",
+     "Jerami Grant: Out (Calf)",
+     "GG Jackson: Out (Foot)",
+     "Richie Saunders: Out (Knee)"
     ],
     "ultimos_5": [
-     "2026-11-26 @ POR L 116-111",
-     "2026-11-28 vs LAL W 99-96",
-     "2026-11-29 vs BOS W 126-105",
-     "2026-12-01 @ MIL L 132-125",
-     "2026-12-03 vs TOR W 120-109"
+     "2026-11-26 vs LAC W 115-97",
+     "2026-11-28 @ MIN W 114-109",
+     "2026-11-29 vs LAL L 103-95",
+     "2026-12-02 @ PHI L 103-97",
+     "2026-12-03 @ DET L 97-89"
     ],
     "rotacion": [
      {
-      "jugador": "Tobias Harris",
+      "jugador": "Cameron Boozer",
       "posicion": "F",
       "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
-        "min": 32.4,
-        "pts": 12.2,
-        "reb": 5.8,
-        "ast": 2.6,
-        "triples": 1
+        "min": 27.6,
+        "pts": 18,
+        "reb": 7.8,
+        "ast": 5,
+        "triples": 1.8
        },
        "ult10": {
         "pj": 10,
-        "min": 34.3,
-        "pts": 17.7,
-        "reb": 7.1,
-        "ast": 1.7,
-        "triples": 1.6
+        "min": 30.6,
+        "pts": 16.1,
+        "reb": 8.4,
+        "ast": 5.1,
+        "triples": 1.5
        },
        "ult20": {
         "pj": 20,
-        "min": 31.05,
-        "pts": 16.4,
-        "reb": 6.25,
-        "ast": 1.8,
-        "triples": 1.4
+        "min": 28.65,
+        "pts": 16.05,
+        "reb": 8.45,
+        "ast": 4.85,
+        "triples": 1.65
        },
        "temporada": {
-        "pj": 80,
-        "min": 28.71,
-        "pts": 14.13,
-        "reb": 5.46,
-        "ast": 2.34,
-        "triples": 1.3
+        "pj": 20,
+        "min": 28.65,
+        "pts": 16.05,
+        "reb": 8.45,
+        "ast": 4.85,
+        "triples": 1.65
        }
       },
       "ultimos_10": [
-       "2026-04-29 vs ORL: 31min 23p 8r 1a 1t",
-       "2026-05-01 vs ORL: 38min 22p 10r 0a 2t",
-       "2026-05-03 vs ORL: 36min 30p 9r 2a 5t",
-       "2026-05-05 vs CLE: 39min 20p 8r 1a 1t",
-       "2026-05-07 vs CLE: 37min 21p 7r 0a 2t",
-       "2026-05-09 vs CLE: 38min 21p 5r 0a 2t",
-       "2026-05-12 vs CLE: 36min 16p 8r 5a 2t",
-       "2026-05-14 vs CLE: 40min 13p 6r 3a 1t",
-       "2026-05-15 vs CLE: 25min 6p 5r 3a 0t",
-       "2026-05-18 vs CLE: 23min 5p 5r 2a 0t"
+       "2026-11-03 vs NO: 38min 18p 9r 5a 2t",
+       "2026-11-05 vs IND: 33min 10p 6r 4a 2t",
+       "2026-11-07 vs OKC: 31min 8p 12r 4a 0t",
+       "2026-11-10 vs TOR: 33min 22p 7r 8a 0t",
+       "2026-11-12 vs DEN: 33min 13p 11r 5a 2t",
+       "2026-11-14 vs NO: 25min 12p 10r 3a 1t",
+       "2026-11-15 vs BKN: 29min 15p 8r 5a 0t",
+       "2026-11-17 vs WSH: 29min 29p 7r 7a 7t",
+       "2026-11-19 vs CLE: 28min 18p 8r 5a 1t",
+       "2026-11-20 vs GS: 27min 16p 6r 5a 0t"
       ]
      },
      {
-      "jugador": "Stephon Castle",
-      "posicion": "G",
+      "jugador": "Cedric Coward",
+      "posicion": "F",
       "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
-        "min": 34.8,
-        "pts": 23.6,
-        "reb": 6.6,
-        "ast": 9.2,
-        "triples": 3.6
+        "min": 29.2,
+        "pts": 17.6,
+        "reb": 7.8,
+        "ast": 3,
+        "triples": 1.8
        },
        "ult10": {
         "pj": 10,
-        "min": 32.7,
-        "pts": 22,
-        "reb": 5.3,
-        "ast": 8.6,
-        "triples": 3.2
+        "min": 29.1,
+        "pts": 18.4,
+        "reb": 7,
+        "ast": 3.5,
+        "triples": 2.4
        },
        "ult20": {
         "pj": 20,
-        "min": 30.7,
-        "pts": 17.45,
-        "reb": 5.3,
-        "ast": 7,
+        "min": 28.85,
+        "pts": 16.25,
+        "reb": 7.9,
+        "ast": 3.45,
         "triples": 2.35
        },
        "temporada": {
         "pj": 26,
-        "min": 29.27,
-        "pts": 17.15,
-        "reb": 5.38,
-        "ast": 6.23,
-        "triples": 2.23
+        "min": 27.5,
+        "pts": 14.65,
+        "reb": 7.38,
+        "ast": 3.19,
+        "triples": 2.12
        }
       },
       "ultimos_10": [
-       "2026-11-14 vs GS: 25min 32p 5r 6a 5t",
-       "2026-11-15 vs UTAH: 35min 20p 4r 9a 0t",
-       "2026-11-18 vs DET: 31min 10p 2r 7a 2t",
-       "2026-11-20 vs LAC: 33min 21p 6r 12a 2t",
-       "2026-11-22 vs NO: 29min 19p 3r 6a 5t",
-       "2026-11-24 vs SAC: 37min 28p 8r 11a 4t",
-       "2026-11-26 vs POR: 34min 20p 6r 9a 2t",
-       "2026-11-28 vs LAL: 36min 26p 4r 9a 4t",
-       "2026-11-29 vs BOS: 31min 17p 4r 9a 3t",
-       "2026-12-01 vs MIL: 36min 27p 11r 8a 5t"
+       "2026-11-17 vs WSH: 27min 18p 8r 6a 2t",
+       "2026-11-19 vs CLE: 33min 20p 3r 5a 4t",
+       "2026-11-20 vs GS: 25min 19p 4r 4a 5t",
+       "2026-11-22 vs MIN: 30min 23p 7r 2a 4t",
+       "2026-11-24 vs CHA: 30min 16p 9r 3a 0t",
+       "2026-11-26 vs LAC: 26min 14p 10r 1a 0t",
+       "2026-11-28 vs MIN: 28min 22p 3r 3a 2t",
+       "2026-11-29 vs LAL: 31min 16p 13r 4a 1t",
+       "2026-12-02 vs PHI: 29min 24p 3r 4a 4t",
+       "2026-12-03 vs DET: 32min 12p 10r 3a 2t"
       ]
      },
      {
-      "jugador": "Devin Vassell",
+      "jugador": "Ty Jerome",
       "posicion": "G",
       "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
-        "min": 32.8,
-        "pts": 13,
+        "min": 26.8,
+        "pts": 15,
         "reb": 3.4,
-        "ast": 3.8,
-        "triples": 2.6
+        "ast": 4.4,
+        "triples": 1
        },
        "ult10": {
         "pj": 10,
-        "min": 32.4,
-        "pts": 12.4,
-        "reb": 4.2,
-        "ast": 3.2,
-        "triples": 2.2
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 30.9,
-        "pts": 12.15,
-        "reb": 3.95,
-        "ast": 3.2,
-        "triples": 1.85
-       },
-       "temporada": {
-        "pj": 25,
-        "min": 29.48,
-        "pts": 11.68,
-        "reb": 3.96,
-        "ast": 2.92,
-        "triples": 1.76
-       }
-      },
-      "ultimos_10": [
-       "2026-11-15 vs UTAH: 32min 6p 6r 1a 0t",
-       "2026-11-18 vs DET: 36min 12p 5r 4a 2t",
-       "2026-11-20 vs LAC: 32min 15p 4r 4a 1t",
-       "2026-11-22 vs NO: 26min 10p 4r 2a 2t",
-       "2026-11-24 vs SAC: 34min 16p 6r 2a 4t",
-       "2026-11-26 vs POR: 38min 18p 3r 1a 3t",
-       "2026-11-28 vs LAL: 35min 5p 5r 3a 1t",
-       "2026-11-29 vs BOS: 23min 8p 2r 3a 2t",
-       "2026-12-01 vs MIL: 36min 17p 4r 9a 5t",
-       "2026-12-03 vs TOR: 32min 17p 3r 3a 2t"
-      ]
-     },
-     {
-      "jugador": "Victor Wembanyama",
-      "posicion": "F",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 33.6,
-        "pts": 38.6,
-        "reb": 14.2,
-        "ast": 2.8,
-        "triples": 2.8
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 32.3,
-        "pts": 32,
-        "reb": 13.1,
-        "ast": 3.4,
+        "min": 28.3,
+        "pts": 18.8,
+        "reb": 3.5,
+        "ast": 4.7,
         "triples": 2.3
        },
        "ult20": {
         "pj": 20,
-        "min": 30.85,
-        "pts": 31.95,
-        "reb": 12.45,
-        "ast": 3.2,
-        "triples": 2.2
+        "min": 28.15,
+        "pts": 21.7,
+        "reb": 3.35,
+        "ast": 4.85,
+        "triples": 2.5
        },
        "temporada": {
-        "pj": 25,
-        "min": 29.2,
-        "pts": 28.24,
-        "reb": 11.48,
-        "ast": 3.16,
-        "triples": 1.8
+        "pj": 22,
+        "min": 27.14,
+        "pts": 21.05,
+        "reb": 3.09,
+        "ast": 4.82,
+        "triples": 2.36
        }
       },
       "ultimos_10": [
-       "2026-11-12 vs CHI: 32min 32p 9r 1a 2t",
-       "2026-11-14 vs GS: 21min 12p 12r 6a 0t",
-       "2026-11-15 vs UTAH: 35min 26p 10r 6a 4t",
-       "2026-11-18 vs DET: 34min 25p 18r 4a 1t",
-       "2026-11-20 vs LAC: 33min 32p 11r 3a 2t",
-       "2026-11-22 vs NO: 32min 50p 18r 1a 5t",
-       "2026-11-26 vs POR: 35min 44p 16r 3a 3t",
-       "2026-11-28 vs LAL: 35min 25p 16r 2a 2t",
-       "2026-11-29 vs BOS: 31min 40p 10r 3a 1t",
-       "2026-12-03 vs TOR: 35min 34p 11r 5a 3t"
+       "2026-11-10 vs TOR: 32min 27p 6r 2a 5t",
+       "2026-11-12 vs DEN: 32min 22p 2r 5a 1t",
+       "2026-11-14 vs NO: 29min 17p 2r 9a 2t",
+       "2026-11-22 vs MIN: 27min 18p 4r 6a 3t",
+       "2026-11-24 vs CHA: 29min 29p 4r 3a 7t",
+       "2026-11-26 vs LAC: 25min 17p 5r 7a 1t",
+       "2026-11-28 vs MIN: 27min 18p 1r 3a 2t",
+       "2026-11-29 vs LAL: 27min 11p 3r 4a 1t",
+       "2026-12-02 vs PHI: 27min 12p 4r 4a 0t",
+       "2026-12-03 vs DET: 28min 17p 4r 4a 1t"
       ]
      },
      {
-      "jugador": "Julian Champagnie",
-      "posicion": "F",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 32.2,
-        "pts": 11.8,
-        "reb": 5.6,
-        "ast": 2,
-        "triples": 2.2
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 29.9,
-        "pts": 12.8,
-        "reb": 5.3,
-        "ast": 1.8,
-        "triples": 2.9
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 27.65,
-        "pts": 11.6,
-        "reb": 4.85,
-        "ast": 1.7,
-        "triples": 2.85
-       },
-       "temporada": {
-        "pj": 27,
-        "min": 26.85,
-        "pts": 11.15,
-        "reb": 4.22,
-        "ast": 1.59,
-        "triples": 2.74
-       }
-      },
-      "ultimos_10": [
-       "2026-11-15 vs UTAH: 24min 4p 5r 1a 1t",
-       "2026-11-18 vs DET: 30min 14p 6r 0a 4t",
-       "2026-11-20 vs LAC: 29min 20p 4r 1a 4t",
-       "2026-11-22 vs NO: 25min 9p 3r 3a 3t",
-       "2026-11-24 vs SAC: 30min 22p 7r 3a 6t",
-       "2026-11-26 vs POR: 37min 11p 4r 1a 1t",
-       "2026-11-28 vs LAL: 31min 7p 4r 3a 1t",
-       "2026-11-29 vs BOS: 30min 14p 10r 0a 2t",
-       "2026-12-01 vs MIL: 35min 27p 5r 4a 7t",
-       "2026-12-03 vs TOR: 28min 0p 5r 2a 0t"
-      ]
-     },
-     {
-      "jugador": "Dylan Harper",
+      "jugador": "Cam Spencer",
       "posicion": "G",
       "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
-        "min": 30,
-        "pts": 23.4,
-        "reb": 5.2,
-        "ast": 3.8,
-        "triples": 1
+        "min": 26.6,
+        "pts": 13.8,
+        "reb": 3.4,
+        "ast": 5.2,
+        "triples": 1.6
        },
        "ult10": {
         "pj": 10,
-        "min": 29.3,
-        "pts": 19.3,
-        "reb": 4.9,
-        "ast": 4.4,
-        "triples": 1
+        "min": 27.2,
+        "pts": 14.9,
+        "reb": 3.2,
+        "ast": 6.3,
+        "triples": 1.8
        },
        "ult20": {
         "pj": 20,
-        "min": 30,
-        "pts": 18.5,
-        "reb": 5,
-        "ast": 4.3,
-        "triples": 1.2
+        "min": 24.75,
+        "pts": 12.75,
+        "reb": 3.2,
+        "ast": 6.25,
+        "triples": 1.85
        },
        "temporada": {
-        "pj": 22,
-        "min": 29.23,
-        "pts": 18.23,
-        "reb": 4.86,
-        "ast": 4.27,
-        "triples": 1.27
+        "pj": 27,
+        "min": 22.56,
+        "pts": 11.56,
+        "reb": 3,
+        "ast": 5.22,
+        "triples": 1.85
        }
       },
       "ultimos_10": [
-       "2026-11-07 vs SAC: 28min 19p 2r 3a 1t",
-       "2026-11-08 vs POR: 28min 13p 7r 4a 1t",
-       "2026-11-10 vs PHX: 26min 17p 5r 4a 0t",
-       "2026-11-12 vs CHI: 36min 18p 6r 10a 2t",
-       "2026-11-14 vs GS: 25min 9p 3r 4a 1t",
-       "2026-11-15 vs UTAH: 34min 31p 9r 4a 2t",
-       "2026-11-18 vs DET: 35min 20p 4r 2a 0t",
-       "2026-11-28 vs LAL: 24min 14p 4r 3a 0t",
-       "2026-11-29 vs BOS: 27min 21p 5r 6a 3t",
-       "2026-12-03 vs TOR: 30min 31p 4r 4a 0t"
+       "2026-11-17 vs WSH: 32min 12p 6r 9a 1t",
+       "2026-11-19 vs CLE: 29min 26p 1r 7a 5t",
+       "2026-11-20 vs GS: 27min 9p 2r 11a 1t",
+       "2026-11-22 vs MIN: 30min 9p 5r 5a 0t",
+       "2026-11-24 vs CHA: 21min 24p 1r 5a 3t",
+       "2026-11-26 vs LAC: 24min 16p 0r 4a 2t",
+       "2026-11-28 vs MIN: 28min 16p 6r 4a 2t",
+       "2026-11-29 vs LAL: 26min 6p 4r 6a 1t",
+       "2026-12-02 vs PHI: 27min 21p 0r 7a 1t",
+       "2026-12-03 vs DET: 28min 10p 7r 5a 2t"
       ]
      },
      {
-      "jugador": "De'Aaron Fox",
+      "jugador": "Jaylen Wells",
+      "posicion": "F",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 25.8,
+        "pts": 11.4,
+        "reb": 4,
+        "ast": 1.2,
+        "triples": 2
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 25.1,
+        "pts": 10.8,
+        "reb": 3.8,
+        "ast": 1.1,
+        "triples": 1.9
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 25.85,
+        "pts": 10.55,
+        "reb": 2.95,
+        "ast": 1.1,
+        "triples": 1.95
+       },
+       "temporada": {
+        "pj": 27,
+        "min": 25.11,
+        "pts": 10.63,
+        "reb": 3.07,
+        "ast": 1.11,
+        "triples": 2
+       }
+      },
+      "ultimos_10": [
+       "2026-11-17 vs WSH: 27min 8p 4r 3a 2t",
+       "2026-11-19 vs CLE: 26min 5p 4r 2a 1t",
+       "2026-11-20 vs GS: 24min 22p 7r 0a 4t",
+       "2026-11-22 vs MIN: 25min 8p 1r 0a 0t",
+       "2026-11-24 vs CHA: 20min 8p 2r 0a 2t",
+       "2026-11-26 vs LAC: 27min 19p 6r 1a 3t",
+       "2026-11-28 vs MIN: 25min 10p 3r 2a 1t",
+       "2026-11-29 vs LAL: 27min 13p 4r 1a 3t",
+       "2026-12-02 vs PHI: 27min 5p 4r 0a 1t",
+       "2026-12-03 vs DET: 23min 10p 3r 2a 2t"
+      ]
+     },
+     {
+      "jugador": "Taylor Hendricks",
+      "posicion": "F",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 22.6,
+        "pts": 10.2,
+        "reb": 3.2,
+        "ast": 0.6,
+        "triples": 1.8
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 22.4,
+        "pts": 9.7,
+        "reb": 3.7,
+        "ast": 0.9,
+        "triples": 1.2
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 16.8,
+        "pts": 8.25,
+        "reb": 3.5,
+        "ast": 0.9,
+        "triples": 1
+       },
+       "temporada": {
+        "pj": 22,
+        "min": 16.64,
+        "pts": 8.36,
+        "reb": 3.55,
+        "ast": 0.91,
+        "triples": 1
+       }
+      },
+      "ultimos_10": [
+       "2026-11-17 vs WSH: 19min 9p 3r 0a 1t",
+       "2026-11-19 vs CLE: 21min 18p 6r 2a 1t",
+       "2026-11-20 vs GS: 20min 11p 1r 1a 0t",
+       "2026-11-22 vs MIN: 27min 5p 7r 2a 0t",
+       "2026-11-24 vs CHA: 24min 3p 4r 1a 1t",
+       "2026-11-26 vs LAC: 25min 5p 0r 1a 0t",
+       "2026-11-28 vs MIN: 20min 7p 3r 0a 1t",
+       "2026-11-29 vs LAL: 23min 14p 3r 0a 3t",
+       "2026-12-02 vs PHI: 23min 13p 6r 2a 3t",
+       "2026-12-03 vs DET: 22min 12p 4r 0a 2t"
+      ]
+     },
+     {
+      "jugador": "Kris Murray",
+      "posicion": "F",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 30.8,
+        "pts": 7.8,
+        "reb": 5,
+        "ast": 2.2,
+        "triples": 0.4
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 21.4,
+        "pts": 6,
+        "reb": 3,
+        "ast": 1.2,
+        "triples": 0.5
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 16.8,
+        "pts": 3.6,
+        "reb": 2.35,
+        "ast": 1,
+        "triples": 0.35
+       },
+       "temporada": {
+        "pj": 23,
+        "min": 16.3,
+        "pts": 3.61,
+        "reb": 2.26,
+        "ast": 1.04,
+        "triples": 0.39
+       }
+      },
+      "ultimos_10": [
+       "2026-11-17 vs WSH: 6min 0p 1r 0a 0t",
+       "2026-11-19 vs CLE: 6min 5p 0r 0a 1t",
+       "2026-11-20 vs GS: 4min 0p 1r 0a 0t",
+       "2026-11-22 vs MIN: 12min 7p 0r 0a 1t",
+       "2026-11-24 vs CHA: 32min 9p 3r 1a 1t",
+       "2026-11-26 vs LAC: 32min 8p 4r 3a 0t",
+       "2026-11-28 vs MIN: 29min 6p 6r 2a 0t",
+       "2026-11-29 vs LAL: 33min 15p 1r 3a 1t",
+       "2026-12-02 vs PHI: 30min 7p 7r 3a 1t",
+       "2026-12-03 vs DET: 30min 3p 7r 0a 0t"
+      ]
+     },
+     {
+      "jugador": "Jerami Grant",
+      "posicion": "F",
+      "lesion": "Out",
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 18.8,
+        "pts": 11,
+        "reb": 0.8,
+        "ast": 1.2,
+        "triples": 1.8
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 20.9,
+        "pts": 11.8,
+        "reb": 1.4,
+        "ast": 1.5,
+        "triples": 1.9
+       },
+       "ult20": {
+        "pj": 18,
+        "min": 21,
+        "pts": 10.06,
+        "reb": 1.89,
+        "ast": 1.67,
+        "triples": 1.56
+       },
+       "temporada": {
+        "pj": 18,
+        "min": 21,
+        "pts": 10.06,
+        "reb": 1.89,
+        "ast": 1.67,
+        "triples": 1.56
+       }
+      },
+      "ultimos_10": [
+       "2026-11-01 vs SAC: 23min 14p 2r 1a 1t",
+       "2026-11-03 vs NO: 24min 11p 4r 2a 2t",
+       "2026-11-05 vs IND: 24min 11p 1r 2a 2t",
+       "2026-11-07 vs OKC: 22min 10p 0r 2a 2t",
+       "2026-11-10 vs TOR: 22min 17p 3r 2a 3t",
+       "2026-11-12 vs DEN: 20min 14p 2r 2a 2t",
+       "2026-11-14 vs NO: 26min 22p 1r 1a 3t",
+       "2026-11-17 vs WSH: 23min 8p 1r 2a 2t",
+       "2026-11-19 vs CLE: 20min 8p 0r 1a 1t",
+       "2026-11-20 vs GS: 5min 3p 0r 0a 1t"
+      ]
+     },
+     {
+      "jugador": "Javon Small",
+      "posicion": "G",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 16,
+        "pts": 7.4,
+        "reb": 2.4,
+        "ast": 2,
+        "triples": 1.2
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 20.4,
+        "pts": 8.7,
+        "reb": 3.3,
+        "ast": 4.4,
+        "triples": 1.1
+       },
+       "ult20": {
+        "pj": 19,
+        "min": 17.95,
+        "pts": 8.16,
+        "reb": 2.63,
+        "ast": 3.95,
+        "triples": 1.16
+       },
+       "temporada": {
+        "pj": 19,
+        "min": 17.95,
+        "pts": 8.16,
+        "reb": 2.63,
+        "ast": 3.95,
+        "triples": 1.16
+       }
+      },
+      "ultimos_10": [
+       "2026-11-15 vs BKN: 30min 19p 2r 5a 3t",
+       "2026-11-17 vs WSH: 29min 12p 5r 12a 0t",
+       "2026-11-19 vs CLE: 21min 2p 4r 5a 0t",
+       "2026-11-20 vs GS: 25min 14p 7r 7a 2t",
+       "2026-11-24 vs CHA: 19min 3p 3r 5a 0t",
+       "2026-11-26 vs LAC: 17min 8p 2r 1a 2t",
+       "2026-11-28 vs MIN: 17min 19p 1r 2a 3t",
+       "2026-11-29 vs LAL: 15min 2p 1r 2a 0t",
+       "2026-12-02 vs PHI: 15min 4p 5r 4a 0t",
+       "2026-12-03 vs DET: 16min 4p 3r 1a 1t"
+      ]
+     },
+     {
+      "jugador": "Zach Edey",
+      "posicion": "C",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 17.8,
+        "pts": 7.2,
+        "reb": 5.6,
+        "ast": 0.6,
+        "triples": 0
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 19.4,
+        "pts": 9.4,
+        "reb": 6,
+        "ast": 0.7,
+        "triples": 0
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 19.3,
+        "pts": 8.35,
+        "reb": 6.6,
+        "ast": 0.8,
+        "triples": 0.05
+       },
+       "temporada": {
+        "pj": 20,
+        "min": 19.3,
+        "pts": 8.35,
+        "reb": 6.6,
+        "ast": 0.8,
+        "triples": 0.05
+       }
+      },
+      "ultimos_10": [
+       "2026-11-07 vs OKC: 20min 14p 6r 1a 0t",
+       "2026-11-10 vs TOR: 23min 8p 9r 1a 0t",
+       "2026-11-12 vs DEN: 20min 2p 5r 0a 0t",
+       "2026-11-17 vs WSH: 21min 23p 10r 1a 0t",
+       "2026-11-19 vs CLE: 21min 11p 2r 1a 0t",
+       "2026-11-22 vs MIN: 23min 8p 2r 0a 0t",
+       "2026-11-24 vs CHA: 23min 8p 11r 1a 0t",
+       "2026-11-26 vs LAC: 9min 7p 4r 2a 0t",
+       "2026-11-28 vs MIN: 12min 5p 6r 0a 0t",
+       "2026-12-03 vs DET: 22min 8p 5r 0a 0t"
+      ]
+     }
+    ]
+   },
+   "local": {
+    "nombre": "Portland Trail Blazers",
+    "record": [
+     "overall: 15-7",
+     "Home: 7-3",
+     "Road: 8-4"
+    ],
+    "lesiones": [
+     "Yang Hansen: Out (Ankle)",
+     "Robert Williams III: Out (Illness)",
+     "Jrue Holiday: Day-To-Day (Shoulder)",
+     "Damian Lillard: Out (Calf)",
+     "Vit Krejci: Out (Ankle)"
+    ],
+    "ultimos_5": [
+     "2026-11-26 vs SA W 116-111",
+     "2026-11-28 vs GS W 116-94",
+     "2026-11-29 vs NO W 112-109",
+     "2026-12-02 vs MIN L 113-104",
+     "2026-12-04 vs UTAH W 118-109"
+    ],
+    "rotacion": [
+     {
+      "jugador": "Toumani Camara",
+      "posicion": "F",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 33.4,
+        "pts": 15.6,
+        "reb": 5.8,
+        "ast": 1.2,
+        "triples": 3
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 32.7,
+        "pts": 12,
+        "reb": 5.3,
+        "ast": 1.4,
+        "triples": 2.3
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 31.3,
+        "pts": 12.05,
+        "reb": 4.45,
+        "ast": 1.35,
+        "triples": 2.4
+       },
+       "temporada": {
+        "pj": 26,
+        "min": 29.12,
+        "pts": 12.27,
+        "reb": 4.04,
+        "ast": 1.5,
+        "triples": 2.5
+       }
+      },
+      "ultimos_10": [
+       "2026-11-17 vs MIN: 26min 3p 0r 0a 0t",
+       "2026-11-18 vs MIN: 33min 10p 8r 1a 2t",
+       "2026-11-20 vs MIL: 37min 18p 6r 4a 4t",
+       "2026-11-22 vs NY: 35min 6p 5r 0a 1t",
+       "2026-11-24 vs PHI: 29min 5p 5r 3a 1t",
+       "2026-11-26 vs SA: 31min 8p 4r 2a 1t",
+       "2026-11-28 vs GS: 31min 20p 8r 2a 4t",
+       "2026-11-29 vs NO: 33min 6p 5r 1a 0t",
+       "2026-12-02 vs MIN: 38min 26p 4r 0a 6t",
+       "2026-12-04 vs UTAH: 34min 18p 8r 1a 4t"
+      ]
+     },
+     {
+      "jugador": "Deni Avdija",
+      "posicion": "F",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 31.2,
+        "pts": 22.6,
+        "reb": 9.8,
+        "ast": 6.2,
+        "triples": 1.6
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 32.2,
+        "pts": 25.3,
+        "reb": 7.8,
+        "ast": 5.7,
+        "triples": 2.5
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 32.25,
+        "pts": 23.9,
+        "reb": 7.1,
+        "ast": 6.1,
+        "triples": 2.1
+       },
+       "temporada": {
+        "pj": 24,
+        "min": 30.46,
+        "pts": 22.83,
+        "reb": 6.75,
+        "ast": 5.63,
+        "triples": 2
+       }
+      },
+      "ultimos_10": [
+       "2026-11-12 vs OKC: 35min 28p 3r 6a 4t",
+       "2026-11-14 vs SAC: 35min 34p 6r 4a 3t",
+       "2026-11-17 vs MIN: 30min 27p 8r 4a 3t",
+       "2026-11-22 vs NY: 36min 20p 9r 5a 2t",
+       "2026-11-24 vs PHI: 30min 31p 3r 7a 5t",
+       "2026-11-26 vs SA: 36min 33p 12r 7a 5t",
+       "2026-11-28 vs GS: 37min 26p 7r 7a 0t",
+       "2026-11-29 vs NO: 15min 7p 7r 0a 0t",
+       "2026-12-02 vs MIN: 35min 20p 15r 7a 0t",
+       "2026-12-04 vs UTAH: 33min 27p 8r 10a 3t"
+      ]
+     },
+     {
+      "jugador": "Jrue Holiday",
+      "posicion": "G",
+      "lesion": "Day-To-Day",
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 31.4,
+        "pts": 13,
+        "reb": 4.2,
+        "ast": 4.8,
+        "triples": 2
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 30.3,
+        "pts": 15.1,
+        "reb": 4.3,
+        "ast": 5.2,
+        "triples": 2.4
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 28.55,
+        "pts": 14.2,
+        "reb": 3.95,
+        "ast": 4.55,
+        "triples": 2.45
+       },
+       "temporada": {
+        "pj": 25,
+        "min": 26.92,
+        "pts": 13.04,
+        "reb": 4.04,
+        "ast": 4.4,
+        "triples": 2.2
+       }
+      },
+      "ultimos_10": [
+       "2026-11-17 vs MIN: 25min 10p 4r 3a 2t",
+       "2026-11-18 vs MIN: 31min 23p 5r 6a 5t",
+       "2026-11-20 vs MIL: 31min 22p 2r 7a 2t",
+       "2026-11-22 vs NY: 31min 13p 9r 7a 1t",
+       "2026-11-24 vs PHI: 28min 18p 2r 5a 4t",
+       "2026-11-26 vs SA: 32min 11p 6r 7a 3t",
+       "2026-11-28 vs GS: 34min 12p 4r 6a 2t",
+       "2026-11-29 vs NO: 34min 20p 3r 0a 2t",
+       "2026-12-02 vs MIN: 30min 10p 3r 8a 1t",
+       "2026-12-04 vs UTAH: 27min 12p 5r 3a 2t"
+      ]
+     },
+     {
+      "jugador": "Damian Lillard",
+      "posicion": "G",
+      "lesion": "Out",
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 32.4,
+        "pts": 24,
+        "reb": 3.6,
+        "ast": 4,
+        "triples": 3.4
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 29.5,
+        "pts": 21.3,
+        "reb": 2.8,
+        "ast": 4.3,
+        "triples": 3.3
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 29.45,
+        "pts": 20.65,
+        "reb": 3.05,
+        "ast": 4.15,
+        "triples": 3.05
+       },
+       "temporada": {
+        "pj": 21,
+        "min": 28.95,
+        "pts": 20.38,
+        "reb": 2.95,
+        "ast": 4,
+        "triples": 3.05
+       }
+      },
+      "ultimos_10": [
+       "2026-11-08 vs SA: 20min 12p 0r 7a 2t",
+       "2026-11-11 vs OKC: 24min 25p 3r 3a 4t",
+       "2026-11-12 vs OKC: 32min 18p 3r 3a 2t",
+       "2026-11-14 vs SAC: 33min 29p 2r 6a 6t",
+       "2026-11-17 vs MIN: 24min 9p 2r 4a 2t",
+       "2026-11-18 vs MIN: 31min 25p 3r 5a 5t",
+       "2026-11-20 vs MIL: 35min 33p 6r 0a 5t",
+       "2026-11-22 vs NY: 33min 15p 3r 3a 1t",
+       "2026-11-24 vs PHI: 29min 18p 3r 5a 1t",
+       "2026-11-26 vs SA: 34min 29p 3r 7a 5t"
+      ]
+     },
+     {
+      "jugador": "Donovan Clingan",
+      "posicion": "C",
+      "lesion": null,
+      "promedios": {
+       "ult5": {
+        "pj": 5,
+        "min": 30.8,
+        "pts": 11.2,
+        "reb": 12,
+        "ast": 2,
+        "triples": 0.6
+       },
+       "ult10": {
+        "pj": 10,
+        "min": 29.4,
+        "pts": 12.2,
+        "reb": 12.6,
+        "ast": 2.7,
+        "triples": 0.7
+       },
+       "ult20": {
+        "pj": 20,
+        "min": 27.9,
+        "pts": 11.75,
+        "reb": 11.7,
+        "ast": 2.05,
+        "triples": 0.9
+       },
+       "temporada": {
+        "pj": 26,
+        "min": 26.12,
+        "pts": 10.69,
+        "reb": 10.88,
+        "ast": 2,
+        "triples": 0.77
+       }
+      },
+      "ultimos_10": [
+       "2026-11-17 vs MIN: 22min 10p 10r 1a 0t",
+       "2026-11-18 vs MIN: 32min 12p 12r 5a 0t",
+       "2026-11-20 vs MIL: 26min 7p 13r 2a 0t",
+       "2026-11-22 vs NY: 31min 22p 13r 4a 3t",
+       "2026-11-24 vs PHI: 29min 15p 18r 5a 1t",
+       "2026-11-26 vs SA: 21min 5p 8r 2a 0t",
+       "2026-11-28 vs GS: 31min 10p 12r 2a 1t",
+       "2026-11-29 vs NO: 36min 11p 13r 2a 2t",
+       "2026-12-02 vs MIN: 35min 17p 13r 3a 0t",
+       "2026-12-04 vs UTAH: 31min 13p 14r 1a 0t"
+      ]
+     },
+     {
+      "jugador": "Sidy Cissoko",
       "posicion": "G",
       "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
         "min": 29.8,
-        "pts": 11,
-        "reb": 2.8,
-        "ast": 5,
-        "triples": 0.6
+        "pts": 8.8,
+        "reb": 4,
+        "ast": 1.4,
+        "triples": 1.2
        },
        "ult10": {
         "pj": 10,
-        "min": 29.2,
-        "pts": 11,
-        "reb": 3.6,
-        "ast": 4.8,
-        "triples": 0.7
+        "min": 28.7,
+        "pts": 8.4,
+        "reb": 4,
+        "ast": 1.5,
+        "triples": 1.4
        },
        "ult20": {
         "pj": 20,
-        "min": 29.35,
-        "pts": 12.4,
-        "reb": 3.75,
-        "ast": 5.35,
-        "triples": 0.8
-       },
-       "temporada": {
-        "pj": 22,
-        "min": 28.55,
-        "pts": 12.41,
-        "reb": 3.82,
-        "ast": 5.18,
-        "triples": 0.91
-       }
-      },
-      "ultimos_10": [
-       "2026-11-10 vs PHX: 29min 15p 9r 6a 2t",
-       "2026-11-12 vs CHI: 31min 17p 4r 9a 2t",
-       "2026-11-14 vs GS: 17min 7p 5r 1a 0t",
-       "2026-11-18 vs DET: 34min 6p 2r 2a 0t",
-       "2026-11-20 vs LAC: 32min 10p 2r 5a 0t",
-       "2026-11-22 vs NO: 26min 5p 2r 10a 0t",
-       "2026-11-28 vs LAL: 30min 12p 5r 2a 0t",
-       "2026-11-29 vs BOS: 26min 2p 0r 3a 0t",
-       "2026-12-01 vs MIL: 34min 17p 4r 5a 1t",
-       "2026-12-03 vs TOR: 33min 19p 3r 5a 2t"
-      ]
-     },
-     {
-      "jugador": "Keldon Johnson",
-      "posicion": "F",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 22.4,
-        "pts": 6.6,
-        "reb": 5,
-        "ast": 1.4,
-        "triples": 0.8
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 23.2,
+        "min": 25.7,
         "pts": 8,
-        "reb": 5,
-        "ast": 2.2,
-        "triples": 0.7
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 24,
-        "pts": 8.45,
-        "reb": 5.3,
-        "ast": 2.4,
-        "triples": 0.5
-       },
-       "temporada": {
-        "pj": 27,
-        "min": 23.11,
-        "pts": 8.63,
-        "reb": 5.22,
-        "ast": 2.3,
-        "triples": 0.44
-       }
-      },
-      "ultimos_10": [
-       "2026-11-15 vs UTAH: 29min 11p 10r 2a 1t",
-       "2026-11-18 vs DET: 15min 4p 2r 1a 0t",
-       "2026-11-20 vs LAC: 27min 10p 5r 3a 0t",
-       "2026-11-22 vs NO: 23min 10p 4r 4a 2t",
-       "2026-11-24 vs SAC: 26min 12p 4r 5a 0t",
-       "2026-11-26 vs POR: 33min 3p 12r 2a 0t",
-       "2026-11-28 vs LAL: 19min 3p 4r 0a 1t",
-       "2026-11-29 vs BOS: 21min 9p 2r 1a 1t",
-       "2026-12-01 vs MIL: 21min 16p 4r 2a 2t",
-       "2026-12-03 vs TOR: 18min 2p 3r 2a 0t"
-      ]
-     },
-     {
-      "jugador": "Carter Bryant",
-      "posicion": "F",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 20.4,
-        "pts": 6.2,
-        "reb": 5.6,
-        "ast": 1.4,
-        "triples": 1.6
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 15.4,
-        "pts": 4.2,
         "reb": 3.6,
-        "ast": 0.9,
-        "triples": 1.1
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 13.95,
-        "pts": 4.55,
-        "reb": 2.35,
-        "ast": 0.85,
-        "triples": 1.15
+        "ast": 1.7,
+        "triples": 1.35
        },
        "temporada": {
         "pj": 26,
-        "min": 13.88,
-        "pts": 4.73,
-        "reb": 2.5,
-        "ast": 0.69,
-        "triples": 1.15
+        "min": 24.19,
+        "pts": 7.5,
+        "reb": 3.42,
+        "ast": 1.69,
+        "triples": 1.27
        }
       },
       "ultimos_10": [
-       "2026-11-15 vs UTAH: 5min 0p 1r 0a 0t",
-       "2026-11-18 vs DET: 2min 0p 0r 0a 0t",
-       "2026-11-20 vs LAC: 13min 3p 1r 0a 1t",
-       "2026-11-22 vs NO: 20min 8p 3r 0a 2t",
-       "2026-11-24 vs SAC: 12min 0p 3r 2a 0t",
-       "2026-11-26 vs POR: 14min 2p 6r 1a 0t",
-       "2026-11-28 vs LAL: 14min 3p 3r 0a 1t",
-       "2026-11-29 vs BOS: 25min 9p 8r 3a 3t",
-       "2026-12-01 vs MIL: 23min 12p 4r 1a 3t",
-       "2026-12-03 vs TOR: 26min 5p 7r 2a 1t"
+       "2026-11-17 vs MIN: 28min 5p 4r 3a 1t",
+       "2026-11-18 vs MIN: 32min 6p 5r 1a 2t",
+       "2026-11-20 vs MIL: 31min 13p 5r 3a 1t",
+       "2026-11-22 vs NY: 23min 11p 2r 1a 3t",
+       "2026-11-24 vs PHI: 24min 5p 4r 0a 1t",
+       "2026-11-26 vs SA: 30min 16p 4r 2a 4t",
+       "2026-11-28 vs GS: 30min 4p 3r 2a 0t",
+       "2026-11-29 vs NO: 36min 18p 6r 0a 2t",
+       "2026-12-02 vs MIN: 25min 4p 3r 1a 0t",
+       "2026-12-04 vs UTAH: 28min 2p 4r 2a 0t"
       ]
      },
      {
-      "jugador": "Luke Kornet",
-      "posicion": "C",
+      "jugador": "Scoot Henderson",
+      "posicion": "G",
       "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
-        "min": 14.6,
-        "pts": 3.4,
-        "reb": 2.8,
-        "ast": 1.8,
-        "triples": 0
+        "min": 29.8,
+        "pts": 17,
+        "reb": 4.4,
+        "ast": 3.2,
+        "triples": 1.8
        },
        "ult10": {
         "pj": 10,
-        "min": 15.4,
-        "pts": 4.3,
-        "reb": 3.1,
-        "ast": 1.6,
-        "triples": 0
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 15.3,
-        "pts": 3.95,
-        "reb": 4.05,
-        "ast": 1.45,
-        "triples": 0
-       },
-       "temporada": {
-        "pj": 27,
-        "min": 15.41,
-        "pts": 3.74,
-        "reb": 4.04,
-        "ast": 1.3,
-        "triples": 0
-       }
-      },
-      "ultimos_10": [
-       "2026-11-15 vs UTAH: 13min 2p 2r 0a 0t",
-       "2026-11-18 vs DET: 14min 2p 1r 1a 0t",
-       "2026-11-20 vs LAC: 15min 4p 0r 3a 0t",
-       "2026-11-22 vs NO: 10min 0p 3r 0a 0t",
-       "2026-11-24 vs SAC: 29min 18p 11r 3a 0t",
-       "2026-11-26 vs POR: 13min 4p 5r 3a 0t",
-       "2026-11-28 vs LAL: 13min 4p 2r 1a 0t",
-       "2026-11-29 vs BOS: 11min 0p 1r 3a 0t",
-       "2026-12-01 vs MIL: 23min 5p 3r 2a 0t",
-       "2026-12-03 vs TOR: 13min 4p 3r 0a 0t"
-      ]
-     }
-    ]
-   },
-   "local": {
-    "nombre": "Dallas Mavericks",
-    "record": [
-     "overall: 12-9",
-     "Home: 7-4",
-     "Road: 5-5"
-    ],
-    "lesiones": [
-     "Marcus Sasser: Out (Leg)",
-     "Caleb Martin: Out (Ankle)",
-     "Tarik Biberovic: Out (Heel)",
-     "Dereck Lively II: Out (Foot)",
-     "Sergio de Larrea: Out (Knee)"
-    ],
-    "ultimos_5": [
-     "2026-11-23 @ UTAH W 116-114",
-     "2026-11-25 @ DEN W 120-101",
-     "2026-11-28 @ PHX W 113-109",
-     "2026-12-01 vs BOS L 125-101",
-     "2026-12-03 vs ORL L 104-96"
-    ],
-    "rotacion": [
-     {
-      "jugador": "Cooper Flagg",
-      "posicion": "F",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 35,
-        "pts": 26.2,
-        "reb": 6.2,
-        "ast": 7.8,
-        "triples": 1.6
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 33.7,
-        "pts": 23.3,
-        "reb": 6,
-        "ast": 6.8,
+        "min": 27.7,
+        "pts": 15.1,
+        "reb": 3.5,
+        "ast": 2.4,
         "triples": 1.7
        },
        "ult20": {
         "pj": 20,
-        "min": 33.95,
-        "pts": 24.6,
-        "reb": 6.45,
-        "ast": 6.85,
-        "triples": 1.55
+        "min": 25.2,
+        "pts": 11.75,
+        "reb": 2.75,
+        "ast": 1.95,
+        "triples": 1.4
        },
        "temporada": {
-        "pj": 23,
-        "min": 32.74,
-        "pts": 23.96,
-        "reb": 6.57,
-        "ast": 6.57,
-        "triples": 1.52
+        "pj": 26,
+        "min": 23.62,
+        "pts": 11.65,
+        "reb": 2.42,
+        "ast": 2.08,
+        "triples": 1.42
        }
       },
       "ultimos_10": [
-       "2026-11-13 vs MIN: 27min 12p 7r 3a 1t",
-       "2026-11-15 vs BOS: 27min 17p 3r 4a 2t",
-       "2026-11-15 vs CLE: 38min 18p 8r 5a 0t",
-       "2026-11-19 vs GS: 34min 33p 5r 9a 3t",
-       "2026-11-22 vs LAC: 36min 22p 6r 8a 3t",
-       "2026-11-23 vs UTAH: 31min 28p 3r 4a 3t",
-       "2026-11-25 vs DEN: 31min 24p 6r 12a 1t",
-       "2026-11-28 vs PHX: 42min 34p 7r 8a 1t",
-       "2026-12-01 vs BOS: 31min 17p 7r 5a 2t",
-       "2026-12-03 vs ORL: 40min 28p 8r 10a 1t"
+       "2026-11-17 vs MIN: 23min 10p 1r 0a 0t",
+       "2026-11-18 vs MIN: 21min 9p 1r 1a 0t",
+       "2026-11-20 vs MIL: 35min 27p 7r 3a 5t",
+       "2026-11-22 vs NY: 23min 3p 1r 1a 0t",
+       "2026-11-24 vs PHI: 26min 17p 3r 3a 3t",
+       "2026-11-26 vs SA: 23min 10p 5r 1a 1t",
+       "2026-11-28 vs GS: 31min 18p 6r 7a 2t",
+       "2026-11-29 vs NO: 34min 20p 5r 4a 2t",
+       "2026-12-02 vs MIN: 28min 11p 3r 2a 0t",
+       "2026-12-04 vs UTAH: 33min 26p 3r 2a 4t"
       ]
      },
      {
-      "jugador": "Kyrie Irving",
+      "jugador": "Ja Morant",
       "posicion": "G",
       "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
-        "min": 32.4,
-        "pts": 16.4,
-        "reb": 3.8,
-        "ast": 5.6,
-        "triples": 1.8
+        "min": 27.4,
+        "pts": 17.4,
+        "reb": 2,
+        "ast": 4.8,
+        "triples": 1.6
        },
        "ult10": {
         "pj": 10,
-        "min": 32.2,
-        "pts": 19.9,
-        "reb": 3.7,
-        "ast": 5,
-        "triples": 2.8
+        "min": 25.1,
+        "pts": 15.1,
+        "reb": 2.3,
+        "ast": 5.3,
+        "triples": 1.5
        },
        "ult20": {
-        "pj": 19,
-        "min": 30.37,
-        "pts": 20.21,
-        "reb": 3.53,
-        "ast": 4.68,
-        "triples": 2.95
+        "pj": 11,
+        "min": 24.55,
+        "pts": 14.45,
+        "reb": 2.27,
+        "ast": 5.27,
+        "triples": 1.36
        },
        "temporada": {
-        "pj": 19,
-        "min": 30.37,
-        "pts": 20.21,
-        "reb": 3.53,
-        "ast": 4.68,
-        "triples": 2.95
+        "pj": 11,
+        "min": 24.55,
+        "pts": 14.45,
+        "reb": 2.27,
+        "ast": 5.27,
+        "triples": 1.36
        }
       },
       "ultimos_10": [
-       "2026-11-09 vs BKN: 29min 21p 3r 4a 2t",
-       "2026-11-10 vs IND: 38min 35p 0r 4a 7t",
-       "2026-11-13 vs MIN: 27min 10p 3r 4a 2t",
-       "2026-11-15 vs CLE: 37min 34p 6r 5a 7t",
-       "2026-11-19 vs GS: 29min 17p 6r 5a 1t",
-       "2026-11-22 vs LAC: 35min 25p 6r 4a 3t",
-       "2026-11-23 vs UTAH: 27min 16p 1r 8a 4t",
-       "2026-11-25 vs DEN: 34min 11p 5r 6a 1t",
-       "2026-12-01 vs BOS: 29min 15p 2r 4a 1t",
-       "2026-12-03 vs ORL: 37min 15p 5r 6a 0t"
+       "2026-10-12 vs LON: 14min 5p 0r 5a 1t",
+       "2026-10-14 vs SAC: 23min 14p 2r 6a 0t",
+       "2026-10-17 vs GS: 27min 19p 3r 3a 3t",
+       "2026-10-22 vs PHX: 23min 14p 5r 8a 2t",
+       "2026-10-24 vs SAC: 27min 12p 3r 7a 1t",
+       "2026-10-28 vs LAL: 31min 23p 0r 4a 1t",
+       "2026-10-30 vs MEM: 23min 14p 2r 3a 2t",
+       "2026-11-29 vs NO: 28min 24p 3r 10a 2t",
+       "2026-12-02 vs MIN: 29min 12p 4r 3a 1t",
+       "2026-12-04 vs UTAH: 26min 14p 1r 4a 2t"
       ]
      },
      {
-      "jugador": "P.J. Washington",
-      "posicion": "F",
-      "lesion": null,
+      "jugador": "Shaedon Sharpe",
+      "posicion": "G",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
-        "min": 28,
-        "pts": 14.4,
-        "reb": 6.4,
-        "ast": 1,
-        "triples": 2.4
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 26.7,
-        "pts": 11.9,
-        "reb": 5.7,
-        "ast": 1.1,
-        "triples": 1.9
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 30.3,
-        "pts": 13.45,
-        "reb": 6.65,
-        "ast": 1.2,
-        "triples": 2.15
-       },
-       "temporada": {
-        "pj": 22,
-        "min": 29,
-        "pts": 12.73,
-        "reb": 6.45,
-        "ast": 1.23,
-        "triples": 2.05
-       }
-      },
-      "ultimos_10": [
-       "2026-11-09 vs BKN: 25min 6p 5r 0a 2t",
-       "2026-11-10 vs IND: 35min 13p 9r 1a 2t",
-       "2026-11-13 vs MIN: 16min 10p 3r 0a 1t",
-       "2026-11-15 vs BOS: 25min 8p 5r 4a 0t",
-       "2026-11-15 vs CLE: 26min 10p 3r 1a 2t",
-       "2026-11-19 vs GS: 25min 21p 5r 2a 5t",
-       "2026-11-25 vs DEN: 25min 14p 6r 0a 1t",
-       "2026-11-28 vs PHX: 25min 7p 6r 1a 1t",
-       "2026-12-01 vs BOS: 21min 11p 7r 2a 1t",
-       "2026-12-03 vs ORL: 44min 19p 8r 0a 4t"
-      ]
-     },
-     {
-      "jugador": "Zaccharie Risacher",
-      "posicion": "F",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 25.4,
-        "pts": 9.2,
-        "reb": 4.8,
-        "ast": 1,
+        "min": 13.6,
+        "pts": 7.2,
+        "reb": 1.6,
+        "ast": 0.6,
         "triples": 0.6
        },
        "ult10": {
         "pj": 10,
-        "min": 24,
-        "pts": 10.5,
-        "reb": 4.7,
-        "ast": 0.9,
-        "triples": 1.1
+        "min": 16.6,
+        "pts": 8.6,
+        "reb": 1.7,
+        "ast": 1.3,
+        "triples": 0.9
        },
        "ult20": {
         "pj": 20,
-        "min": 24,
-        "pts": 8.95,
-        "reb": 4.75,
-        "ast": 1.1,
-        "triples": 1
+        "min": 24.25,
+        "pts": 15.75,
+        "reb": 3.3,
+        "ast": 2.1,
+        "triples": 1.85
        },
        "temporada": {
-        "pj": 25,
-        "min": 24.2,
-        "pts": 9.28,
-        "reb": 4.84,
-        "ast": 1.28,
-        "triples": 0.92
+        "pj": 60,
+        "min": 27.85,
+        "pts": 19.45,
+        "reb": 4.08,
+        "ast": 2.38,
+        "triples": 1.95
        }
       },
       "ultimos_10": [
-       "2026-11-13 vs MIN: 25min 22p 6r 3a 4t",
-       "2026-11-15 vs BOS: 27min 18p 5r 0a 1t",
-       "2026-11-15 vs CLE: 14min 5p 2r 0a 1t",
-       "2026-11-19 vs GS: 18min 3p 3r 0a 1t",
-       "2026-11-22 vs LAC: 29min 11p 7r 1a 1t",
-       "2026-11-23 vs UTAH: 28min 15p 8r 2a 0t",
-       "2026-11-25 vs DEN: 21min 12p 6r 1a 1t",
-       "2026-11-28 vs PHX: 31min 10p 6r 1a 1t",
-       "2026-12-01 vs BOS: 25min 3p 2r 1a 1t",
-       "2026-12-03 vs ORL: 22min 6p 2r 0a 0t"
+       "2026-02-04 vs PHX: 31min 19p 1r 1a 2t",
+       "2026-02-07 vs MEM: 14min 2p 2r 2a 0t",
+       "2026-04-11 vs LAC: 15min 8p 4r 2a 2t",
+       "2026-04-13 vs SAC: 17min 9p 1r 4a 0t",
+       "2026-04-15 vs PHX: 21min 12p 1r 1a 2t",
+       "2026-04-20 vs SA: 22min 10p 1r 2a 0t",
+       "2026-04-22 vs SA: 13min 9p 1r 0a 1t",
+       "2026-04-25 vs SA: 14min 4p 3r 1a 0t",
+       "2026-04-26 vs SA: 13min 8p 3r 0a 1t",
+       "2026-04-29 vs SA: 6min 5p 0r 0a 1t"
       ]
      },
      {
-      "jugador": "Caleb Martin",
-      "posicion": "F",
+      "jugador": "Robert Williams III",
+      "posicion": "C",
       "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
-        "min": 22.6,
-        "pts": 7.8,
-        "reb": 4.4,
-        "ast": 3.6,
-        "triples": 1.8
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 23.9,
-        "pts": 7.5,
-        "reb": 4.2,
-        "ast": 3.8,
-        "triples": 1.5
-       },
-       "ult20": {
-        "pj": 18,
-        "min": 21,
-        "pts": 5.94,
-        "reb": 3.44,
-        "ast": 2.61,
-        "triples": 1.17
-       },
-       "temporada": {
-        "pj": 18,
-        "min": 21,
-        "pts": 5.94,
-        "reb": 3.44,
-        "ast": 2.61,
-        "triples": 1.17
-       }
-      },
-      "ultimos_10": [
-       "2026-11-09 vs BKN: 19min 2p 2r 2a 0t",
-       "2026-11-10 vs IND: 19min 0p 3r 5a 0t",
-       "2026-11-13 vs MIN: 21min 7p 2r 5a 1t",
-       "2026-11-15 vs BOS: 34min 12p 5r 5a 4t",
-       "2026-11-15 vs CLE: 33min 15p 8r 3a 1t",
-       "2026-11-19 vs GS: 20min 8p 5r 3a 2t",
-       "2026-11-22 vs LAC: 20min 0p 4r 3a 0t",
-       "2026-11-23 vs UTAH: 29min 13p 6r 4a 3t",
-       "2026-11-25 vs DEN: 30min 13p 4r 4a 3t",
-       "2026-11-28 vs PHX: 14min 5p 3r 4a 1t"
-      ]
-     },
-     {
-      "jugador": "Daniel Gafford",
-      "posicion": "F",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 25.4,
-        "pts": 7.6,
-        "reb": 5.4,
-        "ast": 2.2,
+        "min": 17.2,
+        "pts": 6.4,
+        "reb": 5.6,
+        "ast": 1,
         "triples": 0
        },
        "ult10": {
         "pj": 10,
-        "min": 23.4,
-        "pts": 7,
-        "reb": 5.3,
-        "ast": 2,
-        "triples": 0.1
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 22.75,
-        "pts": 8.7,
-        "reb": 5.55,
-        "ast": 2.05,
-        "triples": 0.1
-       },
-       "temporada": {
-        "pj": 24,
-        "min": 21.54,
-        "pts": 8.25,
-        "reb": 5.13,
-        "ast": 1.79,
-        "triples": 0.13
-       }
-      },
-      "ultimos_10": [
-       "2026-11-13 vs MIN: 16min 3p 3r 1a 0t",
-       "2026-11-15 vs BOS: 19min 3p 4r 2a 0t",
-       "2026-11-15 vs CLE: 17min 10p 3r 1a 1t",
-       "2026-11-19 vs GS: 24min 6p 6r 2a 0t",
-       "2026-11-22 vs LAC: 31min 10p 10r 3a 0t",
-       "2026-11-23 vs UTAH: 28min 10p 4r 4a 0t",
-       "2026-11-25 vs DEN: 27min 13p 6r 3a 0t",
-       "2026-11-28 vs PHX: 21min 8p 8r 1a 0t",
-       "2026-12-01 vs BOS: 18min 2p 1r 3a 0t",
-       "2026-12-03 vs ORL: 33min 5p 8r 0a 0t"
-      ]
-     },
-     {
-      "jugador": "Naji Marshall",
-      "posicion": "F",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 23.4,
-        "pts": 9.4,
-        "reb": 1.8,
-        "ast": 2.6,
-        "triples": 0.8
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 23.4,
-        "pts": 10.1,
-        "reb": 2.3,
-        "ast": 2.7,
-        "triples": 1
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 23.3,
-        "pts": 10.15,
-        "reb": 2.5,
-        "ast": 3.45,
-        "triples": 0.9
-       },
-       "temporada": {
-        "pj": 22,
-        "min": 23.09,
-        "pts": 10.59,
-        "reb": 2.45,
-        "ast": 3.27,
-        "triples": 0.91
-       }
-      },
-      "ultimos_10": [
-       "2026-11-13 vs MIN: 23min 13p 1r 4a 1t",
-       "2026-11-15 vs BOS: 23min 13p 2r 2a 3t",
-       "2026-11-15 vs CLE: 30min 12p 3r 5a 0t",
-       "2026-11-19 vs GS: 27min 12p 5r 2a 2t",
-       "2026-11-22 vs LAC: 14min 4p 3r 1a 0t",
-       "2026-11-23 vs UTAH: 25min 6p 0r 4a 1t",
-       "2026-11-25 vs DEN: 22min 14p 1r 2a 1t",
-       "2026-11-28 vs PHX: 31min 14p 2r 5a 2t",
-       "2026-12-01 vs BOS: 20min 9p 1r 0a 0t",
-       "2026-12-03 vs ORL: 19min 4p 5r 2a 0t"
-      ]
-     },
-     {
-      "jugador": "Tarik Biberovic",
-      "posicion": "F",
-      "lesion": "Out",
-      "promedios": {
-       "ult5": {
-        "pj": 3,
-        "min": 19.33,
-        "pts": 8.33,
-        "reb": 3,
-        "ast": 2,
-        "triples": 2
-       },
-       "ult10": {
-        "pj": 3,
-        "min": 19.33,
-        "pts": 8.33,
-        "reb": 3,
-        "ast": 2,
-        "triples": 2
-       },
-       "ult20": {
-        "pj": 3,
-        "min": 19.33,
-        "pts": 8.33,
-        "reb": 3,
-        "ast": 2,
-        "triples": 2
-       },
-       "temporada": {
-        "pj": 3,
-        "min": 19.33,
-        "pts": 8.33,
-        "reb": 3,
-        "ast": 2,
-        "triples": 2
-       }
-      },
-      "ultimos_10": [
-       "2026-10-09 vs HOU: 19min 9p 3r 2a 3t",
-       "2026-10-11 vs HOU: 13min 8p 2r 1a 2t",
-       "2026-10-15 vs NO: 26min 8p 4r 3a 1t"
-      ]
-     },
-     {
-      "jugador": "Walter Clayton Jr.",
-      "posicion": "G",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
         "min": 16.6,
-        "pts": 5.4,
-        "reb": 1.2,
-        "ast": 2.4,
-        "triples": 0.8
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 19.3,
-        "pts": 7.1,
-        "reb": 2,
-        "ast": 2.9,
-        "triples": 1.1
+        "pts": 6.1,
+        "reb": 5.6,
+        "ast": 1,
+        "triples": 0
        },
        "ult20": {
-        "pj": 20,
-        "min": 17.95,
-        "pts": 7.15,
-        "reb": 2.6,
-        "ast": 3.15,
-        "triples": 1.2
+        "pj": 18,
+        "min": 16.39,
+        "pts": 6.72,
+        "reb": 6.22,
+        "ast": 0.94,
+        "triples": 0
        },
        "temporada": {
-        "pj": 24,
-        "min": 16.96,
-        "pts": 6.88,
-        "reb": 2.42,
-        "ast": 3.13,
-        "triples": 1.08
+        "pj": 18,
+        "min": 16.39,
+        "pts": 6.72,
+        "reb": 6.22,
+        "ast": 0.94,
+        "triples": 0
        }
       },
       "ultimos_10": [
-       "2026-11-13 vs MIN: 22min 5p 1r 4a 0t",
-       "2026-11-15 vs BOS: 23min 13p 4r 3a 3t",
-       "2026-11-15 vs CLE: 13min 2p 2r 2a 0t",
-       "2026-11-19 vs GS: 27min 8p 2r 7a 2t",
-       "2026-11-22 vs LAC: 25min 16p 5r 1a 2t",
-       "2026-11-23 vs UTAH: 21min 9p 0r 3a 2t",
-       "2026-11-25 vs DEN: 14min 5p 2r 2a 1t",
-       "2026-11-28 vs PHX: 18min 9p 0r 3a 1t",
-       "2026-12-01 vs BOS: 18min 2p 2r 3a 0t",
-       "2026-12-03 vs ORL: 12min 2p 2r 1a 0t"
-      ]
-     },
-     {
-      "jugador": "Morez Johnson Jr.",
-      "posicion": "F",
-      "lesion": null,
-      "promedios": {
-       "ult5": {
-        "pj": 5,
-        "min": 20.6,
-        "pts": 7.6,
-        "reb": 5.4,
-        "ast": 2,
-        "triples": 0.4
-       },
-       "ult10": {
-        "pj": 10,
-        "min": 18.9,
-        "pts": 5.6,
-        "reb": 4.5,
-        "ast": 1.7,
-        "triples": 0.3
-       },
-       "ult20": {
-        "pj": 20,
-        "min": 18,
-        "pts": 6.6,
-        "reb": 4.8,
-        "ast": 1.5,
-        "triples": 0.25
-       },
-       "temporada": {
-        "pj": 22,
-        "min": 17.55,
-        "pts": 6.36,
-        "reb": 4.77,
-        "ast": 1.5,
-        "triples": 0.27
-       }
-      },
-      "ultimos_10": [
-       "2026-11-13 vs MIN: 13min 0p 2r 0a 0t",
-       "2026-11-15 vs BOS: 26min 2p 6r 4a 0t",
-       "2026-11-15 vs CLE: 15min 4p 2r 0a 0t",
-       "2026-11-19 vs GS: 15min 3p 1r 1a 0t",
-       "2026-11-22 vs LAC: 17min 9p 7r 2a 1t",
-       "2026-11-23 vs UTAH: 20min 7p 6r 2a 1t",
-       "2026-11-25 vs DEN: 19min 9p 10r 1a 1t",
-       "2026-11-28 vs PHX: 26min 4p 4r 4a 0t",
-       "2026-12-01 vs BOS: 23min 8p 4r 2a 0t",
-       "2026-12-03 vs ORL: 15min 10p 3r 1a 0t"
+       "2026-11-07 vs LAL: 16min 9p 5r 2a 0t",
+       "2026-11-11 vs OKC: 15min 6p 4r 0a 0t",
+       "2026-11-12 vs OKC: 17min 10p 7r 0a 0t",
+       "2026-11-14 vs SAC: 17min 2p 7r 1a 0t",
+       "2026-11-17 vs MIN: 15min 2p 5r 2a 0t",
+       "2026-11-18 vs MIN: 16min 6p 8r 4a 0t",
+       "2026-11-22 vs NY: 17min 4p 3r 0a 0t",
+       "2026-11-24 vs PHI: 16min 6p 6r 1a 0t",
+       "2026-11-26 vs SA: 21min 4p 3r 0a 0t",
+       "2026-11-28 vs GS: 16min 12p 8r 0a 0t"
       ]
      }
     ]
    }
   }
  ],
- "errores": [],
- "generado_utc": "2026-12-05T02:24:10.694Z"
+ "errores": [
+  "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog"
+ ],
+ "generado_utc": "2026-12-05T19:11:22.816Z"
 }
