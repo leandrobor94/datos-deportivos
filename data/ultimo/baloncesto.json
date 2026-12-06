@@ -9,7 +9,7 @@
    "nota": "NBA Cup - Quarterfinals",
    "inicio_utc": "2026-12-06T00:30Z",
    "inicio_colombia": "2026-12-05 19:30",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Little Caesars Arena",
    "serie_temporada": [
     "DET leads series 1-0"
@@ -22,13 +22,7 @@
      "Road: 7-6"
     ],
     "lesiones": [],
-    "ultimos_5": [
-     "2026-11-25 @ WSH W 131-116",
-     "2026-11-28 vs ATL L 87-86",
-     "2026-11-29 @ SA L 126-105",
-     "2026-12-01 @ DAL W 125-101",
-     "2026-12-03 vs CHA W 105-99"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Jayson Tatum",
@@ -547,13 +541,7 @@
      "Jalen Duren: Out (Ankle)",
      "Taurean Prince: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-11-25 @ ORL W 104-86",
-     "2026-11-28 vs MIL W 113-98",
-     "2026-11-29 vs ORL L 108-101",
-     "2026-12-01 vs DEN W 112-99",
-     "2026-12-03 vs MEM W 97-89"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Cade Cunningham",
@@ -2147,5 +2135,5 @@
  "errores": [
   "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog"
  ],
- "generado_utc": "2026-12-05T22:27:45.196Z"
+ "generado_utc": "2026-12-06T01:38:37.169Z"
 }
