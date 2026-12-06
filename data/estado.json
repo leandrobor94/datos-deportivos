@@ -1,7 +1,7 @@
 {
  "futbol": {
   "fecha": "2026-12-06",
-  "generado_utc": "2026-12-06T21:28:54.154Z",
+  "generado_utc": "2026-12-06T22:28:13.921Z",
   "partidos": 0,
   "errores": 2,
   "primeros_errores": [
@@ -12,7 +12,7 @@
  },
  "beisbol": {
   "fecha": "2026-12-06",
-  "generado_utc": "2026-12-06T21:28:54.307Z",
+  "generado_utc": "2026-12-06T22:28:14.105Z",
   "partidos": 0,
   "errores": 0,
   "primeros_errores": [],
@@ -20,12 +20,12 @@
  },
  "baloncesto": {
   "fecha": "2026-12-06",
-  "generado_utc": "2026-12-06T21:29:04.405Z",
+  "generado_utc": "2026-12-06T22:28:24.686Z",
   "partidos": 7,
   "errores": 1,
   "primeros_errores": [
    "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog"
   ],
-  "segundos": 10
+  "segundos": 11
  }
 }

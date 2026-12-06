@@ -1067,7 +1067,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-06T22:00Z",
    "inicio_colombia": "2026-12-06 17:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Delta Center",
    "serie_temporada": [
     "Regular Season Series"
@@ -1082,13 +1082,7 @@
     "lesiones": [
      "Myles Turner: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-11-26 vs BKN L 104-97",
-     "2026-11-28 @ DET L 113-98",
-     "2026-11-29 vs OKC W 119-111",
-     "2026-12-01 vs SA W 132-125",
-     "2026-12-03 vs NY W 114-103"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Tyler Herro",
@@ -1615,13 +1609,7 @@
      "Lauri Markkanen: Out (Hand)",
      "Jaren Jackson Jr.: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-11-24 @ LAL L 109-94",
-     "2026-11-28 vs DEN L 120-107",
-     "2026-11-29 vs PHX W 112-105",
-     "2026-12-02 @ GS W 114-110",
-     "2026-12-04 @ POR L 118-109"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Keyonte George",
@@ -2677,8 +2665,7 @@
      "Road: 3-7"
     ],
     "lesiones": [
-     "Meleek Thomas: Day-To-Day (Illness)",
-     "Jarrett Allen: Day-To-Day (Oblique)",
+     "Meleek Thomas: Out (Illness)",
      "Norchad Omier: Out (Foot)",
      "Nae'Qwan Tomlin: Out (Back)",
      "Evan Mobley: Out (Toe)"
@@ -2847,7 +2834,7 @@
      {
       "jugador": "Jarrett Allen",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3102,7 +3089,7 @@
      {
       "jugador": "Meleek Thomas",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3756,8 +3743,8 @@
      "Road: 5-5"
     ],
     "lesiones": [
+     "OG Anunoby: Out (Hamstring)",
      "Jordan Clarkson: Out (Foot)",
-     "OG Anunoby: Day-To-Day (Hamstring)",
      "Jaden Akins: Day-To-Day (Ankle)"
     ],
     "ultimos_5": [
@@ -3822,7 +3809,7 @@
      {
       "jugador": "OG Anunoby",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4774,7 +4761,7 @@
      "Road: 8-2"
     ],
     "lesiones": [
-     "Jaden McDaniels: Day-To-Day (Illness)",
+     "Jaden McDaniels: Out (Illness)",
      "LaMelo Ball: Out (Ankle)",
      "Jaylen Clark: Out (Hamstring)",
      "Donte DiVincenzo: Out (Achilles)",
@@ -4842,7 +4829,7 @@
      {
       "jugador": "Jaden McDaniels",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -7381,5 +7368,5 @@
  "errores": [
   "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog"
  ],
- "generado_utc": "2026-12-06T21:29:04.405Z"
+ "generado_utc": "2026-12-06T22:28:24.686Z"
 }
