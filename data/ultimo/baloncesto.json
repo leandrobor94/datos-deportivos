@@ -9,7 +9,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-06T20:30Z",
    "inicio_colombia": "2026-12-06 15:30",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Toyota Center (Houston)",
    "serie_temporada": [
     "Series tied 1-1"
@@ -25,13 +25,7 @@
      "Dejounte Murray: Out (Not Injury Related)",
      "Mark Williams: Out (Shoulder)"
     ],
-    "ultimos_5": [
-     "2026-11-26 @ HOU L 116-104",
-     "2026-11-28 vs DAL L 113-109",
-     "2026-11-29 @ UTAH L 112-105",
-     "2026-12-02 vs LAC L 104-94",
-     "2026-12-03 vs SAC W 116-101"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Devin Booker",
@@ -552,17 +546,8 @@
      "Home: 12-1",
      "Road: 5-4"
     ],
-    "lesiones": [
-     "Tari Eason: Day-To-Day (Illness)",
-     "Isaiah Crawford: Day-To-Day (Knee)"
-    ],
-    "ultimos_5": [
-     "2026-11-24 vs LAC W 116-104",
-     "2026-11-26 vs PHX W 116-104",
-     "2026-11-29 vs PHI W 131-93",
-     "2026-12-01 vs LAL W 110-105",
-     "2026-12-02 vs TOR W 119-114"
-    ],
+    "lesiones": [],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Kevin Durant",
@@ -822,7 +807,7 @@
      {
       "jugador": "Tari Eason",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -1095,7 +1080,6 @@
      "Road: 1-9"
     ],
     "lesiones": [
-     "Kasparas Jakucionis: Out (Coach's Decision)",
      "Myles Turner: Out (Knee)"
     ],
     "ultimos_5": [
@@ -7397,5 +7381,5 @@
  "errores": [
   "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog"
  ],
- "generado_utc": "2026-12-06T19:11:21.528Z"
+ "generado_utc": "2026-12-06T21:29:04.405Z"
 }
