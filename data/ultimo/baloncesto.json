@@ -1080,7 +1080,7 @@
    "estado": "Scheduled",
    "estadio": "FedExForum",
    "serie_temporada": [
-    "Series starts 12/8"
+    "Regular Season Series"
    ],
    "visitante": {
     "nombre": "San Antonio Spurs",
@@ -1090,6 +1090,7 @@
      "Road: 9-2"
     ],
     "lesiones": [
+     "Luke Kornet: Out (Personal)",
      "Tobias Harris: Out (Calf)",
      "Jayden Quaintance: Out (Knee)"
     ],
@@ -1563,7 +1564,7 @@
      {
       "jugador": "Luke Kornet",
       "posicion": "C",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -1621,10 +1622,10 @@
      "Road: 11-3"
     ],
     "lesiones": [
+     "Ty Jerome: Out (Hamstring)",
      "Cedric Coward: Day-To-Day (Calf)",
      "Jerami Grant: Out (Calf)",
      "Scotty Pippen Jr.: Out (Back)",
-     "Ty Jerome: Day-To-Day (Hamstring)",
      "Cameron Boozer: Out (Ankle)"
     ],
     "ultimos_5": [
@@ -1740,7 +1741,7 @@
      {
       "jugador": "Ty Jerome",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2152,5 +2153,5 @@
  "errores": [
   "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog"
  ],
- "generado_utc": "2026-12-08T06:44:14.191Z"
+ "generado_utc": "2026-12-08T22:18:28.778Z"
 }
