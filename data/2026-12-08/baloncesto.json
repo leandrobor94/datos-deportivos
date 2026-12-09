@@ -9,7 +9,7 @@
    "nota": "NBA Cup - Semifinals",
    "inicio_utc": "2026-12-09T00:00Z",
    "inicio_colombia": "2026-12-08 19:00",
-   "estado": "In Progress",
+   "estado": "Halftime",
    "estadio": "State Farm Arena",
    "serie_temporada": [
     "ATL leads series 1-0"
@@ -2141,5 +2141,5 @@
  "errores": [
   "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog"
  ],
- "generado_utc": "2026-12-09T00:18:33.114Z"
+ "generado_utc": "2026-12-09T01:26:56.591Z"
 }
