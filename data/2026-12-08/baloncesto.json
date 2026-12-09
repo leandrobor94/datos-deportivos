@@ -9,7 +9,7 @@
    "nota": "NBA Cup - Semifinals",
    "inicio_utc": "2026-12-09T00:00Z",
    "inicio_colombia": "2026-12-08 19:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "State Farm Arena",
    "serie_temporada": [
     "ATL leads series 1-0"
@@ -22,13 +22,7 @@
      "Road: 8-6"
     ],
     "lesiones": [],
-    "ultimos_5": [
-     "2026-11-28 vs ATL L 87-86",
-     "2026-11-29 @ SA L 126-105",
-     "2026-12-01 @ DAL W 125-101",
-     "2026-12-03 vs CHA W 105-99",
-     "2026-12-06 @ DET W 117-103"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Jayson Tatum",
@@ -549,13 +543,7 @@
      "Mouhamed Gueye: Out (Foot)",
      "Henri Veesaar: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-11-28 @ BOS W 87-86",
-     "2026-11-29 @ NY W 132-108",
-     "2026-12-02 @ MIA L 105-100",
-     "2026-12-03 vs IND L 127-119",
-     "2026-12-05 vs PHI W 107-98"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Dyson Daniels",
@@ -2153,5 +2141,5 @@
  "errores": [
   "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog"
  ],
- "generado_utc": "2026-12-08T22:18:28.778Z"
+ "generado_utc": "2026-12-09T00:18:33.114Z"
 }
