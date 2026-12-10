@@ -1,18 +1,18 @@
 {
  "futbol": {
   "fecha": "2026-12-10",
-  "generado_utc": "2026-12-10T05:56:11.155Z",
+  "generado_utc": "2026-12-10T08:48:31.891Z",
   "partidos": 0,
   "errores": 2,
   "primeros_errores": [
-   "calendario 401 https://www.fotmob.com/api/data/matches?date=20261210",
-   "calendario 401 https://www.fotmob.com/api/data/matches?date=20261211"
+   "calendario 401 https://www.fotmob.com/api/data/matches?date=20261211",
+   "calendario 401 https://www.fotmob.com/api/data/matches?date=20261210"
   ],
   "segundos": 10
  },
  "beisbol": {
   "fecha": "2026-12-10",
-  "generado_utc": "2026-12-10T05:56:11.353Z",
+  "generado_utc": "2026-12-10T08:48:32.065Z",
   "partidos": 0,
   "errores": 0,
   "primeros_errores": [],
@@ -20,12 +20,12 @@
  },
  "baloncesto": {
   "fecha": "2026-12-10",
-  "generado_utc": "2026-12-10T05:56:25.031Z",
+  "generado_utc": "2026-12-10T08:48:44.438Z",
   "partidos": 13,
   "errores": 1,
   "primeros_errores": [
    "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog"
   ],
-  "segundos": 14
+  "segundos": 12
  }
 }
