@@ -1,29 +1,31 @@
 {
  "futbol": {
-  "fecha": "2026-12-09",
-  "generado_utc": "2026-12-10T04:33:01.574Z",
+  "fecha": "2026-12-10",
+  "generado_utc": "2026-12-10T05:56:11.155Z",
   "partidos": 0,
   "errores": 2,
   "primeros_errores": [
-   "calendario 401 https://www.fotmob.com/api/data/matches?date=20261209",
-   "calendario 401 https://www.fotmob.com/api/data/matches?date=20261210"
+   "calendario 401 https://www.fotmob.com/api/data/matches?date=20261210",
+   "calendario 401 https://www.fotmob.com/api/data/matches?date=20261211"
   ],
   "segundos": 10
  },
  "beisbol": {
-  "fecha": "2026-12-09",
-  "generado_utc": "2026-12-10T04:33:01.719Z",
+  "fecha": "2026-12-10",
+  "generado_utc": "2026-12-10T05:56:11.353Z",
   "partidos": 0,
   "errores": 0,
   "primeros_errores": [],
   "segundos": 0
  },
  "baloncesto": {
-  "fecha": "2026-12-09",
-  "generado_utc": "2026-12-10T04:33:01.932Z",
-  "partidos": 0,
-  "errores": 0,
-  "primeros_errores": [],
-  "segundos": 0
+  "fecha": "2026-12-10",
+  "generado_utc": "2026-12-10T05:56:25.031Z",
+  "partidos": 13,
+  "errores": 1,
+  "primeros_errores": [
+   "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog"
+  ],
+  "segundos": 14
  }
 }
