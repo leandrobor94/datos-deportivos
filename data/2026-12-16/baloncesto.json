@@ -3239,7 +3239,7 @@
      "Road: 4-9"
     ],
     "lesiones": [
-     "Stephen Curry: Day-To-Day (Elbow)",
+     "Stephen Curry: Out (Elbow)",
      "Draymond Green: Day-To-Day (Shoulder)",
      "Moses Moody: Out (Knee)",
      "Jimmy Butler III: Out (Knee)",
@@ -3460,7 +3460,7 @@
      {
       "jugador": "Stephen Curry",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -9120,11 +9120,11 @@
      "Road: 11-3"
     ],
     "lesiones": [
+     "Quinten Post: Day-To-Day (Ankle)",
      "Karim Lopez: Out (Hamstring)",
      "Lawson Lovering: Day-To-Day (Toe)",
      "Ty Jerome: Out (Hamstring)",
-     "Cameron Boozer: Out (Ankle)",
-     "GG Jackson: Out (Foot)"
+     "Cameron Boozer: Out (Ankle)"
     ],
     "ultimos_5": [
      "2026-12-03 @ DET L 97-89",
@@ -13893,5 +13893,5 @@
   "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog",
   "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog"
  ],
- "generado_utc": "2026-12-16T20:14:20.380Z"
+ "generado_utc": "2026-12-16T21:55:34.165Z"
 }
