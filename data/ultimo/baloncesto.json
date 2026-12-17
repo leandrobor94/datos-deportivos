@@ -556,9 +556,9 @@
      "Road: 5-8"
     ],
     "lesiones": [
+     "Johnny Furphy: Out (Knee)",
      "Tyrese Haliburton: Out (Leg)",
      "T.J. McConnell: Day-To-Day (Hamstring)",
-     "Johnny Furphy: Out (Knee)",
      "Quenton Jackson: Out (Foot)",
      "Ben Sheppard: Out (Knee)"
     ],
@@ -1098,11 +1098,11 @@
      "Road: 6-5"
     ],
     "lesiones": [
+     "Sergio de Larrea: Out (Knee)",
      "Tobi Lawal: Day-To-Day (Ankle)",
      "Jett Howard: Out (Knee)",
      "Kyrie Irving: Out (Knee)",
-     "P.J. Washington: Out (Finger)",
-     "Sergio de Larrea: Out (Knee)"
+     "P.J. Washington: Out (Finger)"
     ],
     "ultimos_5": [
      "2026-12-03 vs ORL L 104-96",
@@ -2703,9 +2703,9 @@
      "Road: 8-6"
     ],
     "lesiones": [
-     "Rui Hachimura: Day-To-Day (Not Injury Related)",
-     "Derrick Jones Jr.: Day-To-Day (Not Injury Related)",
-     "Kris Dunn: Day-To-Day (Not Injury Related)",
+     "Rui Hachimura: Out (Not Injury Related)",
+     "Derrick Jones Jr.: Out (Not Injury Related)",
+     "Kris Dunn: Out (Not Injury Related)",
      "Spencer Jones: Out (Thumb)"
     ],
     "ultimos_5": [
@@ -2872,7 +2872,7 @@
      {
       "jugador": "Rui Hachimura",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2974,7 +2974,7 @@
      {
       "jugador": "Derrick Jones Jr.",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3076,7 +3076,7 @@
      {
       "jugador": "Kris Dunn",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3231,5 +3231,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-17T18:38:06.212Z"
+ "generado_utc": "2026-12-17T19:56:45.558Z"
 }
