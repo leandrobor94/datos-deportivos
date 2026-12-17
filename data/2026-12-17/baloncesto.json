@@ -556,7 +556,8 @@
      "Road: 5-8"
     ],
     "lesiones": [
-     "Tyrese Haliburton: Day-To-Day (Leg)",
+     "Tyrese Haliburton: Out (Leg)",
+     "T.J. McConnell: Day-To-Day (Hamstring)",
      "Johnny Furphy: Out (Knee)",
      "Quenton Jackson: Out (Foot)",
      "Ben Sheppard: Out (Knee)"
@@ -827,7 +828,7 @@
      {
       "jugador": "Tyrese Haliburton",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -1097,9 +1098,9 @@
      "Road: 6-5"
     ],
     "lesiones": [
-     "Jett Howard: Day-To-Day (Knee)",
      "Tobi Lawal: Day-To-Day (Ankle)",
-     "Kyrie Irving: Day-To-Day (Knee)",
+     "Jett Howard: Out (Knee)",
+     "Kyrie Irving: Out (Knee)",
      "P.J. Washington: Out (Finger)",
      "Sergio de Larrea: Out (Knee)"
     ],
@@ -1165,7 +1166,7 @@
      {
       "jugador": "Kyrie Irving",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -1622,8 +1623,9 @@
      "Road: 8-4"
     ],
     "lesiones": [
-     "Jaylen Brown: Out (Hamstring)",
      "Labaron Philon Jr.: Day-To-Day (Illness)",
+     "Jabari Walker: Day-To-Day (Illness)",
+     "Jaylen Brown: Out (Hamstring)",
      "Dean Wade: Out (Hamstring)",
      "Ariel Hukporti: Out (Achilles)"
     ],
@@ -2096,7 +2098,7 @@
      {
       "jugador": "Jabari Walker",
       "posicion": "F",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3229,5 +3231,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-17T17:10:23.211Z"
+ "generado_utc": "2026-12-17T18:38:06.212Z"
 }
