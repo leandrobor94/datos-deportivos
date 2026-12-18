@@ -1090,6 +1090,7 @@
     ],
     "lesiones": [
      "Mohamed Diawara: Out (Calf)",
+     "Landry Shamet: Out (Calf)",
      "Miles McBride: Out (Groin)",
      "Jordan Clarkson: Out (Foot)"
     ],
@@ -1359,7 +1360,7 @@
      {
       "jugador": "Landry Shamet",
       "posicion": "G",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -1621,7 +1622,7 @@
      "Road: 5-10"
     ],
     "lesiones": [
-     "Alex Sarr: Day-To-Day (Illness)",
+     "Anthony Davis: Out (Back)",
      "Tristan Vukcevic: Out (Hip)",
      "Justin Champagnie: Out (Foot)",
      "Jamir Watkins: Out (Knee)"
@@ -1637,7 +1638,7 @@
      {
       "jugador": "Anthony Davis",
       "posicion": "F",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -1841,7 +1842,7 @@
      {
       "jugador": "Alex Sarr",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2165,8 +2166,8 @@
      "Road: 4-10"
     ],
     "lesiones": [
+     "De'Anthony Melton: Out (Knee)",
      "Draymond Green: Out (Abdomen)",
-     "De'Anthony Melton: Day-To-Day (Knee)",
      "Stephen Curry: Day-To-Day (Elbow)",
      "Moses Moody: Out (Knee)",
      "Jimmy Butler III: Out (Knee)"
@@ -2386,7 +2387,7 @@
      {
       "jugador": "Stephen Curry",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2539,7 +2540,7 @@
      {
       "jugador": "De'Anthony Melton",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2699,11 +2700,11 @@
      "Road: 5-8"
     ],
     "lesiones": [
-     "Collin Murray-Boyles: Out (Lower Leg)",
-     "Jamison Battle: Day-To-Day (Back)",
+     "Jamison Battle: Out (Back)",
      "Scottie Barnes: Out (Knee)",
      "Kawhi Leonard: Out (Knee)",
-     "Kevin McCullar Jr.: Day-To-Day (Hamstring)"
+     "Kevin McCullar Jr.: Day-To-Day (Hamstring)",
+     "Trayce Jackson-Davis: Out (Ankle)"
     ],
     "ultimos_5": [
      "2026-12-08 vs CHA W 117-111",
@@ -2971,7 +2972,7 @@
      {
       "jugador": "Collin Murray-Boyles",
       "posicion": "F",
-      "lesion": "Out",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3118,7 +3119,7 @@
      {
       "jugador": "Jamison Battle",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4040,7 +4041,7 @@
      {
       "jugador": "Baylor Scheierman",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4315,7 +4316,7 @@
      "Road: 11-4"
     ],
     "lesiones": [
-     "Wendell Carter Jr.: Day-To-Day (Ankle)",
+     "Wendell Carter Jr.: Out (Ankle)",
      "Noah Penda: Out (Hamstring)",
      "Jonathan Isaac: Out (Knee)",
      "Paolo Banchero: Out (Ankle)",
@@ -4434,7 +4435,7 @@
      {
       "jugador": "Wendell Carter Jr.",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4844,7 +4845,7 @@
      "Road: 7-8"
     ],
     "lesiones": [
-     "Egor Demin: Day-To-Day (Illness)",
+     "Egor Demin: Out (Illness)",
      "Nolan Traore: Out (Hamstring)"
     ],
     "ultimos_5": [
@@ -5215,7 +5216,7 @@
      {
       "jugador": "Egor Demin",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -6465,8 +6466,8 @@
      "Road: 1-13"
     ],
     "lesiones": [
-     "Zeke Nnaji: Out (Not Injury Related)",
      "Aaron Gordon: Out (Not Injury Related)",
+     "Zeke Nnaji: Out (Not Injury Related)",
      "Bradley Beal: Out (Knee)",
      "Jordan Miller: Out (Shoulder)"
     ],
@@ -6994,8 +6995,8 @@
      "Road: 7-6"
     ],
     "lesiones": [
-     "Andrew Wiggins: Out (Personal)",
-     "Davion Mitchell: Day-To-Day (Hamstring)"
+     "Davion Mitchell: Out (Hamstring)",
+     "Andrew Wiggins: Out (Personal)"
     ],
     "ultimos_5": [
      "2026-12-08 @ IND L 138-110",
@@ -7008,7 +7009,7 @@
      {
       "jugador": "Davion Mitchell",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -12795,5 +12796,5 @@
   "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog",
   "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog"
  ],
- "generado_utc": "2026-12-18T20:00:42.281Z"
+ "generado_utc": "2026-12-18T23:37:32.796Z"
 }
