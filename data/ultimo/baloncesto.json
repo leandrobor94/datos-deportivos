@@ -5918,9 +5918,9 @@
      "Road: 9-4"
     ],
     "lesiones": [
+     "Javonte Green: Out (Groin)",
      "Paul Reed: Out (Ankle)",
      "Isaiah Joe: Day-To-Day (Illness)",
-     "Javonte Green: Out (Groin)",
      "Cade Cunningham: Out (Knee)",
      "Taurean Prince: Out (Knee)"
     ],
@@ -9097,10 +9097,10 @@
      "Road: 1-13"
     ],
     "lesiones": [
+     "Nate Ament: Out (Back)",
+     "Caris LeVert: Day-To-Day (Knee)",
      "Tyler Herro: Day-To-Day (Foot)",
-     "Kyle Kuzma: Out (Groin)",
      "Jaime Jaquez Jr.: Out (Ankle)",
-     "Nate Ament: Day-To-Day (Back)",
      "Myles Turner: Out (Knee)"
     ],
     "ultimos_5": [
@@ -9216,7 +9216,7 @@
      {
       "jugador": "Kyle Kuzma",
       "posicion": "F",
-      "lesion": "Out",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -9573,7 +9573,7 @@
      {
       "jugador": "Nate Ament",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -11196,9 +11196,9 @@
      "Road: 4-9"
     ],
     "lesiones": [
+     "Bryce McGowens: Out (Illness)",
      "Bennedict Mathurin: Out (Foot)",
      "Karlo Matkovic: Out (Achilles)",
-     "Bryce McGowens: Day-To-Day (Illness)",
      "AJ Johnson: Day-To-Day (Knee)"
     ],
     "ultimos_5": [
@@ -11620,7 +11620,7 @@
      {
       "jugador": "Bryce McGowens",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -12795,5 +12795,5 @@
   "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog",
   "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog"
  ],
- "generado_utc": "2026-12-18T18:22:42.187Z"
+ "generado_utc": "2026-12-18T20:00:42.281Z"
 }
