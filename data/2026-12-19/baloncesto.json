@@ -22,8 +22,6 @@
      "Road: 9-5"
     ],
     "lesiones": [
-     "Yang Hansen: Out (Ankle)",
-     "Jrue Holiday: Out (Shoulder)",
      "Damian Lillard: Out (Calf)",
      "Vit Krejci: Out (Ankle)",
      "Shaedon Sharpe: Out (Knee)"
@@ -192,7 +190,7 @@
      {
       "jugador": "Jrue Holiday",
       "posicion": "G",
-      "lesion": "Out",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -556,7 +554,6 @@
      "Road: 2-9"
     ],
     "lesiones": [
-     "Brandon Miller: Day-To-Day (Head)",
      "Kon Knueppel: Out (Hamstring)"
     ],
     "ultimos_5": [
@@ -621,7 +618,7 @@
      {
       "jugador": "Brandon Miller",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2177,8 +2174,11 @@
      "Road: 6-6"
     ],
     "lesiones": [
-     "Noa Essengue: Day-To-Day (Neck)",
-     "Caleb Wilson: Out (Hand)"
+     "Norman Powell: Day-To-Day (Illness)",
+     "Patrick Williams: Day-To-Day (Hamstring)",
+     "Jalen Smith: Day-To-Day (Calf)",
+     "Tre Jones: Day-To-Day (Illness)",
+     "Noa Essengue: Day-To-Day (Pelvis)"
     ],
     "ultimos_5": [
      "2026-12-11 @ ORL W 106-101",
@@ -2242,7 +2242,7 @@
      {
       "jugador": "Josh Giddey",
       "posicion": "G",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2293,7 +2293,7 @@
      {
       "jugador": "Norman Powell",
       "posicion": "G",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2446,7 +2446,7 @@
      {
       "jugador": "Jalen Smith",
       "posicion": "F",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2497,7 +2497,7 @@
      {
       "jugador": "Tre Jones",
       "posicion": "G",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2650,7 +2650,7 @@
      {
       "jugador": "Patrick Williams",
       "posicion": "F",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2708,9 +2708,9 @@
      "Road: 6-6"
     ],
     "lesiones": [
-     "Jett Howard: Out (Knee)",
      "Sergio de Larrea: Out (Knee)",
      "Tarik Biberovic: Out (Heel)",
+     "Jett Howard: Out (Knee)",
      "Kyrie Irving: Out (Knee)",
      "P.J. Washington: Out (Finger)"
     ],
@@ -3246,8 +3246,10 @@
      "Road: 12-3"
     ],
     "lesiones": [
+     "Adou Thiero: Day-To-Day (Face)",
      "Matisse Thybulle: Day-To-Day (Knee)",
-     "Bronny James: Out (Illness)"
+     "Bronny James: Out (Illness)",
+     "Luka Doncic: Out (Calf)"
     ],
     "ultimos_5": [
      "2026-12-07 @ OKC W 117-113",
@@ -3260,7 +3262,7 @@
      {
       "jugador": "Luka Doncic",
       "posicion": "G",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3726,10 +3728,7 @@
      "Road: 8-6"
     ],
     "lesiones": [
-     "Derrick Jones Jr.: Day-To-Day (Not Injury Related)",
-     "Rui Hachimura: Day-To-Day (Not Injury Related)",
-     "Trevon Brazile: Out (Thumb)",
-     "Kris Dunn: Day-To-Day (Not Injury Related)"
+     "Trevon Brazile: Out (Thumb)"
     ],
     "ultimos_5": [
      "2026-12-07 vs SAC W 115-102",
@@ -3895,7 +3894,7 @@
      {
       "jugador": "Rui Hachimura",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3997,7 +3996,7 @@
      {
       "jugador": "Derrick Jones Jr.",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4254,5 +4253,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-19T19:16:10.222Z"
+ "generado_utc": "2026-12-19T22:57:59.663Z"
 }
