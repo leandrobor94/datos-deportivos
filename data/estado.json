@@ -1,18 +1,18 @@
 {
  "futbol": {
   "fecha": "2026-12-20",
-  "generado_utc": "2026-12-20T17:55:51.012Z",
+  "generado_utc": "2026-12-20T19:33:54.051Z",
   "partidos": 0,
   "errores": 2,
   "primeros_errores": [
-   "calendario 403 https://www.fotmob.com/api/data/matches?date=20261220",
-   "calendario 403 https://www.fotmob.com/api/data/matches?date=20261221"
+   "calendario 403 https://www.fotmob.com/api/data/matches?date=20261221",
+   "calendario 403 https://www.fotmob.com/api/data/matches?date=20261220"
   ],
   "segundos": 9
  },
  "beisbol": {
   "fecha": "2026-12-20",
-  "generado_utc": "2026-12-20T17:55:51.142Z",
+  "generado_utc": "2026-12-20T19:33:54.251Z",
   "partidos": 0,
   "errores": 0,
   "primeros_errores": [],
@@ -20,7 +20,7 @@
  },
  "baloncesto": {
   "fecha": "2026-12-20",
-  "generado_utc": "2026-12-20T17:56:01.287Z",
+  "generado_utc": "2026-12-20T19:34:04.415Z",
   "partidos": 10,
   "errores": 1,
   "primeros_errores": [
