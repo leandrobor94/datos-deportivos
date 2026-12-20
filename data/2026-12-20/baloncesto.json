@@ -2651,9 +2651,9 @@
      "Road: 11-3"
     ],
     "lesiones": [
+     "Cameron Boozer: Out (Ankle)",
      "Karim Lopez: Out (Hamstring)",
      "Quinten Post: Out (Ankle)",
-     "Cameron Boozer: Out (Ankle)",
      "Lawson Lovering: Day-To-Day (Toe)",
      "Ty Jerome: Out (Hamstring)"
     ],
@@ -4815,7 +4815,7 @@
      {
       "jugador": "Davion Mitchell",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -5121,7 +5121,7 @@
      {
       "jugador": "Andrew Wiggins",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -10697,5 +10697,5 @@
  "errores": [
   "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog"
  ],
- "generado_utc": "2026-12-20T16:03:33.262Z"
+ "generado_utc": "2026-12-20T17:56:01.287Z"
 }
