@@ -3680,8 +3680,8 @@
      "Road: 7-8"
     ],
     "lesiones": [
+     "Day'Ron Sharpe: Out (Hip)",
      "Egor Demin: Day-To-Day (Hip)",
-     "Day'Ron Sharpe: Day-To-Day (Hip)",
      "Mikel Brown Jr.: Out (Rest)",
      "Trey Murphy III: Out (Rest)",
      "Nolan Traore: Out (Hamstring)"
@@ -3850,7 +3850,7 @@
      {
       "jugador": "Day'Ron Sharpe",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -8535,10 +8535,11 @@
      "Road: 6-8"
     ],
     "lesiones": [
-     "Braden Smith: Day-To-Day (Shoulder)",
+     "Johnny Furphy: Day-To-Day (Knee)",
+     "T.J. McConnell: Day-To-Day (Hamstring)",
+     "Braden Smith: Out (Illness)",
      "Tyrese Haliburton: Out (Hamstring)",
-     "Quenton Jackson: Out (Foot)",
-     "Ben Sheppard: Out (Knee)"
+     "Quenton Jackson: Out (Foot)"
     ],
     "ultimos_5": [
      "2026-12-11 @ WSH L 106-105",
@@ -9005,7 +9006,7 @@
      {
       "jugador": "T.J. McConnell",
       "posicion": "G",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -9063,8 +9064,8 @@
      "Road: 13-3"
     ],
     "lesiones": [
-     "Matisse Thybulle: Day-To-Day (Knee)",
-     "Adou Thiero: Day-To-Day (Face)"
+     "Adou Thiero: Out (Face)",
+     "Matisse Thybulle: Day-To-Day (Knee)"
     ],
     "ultimos_5": [
      "2026-12-11 vs UTAH L 120-119",
@@ -10086,9 +10087,8 @@
      "Road: 1-14"
     ],
     "lesiones": [
-     "Isaiah Jackson: Day-To-Day (Illness)",
-     "Yanic Konan Niederhauser: Out (Toe)",
-     "Aaron Gordon: Out (Not Injury Related)",
+     "Isaiah Jackson: Out (Illness)",
+     "Darius Garland: Out (Rest)",
      "Bradley Beal: Out (Knee)",
      "Jordan Miller: Out (Shoulder)"
     ],
@@ -10103,7 +10103,7 @@
      {
       "jugador": "Darius Garland",
       "posicion": "G",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -10205,7 +10205,7 @@
      {
       "jugador": "Aaron Gordon",
       "posicion": "F",
-      "lesion": "Out",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -10615,5 +10615,5 @@
   "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog",
   "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog"
  ],
- "generado_utc": "2026-12-21T20:10:41.968Z"
+ "generado_utc": "2026-12-21T21:50:12.858Z"
 }
