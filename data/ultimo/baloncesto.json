@@ -3147,7 +3147,6 @@
      "Road: 10-5"
     ],
     "lesiones": [
-     "Jrue Holiday: Day-To-Day (Shoulder)",
      "Damian Lillard: Out (Calf)",
      "Vit Krejci: Out (Ankle)",
      "Shaedon Sharpe: Out (Knee)"
@@ -3316,7 +3315,7 @@
      {
       "jugador": "Jrue Holiday",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4759,9 +4758,7 @@
      "Home: 12-3",
      "Road: 7-6"
     ],
-    "lesiones": [
-     "Andrew Wiggins: Day-To-Day (Back)"
-    ],
+    "lesiones": [],
     "ultimos_5": [
      "2026-12-13 vs NY W 104-98",
      "2026-12-15 @ CHI W 125-120",
@@ -5079,7 +5076,7 @@
      {
       "jugador": "Andrew Wiggins",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -10612,8 +10609,8 @@
   }
  ],
  "errores": [
-  "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog",
-  "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog"
+  "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog",
+  "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog"
  ],
- "generado_utc": "2026-12-21T21:50:12.858Z"
+ "generado_utc": "2026-12-21T22:43:57.150Z"
 }
