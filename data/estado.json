@@ -1,7 +1,7 @@
 {
  "futbol": {
   "fecha": "2026-12-21",
-  "generado_utc": "2026-12-21T22:43:46.013Z",
+  "generado_utc": "2026-12-22T02:04:15.848Z",
   "partidos": 0,
   "errores": 2,
   "primeros_errores": [
@@ -12,7 +12,7 @@
  },
  "beisbol": {
   "fecha": "2026-12-21",
-  "generado_utc": "2026-12-21T22:43:46.188Z",
+  "generado_utc": "2026-12-22T02:04:16.016Z",
   "partidos": 0,
   "errores": 0,
   "primeros_errores": [],
@@ -20,13 +20,13 @@
  },
  "baloncesto": {
   "fecha": "2026-12-21",
-  "generado_utc": "2026-12-21T22:43:57.150Z",
+  "generado_utc": "2026-12-22T02:04:28.474Z",
   "partidos": 10,
   "errores": 2,
   "primeros_errores": [
    "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog",
    "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog"
   ],
-  "segundos": 11
+  "segundos": 12
  }
 }

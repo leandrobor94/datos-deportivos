@@ -9,7 +9,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-22T00:00Z",
    "inicio_colombia": "2026-12-21 19:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Spectrum Center",
    "serie_temporada": [
     "PHI leads series 1-0"
@@ -24,16 +24,9 @@
     "lesiones": [
      "Rayan Rupert: Out (Personal)",
      "Joel Embiid: Out (Ankle)",
-     "Dominick Barlow: Day-To-Day (Illness)",
      "Ariel Hukporti: Out (Achilles)"
     ],
-    "ultimos_5": [
-     "2026-12-05 @ ATL L 107-98",
-     "2026-12-11 vs DET L 110-93",
-     "2026-12-13 vs ORL L 118-100",
-     "2026-12-15 @ ORL L 133-101",
-     "2026-12-18 vs DAL W 111-108"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "VJ Edgecombe",
@@ -446,7 +439,7 @@
      {
       "jugador": "Dominick Barlow",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -557,13 +550,7 @@
     "lesiones": [
      "Kon Knueppel: Out (Hamstring)"
     ],
-    "ultimos_5": [
-     "2026-12-13 @ WSH W 96-90",
-     "2026-12-15 vs TOR W 110-99",
-     "2026-12-17 vs LAC W 109-86",
-     "2026-12-19 vs OKC W 121-109",
-     "2026-12-19 vs POR L 119-108 OT"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Naz Reid",
@@ -1085,7 +1072,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-22T00:00Z",
    "inicio_colombia": "2026-12-21 19:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Rocket Arena",
    "serie_temporada": [
     "NY leads series 2-1"
@@ -1098,19 +1085,13 @@
      "Road: 8-7"
     ],
     "lesiones": [
+     "Jalen Brunson: Out (Wrist)",
      "Miles McBride: Out (Groin)",
      "Landry Shamet: Out (Calf)",
-     "Jalen Brunson: Out (Wrist)",
      "Mohamed Diawara: Out (Calf)",
      "Jordan Clarkson: Out (Foot)"
     ],
-    "ultimos_5": [
-     "2026-12-11 @ CHA W 114-103",
-     "2026-12-13 @ MIA L 104-98",
-     "2026-12-15 @ HOU W 113-107",
-     "2026-12-17 @ NO W 114-113",
-     "2026-12-19 @ WSH L 108-105"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Jalen Brunson",
@@ -1530,16 +1511,10 @@
      "Road: 4-9"
     ],
     "lesiones": [
-     "Peyton Watson: Day-To-Day (Back)",
+     "Peyton Watson: Out (Back)",
      "Nae'Qwan Tomlin: Out (Back)"
     ],
-    "ultimos_5": [
-     "2026-12-13 vs GS L 116-106",
-     "2026-12-16 vs SA L 117-113",
-     "2026-12-17 @ ORL W 130-112",
-     "2026-12-19 @ DET L 118-109",
-     "2026-12-20 vs UTAH W 119-115"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Donovan Mitchell",
@@ -1748,7 +1723,7 @@
      {
       "jugador": "Peyton Watson",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2061,7 +2036,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-22T00:00Z",
    "inicio_colombia": "2026-12-21 19:00",
-   "estado": "Scheduled",
+   "estado": "End of Period",
    "estadio": "Kia Center",
    "serie_temporada": [
     "ORL leads series 1-0"
@@ -2077,13 +2052,7 @@
      "Keegan Murray: Out (Ankle)",
      "Ben Simmons: Out (Achilles)"
     ],
-    "ultimos_5": [
-     "2026-12-11 vs MIN W 109-106",
-     "2026-12-14 vs NO L 122-110",
-     "2026-12-17 @ OKC L 113-102",
-     "2026-12-19 @ NO W 123-112",
-     "2026-12-20 @ MIA L 119-107"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Darius Acuff Jr.",
@@ -2610,13 +2579,7 @@
      "Noah Penda: Out (Hamstring)",
      "Jonathan Isaac: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-13 @ PHI W 118-100",
-     "2026-12-15 vs PHI W 133-101",
-     "2026-12-17 vs CLE L 130-112",
-     "2026-12-19 @ BKN W 101-97",
-     "2026-12-20 @ ATL L 99-91"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Franz Wagner",
@@ -3134,10 +3097,10 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-22T00:30Z",
    "inicio_colombia": "2026-12-21 19:30",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Barclays Center",
    "serie_temporada": [
-    "Series starts 12/21"
+    "Regular Season Series"
    ],
    "visitante": {
     "nombre": "Portland Trail Blazers",
@@ -3151,13 +3114,7 @@
      "Vit Krejci: Out (Ankle)",
      "Shaedon Sharpe: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-11 @ DAL L 129-95",
-     "2026-12-13 vs ATL L 121-114",
-     "2026-12-16 vs DEN L 120-111",
-     "2026-12-18 @ IND W 108-100",
-     "2026-12-19 @ CHA W 119-108 OT"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Toumani Camara",
@@ -3570,7 +3527,7 @@
      {
       "jugador": "Robert Williams III",
       "posicion": "C",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3680,18 +3637,11 @@
     ],
     "lesiones": [
      "Day'Ron Sharpe: Out (Hip)",
-     "Egor Demin: Day-To-Day (Hip)",
      "Mikel Brown Jr.: Out (Rest)",
      "Trey Murphy III: Out (Rest)",
      "Nolan Traore: Out (Hamstring)"
     ],
-    "ultimos_5": [
-     "2026-12-13 vs BOS L 115-105",
-     "2026-12-15 @ DET W 108-106",
-     "2026-12-17 vs DAL L 124-118",
-     "2026-12-19 vs ORL L 101-97",
-     "2026-12-20 vs WSH W 105-102"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Julius Randle",
@@ -4053,7 +4003,7 @@
      {
       "jugador": "Egor Demin",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4213,7 +4163,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-22T00:30Z",
    "inicio_colombia": "2026-12-21 19:30",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Kaseya Center",
    "serie_temporada": [
     "MIA leads series 1-0"
@@ -4226,18 +4176,10 @@
      "Road: 6-7"
     ],
     "lesiones": [
-     "Noa Essengue: Day-To-Day (Pelvis)",
-     "Nic Claxton: Day-To-Day (Groin)",
      "Jalen Smith: Out (Calf)",
      "Caleb Wilson: Out (Hand)"
     ],
-    "ultimos_5": [
-     "2026-12-13 vs HOU W 115-107",
-     "2026-12-15 vs MIA L 125-120",
-     "2026-12-17 vs UTAH W 131-96",
-     "2026-12-19 @ SA W 111-107",
-     "2026-12-20 @ DAL L 128-107"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Caleb Wilson",
@@ -4599,7 +4541,7 @@
      {
       "jugador": "Nic Claxton",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4759,13 +4701,7 @@
      "Road: 7-6"
     ],
     "lesiones": [],
-    "ultimos_5": [
-     "2026-12-13 vs NY W 104-98",
-     "2026-12-15 @ CHI W 125-120",
-     "2026-12-17 @ MEM L 113-106",
-     "2026-12-19 vs LAC W 117-106",
-     "2026-12-20 vs SAC W 119-107"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Davion Mitchell",
@@ -5287,7 +5223,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-22T01:00Z",
    "inicio_colombia": "2026-12-21 20:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Target Center",
    "serie_temporada": [
     "MIN leads series 1-0"
@@ -5300,18 +5236,12 @@
      "Road: 7-6"
     ],
     "lesiones": [
-     "Koa Peat: Out (Ankle)",
      "Collin Gillespie: Out (Ankle)",
+     "Koa Peat: Out (Ankle)",
      "Dillon Brooks: Out (Knee)",
      "Mark Williams: Out (Shoulder)"
     ],
-    "ultimos_5": [
-     "2026-12-13 vs MIN L 131-119",
-     "2026-12-15 vs ATL W 124-106",
-     "2026-12-17 @ DET W 120-108",
-     "2026-12-19 @ MIL W 119-113",
-     "2026-12-20 @ MEM W 105-96"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Devin Booker",
@@ -5834,18 +5764,11 @@
     ],
     "lesiones": [
      "Bones Hyland: Out (Ankle)",
-     "Terrence Shannon Jr.: Out (Wrist)",
      "Anthony Edwards: Out (Knee)",
      "Donte DiVincenzo: Out (Achilles)",
      "Joan Beringer: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-11 @ SAC L 109-106",
-     "2026-12-13 @ PHX W 131-119",
-     "2026-12-15 @ UTAH W 119-115",
-     "2026-12-17 vs LAL L 121-118",
-     "2026-12-19 vs LAL L 131-116"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Ayo Dosunmu",
@@ -6154,7 +6077,7 @@
      {
       "jugador": "Terrence Shannon Jr.",
       "posicion": "G",
-      "lesion": "Out",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -6365,7 +6288,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-22T01:00Z",
    "inicio_colombia": "2026-12-21 20:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Smoothie King Center",
    "serie_temporada": [
     "Series tied 1-1"
@@ -6378,19 +6301,13 @@
      "Road: 11-3"
     ],
     "lesiones": [
-     "Cameron Boozer: Out (Ankle)",
      "Karim Lopez: Out (Hamstring)",
      "Quinten Post: Out (Ankle)",
-     "Isaiah Stewart: Day-To-Day (Knee)",
-     "Lawson Lovering: Day-To-Day (Toe)"
+     "Lawson Lovering: Day-To-Day (Toe)",
+     "Ty Jerome: Out (Hamstring)",
+     "GG Jackson: Out (Foot)"
     ],
-    "ultimos_5": [
-     "2026-12-12 vs MIL W 136-103",
-     "2026-12-15 vs GS W 135-129",
-     "2026-12-17 vs MIA W 113-106",
-     "2026-12-19 vs HOU L 131-104",
-     "2026-12-20 vs PHX L 105-96"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Cedric Coward",
@@ -6497,7 +6414,7 @@
      {
       "jugador": "Cameron Boozer",
       "posicion": "F",
-      "lesion": "Out",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -6752,7 +6669,7 @@
      {
       "jugador": "Isaiah Stewart",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -6912,18 +6829,10 @@
      "Road: 4-9"
     ],
     "lesiones": [
-     "Trendon Watford: Day-To-Day (Ankle)",
-     "Michael Porter Jr.: Day-To-Day (Illness)",
      "Bennedict Mathurin: Out (Foot)",
      "Karlo Matkovic: Out (Achilles)"
     ],
-    "ultimos_5": [
-     "2026-12-14 @ SAC W 122-110",
-     "2026-12-15 @ LAL L 111-103",
-     "2026-12-17 vs NY L 114-113",
-     "2026-12-19 vs SAC L 123-112",
-     "2026-12-21 vs SA L 109-96"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Zion Williamson",
@@ -6979,7 +6888,7 @@
      {
       "jugador": "Michael Porter Jr.",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -7387,7 +7296,7 @@
      {
       "jugador": "Trendon Watford",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -7445,7 +7354,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-22T01:00Z",
    "inicio_colombia": "2026-12-21 20:00",
-   "estado": "Scheduled",
+   "estado": "Halftime",
    "estadio": "Frost Bank Center",
    "serie_temporada": [
     "MIL leads series 1-0"
@@ -7464,13 +7373,7 @@
      "Tyler Herro: Out (Back)",
      "Myles Turner: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-12 @ MEM L 136-103",
-     "2026-12-15 @ DAL L 119-104",
-     "2026-12-17 @ HOU L 122-111",
-     "2026-12-19 vs PHX L 119-113",
-     "2026-12-21 vs GS L 116-101"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Tyler Herro",
@@ -7998,13 +7901,7 @@
      "De'Aaron Fox: Out (Hamstring)",
      "Keldon Johnson: Out (Hamstring)"
     ],
-    "ultimos_5": [
-     "2026-12-14 vs LAC W 111-106 OT",
-     "2026-12-16 @ CLE W 117-113",
-     "2026-12-17 @ TOR W 106-93",
-     "2026-12-19 vs CHI L 111-107",
-     "2026-12-21 @ NO W 109-96"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Victor Wembanyama",
@@ -9330,7 +9227,7 @@
      {
       "jugador": "Matisse Thybulle",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -10612,5 +10509,5 @@
   "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog",
   "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog"
  ],
- "generado_utc": "2026-12-21T22:43:57.150Z"
+ "generado_utc": "2026-12-22T02:04:28.474Z"
 }
