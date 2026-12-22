@@ -549,7 +549,6 @@
      "Road: 5-11"
     ],
     "lesiones": [
-     "Will Riley: Day-To-Day (Toe)",
      "Tre Johnson: Day-To-Day (Knee)",
      "Tristan Vukcevic: Out (Hip)",
      "Justin Champagnie: Out (Foot)",
@@ -923,7 +922,7 @@
      {
       "jugador": "Will Riley",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -1094,6 +1093,7 @@
      "Road: 9-5"
     ],
     "lesiones": [
+     "John Collins: Day-To-Day (Hamstring)",
      "Jalen Duren: Out (Hamstring)",
      "Cade Cunningham: Out (Knee)",
      "Taurean Prince: Out (Knee)"
@@ -1364,7 +1364,7 @@
      {
       "jugador": "John Collins",
       "posicion": "F",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3213,5 +3213,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-22T17:56:31.656Z"
+ "generado_utc": "2026-12-22T20:00:39.060Z"
 }
