@@ -2157,10 +2157,10 @@
      "Road: 6-6"
     ],
     "lesiones": [
+     "Tarik Biberovic: Out (Heel)",
      "Naji Marshall: Day-To-Day (Shoulder)",
      "Jett Howard: Out (Knee)",
      "Sergio de Larrea: Out (Knee)",
-     "Tarik Biberovic: Out (Heel)",
      "Kyrie Irving: Out (Knee)"
     ],
     "ultimos_5": [
@@ -2684,11 +2684,11 @@
      "Road: 5-11"
     ],
     "lesiones": [
-     "Stephen Curry: Day-To-Day (Elbow)",
-     "Gary Payton II: Day-To-Day (Ankle)",
-     "De'Anthony Melton: Out (Knee)",
-     "Al Horford: Day-To-Day (Back)",
-     "Draymond Green: Day-To-Day (Abdomen)"
+     "Charles Bassey: Day-To-Day (Illness)",
+     "Al Horford: Out (Back)",
+     "Draymond Green: Out (Abdomen)",
+     "Stephen Curry: Out (Elbow)",
+     "Gary Payton II: Day-To-Day (Ankle)"
     ],
     "ultimos_5": [
      "2026-12-13 @ CLE W 116-106",
@@ -2905,7 +2905,7 @@
      {
       "jugador": "Stephen Curry",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2956,7 +2956,7 @@
      {
       "jugador": "Draymond Green",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3160,7 +3160,7 @@
      {
       "jugador": "Charles Bassey",
       "posicion": "C",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3213,5 +3213,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-22T20:00:39.060Z"
+ "generado_utc": "2026-12-22T21:01:19.316Z"
 }
