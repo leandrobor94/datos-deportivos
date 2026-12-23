@@ -9,7 +9,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-23T00:00Z",
    "inicio_colombia": "2026-12-22 19:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Capital One Arena",
    "serie_temporada": [
     "Series tied 1-1"
@@ -22,18 +22,12 @@
      "Road: 5-8"
     ],
     "lesiones": [
+     "Jakob Poeltl: Out (Oblique)",
      "Trayce Jackson-Davis: Out (Ankle)",
-     "Jakob Poeltl: Day-To-Day (Oblique)",
      "Scottie Barnes: Out (Knee)",
      "Kawhi Leonard: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-13 @ OKC L 116-110",
-     "2026-12-15 @ CHA L 110-99",
-     "2026-12-17 vs SA L 106-93",
-     "2026-12-19 vs GS W 115-112",
-     "2026-12-20 vs HOU W 108-106"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Scottie Barnes",
@@ -242,7 +236,7 @@
      {
       "jugador": "Jakob Poeltl",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -549,18 +543,11 @@
      "Road: 5-11"
     ],
     "lesiones": [
-     "Tre Johnson: Day-To-Day (Knee)",
      "Tristan Vukcevic: Out (Hip)",
      "Justin Champagnie: Out (Foot)",
      "Jamir Watkins: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-13 vs CHA L 96-90",
-     "2026-12-15 @ BOS L 134-103",
-     "2026-12-17 @ BOS L 119-114",
-     "2026-12-19 vs NY W 108-105",
-     "2026-12-20 @ BKN L 105-102"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Anthony Davis",
@@ -1621,8 +1608,8 @@
      "Road: 7-9"
     ],
     "lesiones": [
+     "Jaylin Williams: Out (Back)",
      "Alex Caruso: Out (Ankle)",
-     "Jaylin Williams: Day-To-Day (Back)",
      "Ajay Mitchell: Out (Knee)",
      "Jalen Williams: Out (Leg)",
      "Thomas Sorber: Out (Knee)"
@@ -3213,5 +3200,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-22T21:01:19.316Z"
+ "generado_utc": "2026-12-23T00:24:32.325Z"
 }
