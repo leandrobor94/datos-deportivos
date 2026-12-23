@@ -3246,8 +3246,8 @@
      "Road: 10-6"
     ],
     "lesiones": [
+     "Ja Morant: Out (Nose)",
      "Robert Williams III: Day-To-Day (Knee)",
-     "Ja Morant: Day-To-Day (Nose)",
      "Damian Lillard: Out (Calf)",
      "Vit Krejci: Out (Ankle)",
      "Shaedon Sharpe: Out (Knee)"
@@ -3365,7 +3365,7 @@
      {
       "jugador": "Ja Morant",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -8573,6 +8573,7 @@
      "Road: 5-9"
     ],
     "lesiones": [
+     "Jamison Battle: Day-To-Day (Ankle)",
      "Jakob Poeltl: Day-To-Day (Oblique)",
      "Trayce Jackson-Davis: Out (Ankle)",
      "Scottie Barnes: Out (Knee)",
@@ -8946,7 +8947,7 @@
      {
       "jugador": "Jamison Battle",
       "posicion": "F",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -11249,8 +11250,8 @@
      "Road: 4-9"
     ],
     "lesiones": [
-     "Karlo Matkovic: Out (Achilles)",
      "Zion Williamson: Out (Personal)",
+     "Karlo Matkovic: Out (Achilles)",
      "Bennedict Mathurin: Out (Foot)"
     ],
     "ultimos_5": [
@@ -11794,11 +11795,11 @@
      "Road: 6-9"
     ],
     "lesiones": [
+     "Kelly Oubre Jr.: Day-To-Day (Illness)",
      "T.J. McConnell: Day-To-Day (Hamstring)",
      "Johnny Furphy: Day-To-Day (Knee)",
      "Braden Smith: Day-To-Day (Illness)",
-     "Ivica Zubac: Day-To-Day (Ankle)",
-     "Tyrese Haliburton: Out (Hamstring)"
+     "Ivica Zubac: Day-To-Day (Ankle)"
     ],
     "ultimos_5": [
      "2026-12-13 vs DET W 122-108",
@@ -11964,7 +11965,7 @@
      {
       "jugador": "Kelly Oubre Jr.",
       "posicion": "G",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -16021,8 +16022,8 @@
   }
  ],
  "errores": [
-  "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog",
-  "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog"
+  "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog",
+  "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog"
  ],
- "generado_utc": "2026-12-23T17:50:51.305Z"
+ "generado_utc": "2026-12-23T19:42:14.962Z"
 }
