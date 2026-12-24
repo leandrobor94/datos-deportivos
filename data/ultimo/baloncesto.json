@@ -9,7 +9,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-24T00:00Z",
    "inicio_colombia": "2026-12-23 19:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "State Farm Arena",
    "serie_temporada": [
     "ATL leads series 1-0"
@@ -26,13 +26,7 @@
      "Cade Cunningham: Out (Knee)",
      "Taurean Prince: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-15 vs BKN L 108-106",
-     "2026-12-17 vs PHX L 120-108",
-     "2026-12-19 vs CLE W 118-109",
-     "2026-12-21 @ BOS L 118-115",
-     "2026-12-23 @ OKC W 127-117"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Cade Cunningham",
@@ -555,13 +549,7 @@
      "Jalen Johnson: Out (Ankle)",
      "Asa Newell: Out (Toe)"
     ],
-    "ultimos_5": [
-     "2026-12-13 @ POR W 121-114",
-     "2026-12-15 @ PHX L 124-106",
-     "2026-12-18 @ DEN W 122-115",
-     "2026-12-20 vs ORL W 99-91",
-     "2026-12-21 vs OKC L 120-110"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Dyson Daniels",
@@ -1083,7 +1071,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-24T00:00Z",
    "inicio_colombia": "2026-12-23 19:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Kia Center",
    "serie_temporada": [
     "Regular Season Series"
@@ -1099,13 +1087,7 @@
      "Moussa Diabate: Out (Concussion)",
      "Kon Knueppel: Out (Hamstring)"
     ],
-    "ultimos_5": [
-     "2026-12-15 vs TOR W 110-99",
-     "2026-12-17 vs LAC W 109-86",
-     "2026-12-19 vs OKC W 121-109",
-     "2026-12-19 vs POR L 119-108 OT",
-     "2026-12-22 vs PHI W 107-96"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Naz Reid",
@@ -1633,13 +1615,7 @@
      "Goga Bitadze: Out (Pectoral)",
      "Noah Penda: Out (Hamstring)"
     ],
-    "ultimos_5": [
-     "2026-12-15 vs PHI W 133-101",
-     "2026-12-17 vs CLE L 130-112",
-     "2026-12-19 @ BKN W 101-97",
-     "2026-12-20 @ ATL L 99-91",
-     "2026-12-22 vs SAC W 136-103"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Franz Wagner",
@@ -2157,7 +2133,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-24T00:00Z",
    "inicio_colombia": "2026-12-23 19:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Capital One Arena",
    "serie_temporada": [
     "CLE leads series 1-0"
@@ -2171,16 +2147,9 @@
     ],
     "lesiones": [
      "Jaylon Tyson: Out (Ankle)",
-     "Peyton Watson: Day-To-Day (Back)",
      "Nae'Qwan Tomlin: Out (Back)"
     ],
-    "ultimos_5": [
-     "2026-12-16 vs SA L 117-113",
-     "2026-12-17 @ ORL W 130-112",
-     "2026-12-19 @ DET L 118-109",
-     "2026-12-20 vs UTAH W 119-115",
-     "2026-12-22 vs NY W 107-100"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Donovan Mitchell",
@@ -2440,7 +2409,7 @@
      {
       "jugador": "Peyton Watson",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2702,23 +2671,17 @@
      "Road: 5-11"
     ],
     "lesiones": [
-     "Anthony Davis: Day-To-Day (Back)",
+     "Anthony Davis: Out (Back)",
      "Tristan Vukcevic: Out (Hip)",
      "Justin Champagnie: Out (Foot)",
      "Jamir Watkins: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-15 @ BOS L 134-103",
-     "2026-12-17 @ BOS L 119-114",
-     "2026-12-19 vs NY W 108-105",
-     "2026-12-20 @ BKN L 105-102",
-     "2026-12-23 vs TOR W 109-102"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Anthony Davis",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3247,7 +3210,6 @@
     ],
     "lesiones": [
      "Ja Morant: Out (Nose)",
-     "Robert Williams III: Day-To-Day (Knee)",
      "Damian Lillard: Out (Calf)",
      "Vit Krejci: Out (Ankle)",
      "Shaedon Sharpe: Out (Knee)"
@@ -3780,8 +3742,7 @@
      "Road: 10-6"
     ],
     "lesiones": [
-     "Amari Williams: Out (Teeth)",
-     "Neemias Queta: Day-To-Day (Knee)"
+     "Amari Williams: Out (Teeth)"
     ],
     "ultimos_5": [
      "2026-12-13 @ BKN W 115-105",
@@ -3998,7 +3959,7 @@
      {
       "jugador": "Neemias Queta",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -5394,9 +5355,9 @@
      "Road: 6-8"
     ],
     "lesiones": [
-     "Patrick Williams: Day-To-Day (Hamstring)",
+     "Patrick Williams: Out (Hamstring)",
+     "Noa Essengue: Out (Hip)",
      "Caleb Wilson: Out (Hand)",
-     "Noa Essengue: Day-To-Day (Hip)",
      "Jalen Smith: Out (Calf)"
     ],
     "ultimos_5": [
@@ -5818,7 +5779,7 @@
      {
       "jugador": "Patrick Williams",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -6950,7 +6911,6 @@
     "lesiones": [
      "Miles McBride: Out (Groin)",
      "Landry Shamet: Out (Calf)",
-     "Jalen Brunson: Day-To-Day (Wrist)",
      "Mohamed Diawara: Out (Calf)",
      "Jordan Clarkson: Out (Foot)"
     ],
@@ -6965,7 +6925,7 @@
      {
       "jugador": "Jalen Brunson",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -7495,8 +7455,6 @@
      "Road: 7-6"
     ],
     "lesiones": [
-     "Marcus Smart: Day-To-Day (Back)",
-     "Tari Eason: Day-To-Day (Toe)",
      "Jabari Smith Jr.: Out (Ankle)"
     ],
     "ultimos_5": [
@@ -7765,7 +7723,7 @@
      {
       "jugador": "Tari Eason",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -7816,7 +7774,7 @@
      {
       "jugador": "Marcus Smart",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -8027,7 +7985,6 @@
      "Road: 8-5"
     ],
     "lesiones": [
-     "Rayan Rupert: Day-To-Day (Personal)",
      "LeBron James: Out (Back)",
      "Joel Embiid: Out (Ankle)",
      "Ariel Hukporti: Out (Achilles)"
@@ -8573,8 +8530,8 @@
      "Road: 5-9"
     ],
     "lesiones": [
-     "Jamison Battle: Day-To-Day (Ankle)",
-     "Jakob Poeltl: Day-To-Day (Oblique)",
+     "Jamison Battle: Out (Ankle)",
+     "Jakob Poeltl: Out (Oblique)",
      "Trayce Jackson-Davis: Out (Ankle)",
      "Scottie Barnes: Out (Knee)",
      "Kawhi Leonard: Out (Knee)"
@@ -8794,7 +8751,7 @@
      {
       "jugador": "Jakob Poeltl",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -8947,7 +8904,7 @@
      {
       "jugador": "Jamison Battle",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -9101,11 +9058,11 @@
      "Road: 12-3"
     ],
     "lesiones": [
-     "Jaylen Wells: Day-To-Day (Neck)",
      "Quinten Post: Out (Ankle)",
-     "Cedric Coward: Day-To-Day (Neck)",
      "Karim Lopez: Out (Hamstring)",
-     "Lawson Lovering: Day-To-Day (Toe)"
+     "Lawson Lovering: Day-To-Day (Toe)",
+     "Ty Jerome: Out (Hamstring)",
+     "GG Jackson: Out (Foot)"
     ],
     "ultimos_5": [
      "2026-12-15 vs GS W 135-129",
@@ -9169,7 +9126,7 @@
      {
       "jugador": "Cedric Coward",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -9649,7 +9606,6 @@
     ],
     "lesiones": [
      "Terrence Shannon Jr.: Out (Wrist)",
-     "Bones Hyland: Day-To-Day (Ankle)",
      "Anthony Edwards: Out (Knee)",
      "Donte DiVincenzo: Out (Achilles)",
      "Joan Beringer: Out (Knee)"
@@ -10020,7 +9976,7 @@
      {
       "jugador": "Bones Hyland",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -10180,10 +10136,10 @@
      "Road: 1-14"
     ],
     "lesiones": [
+     "Nate Ament: Out (Back)",
      "Tyler Herro: Out (Back)",
      "Caris LeVert: Out (Knee)",
      "Jaime Jaquez Jr.: Out (Ankle)",
-     "Nate Ament: Day-To-Day (Back)",
      "Myles Turner: Out (Knee)"
     ],
     "ultimos_5": [
@@ -13893,11 +13849,11 @@
      "Road: 7-6"
     ],
     "lesiones": [
+     "Tobi Lawal: Out (Ankle)",
      "Tarik Biberovic: Out (Heel)",
      "Jett Howard: Out (Knee)",
-     "Kyrie Irving: Out (Knee)",
-     "Dereck Lively II: Out (Foot)",
-     "P.J. Washington: Out (Finger)"
+     "Naji Marshall: Day-To-Day (Shoulder)",
+     "Kyrie Irving: Out (Knee)"
     ],
     "ultimos_5": [
      "2026-12-15 vs MIL W 119-104",
@@ -14318,7 +14274,7 @@
      {
       "jugador": "Naji Marshall",
       "posicion": "F",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -14420,10 +14376,8 @@
      "Road: 2-11"
     ],
     "lesiones": [
-     "Leaky Black: Day-To-Day (Ankle)",
-     "Domantas Sabonis: Day-To-Day (Thigh)",
+     "Leaky Black: Out (Ankle)",
      "Keegan Murray: Out (Ankle)",
-     "Daeqwon Plowden: Day-To-Day (Shoulder)",
      "Ben Simmons: Out (Achilles)"
     ],
     "ultimos_5": [
@@ -14641,7 +14595,7 @@
      {
       "jugador": "Domantas Sabonis",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -14895,7 +14849,7 @@
      {
       "jugador": "Leaky Black",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -14966,10 +14920,10 @@
      "Road: 5-11"
     ],
     "lesiones": [
-     "Al Horford: Day-To-Day (Back)",
-     "Stephen Curry: Day-To-Day (Elbow)",
+     "Charles Bassey: Day-To-Day (Illness)",
      "De'Anthony Melton: Out (Knee)",
      "Draymond Green: Out (Abdomen)",
+     "Stephen Curry: Day-To-Day (Elbow)",
      "Moses Moody: Out (Knee)"
     ],
     "ultimos_5": [
@@ -15442,7 +15396,7 @@
      {
       "jugador": "Charles Bassey",
       "posicion": "C",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -16025,5 +15979,5 @@
   "gamelog Johni Broome 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433569/gamelog",
   "gamelog Lawson Lovering 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4596528/gamelog"
  ],
- "generado_utc": "2026-12-23T20:53:21.452Z"
+ "generado_utc": "2026-12-24T00:12:39.270Z"
 }
