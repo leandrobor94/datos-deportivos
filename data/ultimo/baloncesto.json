@@ -3651,11 +3651,11 @@
      "Road: 11-3"
     ],
     "lesiones": [
+     "Jonathan Kuminga: Out (Foot)",
      "Donte DiVincenzo: Out (Achilles)",
      "Terrence Shannon Jr.: Out (Wrist)",
      "Bones Hyland: Out (Ankle)",
-     "Joan Beringer: Out (Knee)",
-     "Jonathan Kuminga: Day-To-Day (Foot)"
+     "Joan Beringer: Out (Knee)"
     ],
     "ultimos_5": [
      "2026-12-15 @ UTAH W 119-115",
@@ -3770,7 +3770,7 @@
      {
       "jugador": "Jonathan Kuminga",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -5257,5 +5257,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-25T17:37:34.542Z"
+ "generado_utc": "2026-12-25T19:27:13.203Z"
 }
