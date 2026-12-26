@@ -1089,9 +1089,9 @@
      "Road: 3-9"
     ],
     "lesiones": [
+     "Grayson Allen: Out (Knee)",
      "Coby White: Out (Groin)",
      "Moussa Diabate: Out (Concussion)",
-     "Grayson Allen: Day-To-Day (Knee)",
      "Kon Knueppel: Out (Hamstring)"
     ],
     "ultimos_5": [
@@ -1207,7 +1207,7 @@
      {
       "jugador": "Grayson Allen",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -8589,5 +8589,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-26T18:20:57.792Z"
+ "generado_utc": "2026-12-26T19:40:32.616Z"
 }
