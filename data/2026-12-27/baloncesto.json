@@ -544,9 +544,7 @@
      "Home: 14-2",
      "Road: 8-6"
     ],
-    "lesiones": [
-     "Jabari Smith Jr.: Day-To-Day (Ankle)"
-    ],
+    "lesiones": [],
     "ultimos_5": [
      "2026-12-15 vs NY L 113-107",
      "2026-12-17 vs MIL W 122-111",
@@ -711,7 +709,7 @@
      {
       "jugador": "Jabari Smith Jr.",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -6949,10 +6947,11 @@
      "Road: 11-6"
     ],
     "lesiones": [
-     "John Collins: Day-To-Day (Ankle)",
-     "Cade Cunningham: Out (Knee)",
+     "Taurean Prince: Out (Knee)",
+     "Tolu Smith: Day-To-Day (Knee)",
+     "John Collins: Out (Ankle)",
      "Jalen Duren: Out (Hamstring)",
-     "Taurean Prince: Out (Knee)"
+     "Cade Cunningham: Out (Knee)"
     ],
     "ultimos_5": [
      "2026-12-19 vs CLE W 118-109",
@@ -7271,7 +7270,7 @@
      {
       "jugador": "John Collins",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -7490,11 +7489,11 @@
      "Road: 10-5"
     ],
     "lesiones": [
+     "Corey Kispert: Out (Personal)",
      "Aaron Wiggins: Out (Achilles)",
      "Mouhamed Gueye: Out (Foot)",
      "CJ McCollum: Out (Calf)",
-     "Jalen Johnson: Out (Ankle)",
-     "Asa Newell: Out (Toe)"
+     "Jalen Johnson: Out (Ankle)"
     ],
     "ultimos_5": [
      "2026-12-18 @ DEN W 122-115",
@@ -7915,7 +7914,7 @@
      {
       "jugador": "Corey Kispert",
       "posicion": "F",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -12793,5 +12792,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-27T18:35:17.553Z"
+ "generado_utc": "2026-12-27T19:59:09.889Z"
 }
