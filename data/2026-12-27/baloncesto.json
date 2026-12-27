@@ -1088,9 +1088,9 @@
      "Road: 5-11"
     ],
     "lesiones": [
-     "Kyshawn George: Day-To-Day (Groin)",
-     "Anthony Davis: Day-To-Day (Back)",
      "Tristan Vukcevic: Out (Hip)",
+     "Will Riley: Day-To-Day (Head)",
+     "Kyshawn George: Out (Groin)",
      "Justin Champagnie: Out (Foot)",
      "Jamir Watkins: Out (Knee)"
     ],
@@ -1105,7 +1105,7 @@
      {
       "jugador": "Anthony Davis",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -1258,7 +1258,7 @@
      {
       "jugador": "Kyshawn George",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -1360,7 +1360,7 @@
      {
       "jugador": "Will Riley",
       "posicion": "G",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2166,9 +2166,9 @@
      "Road: 4-9"
     ],
     "lesiones": [
+     "Naz Reid: Out (Knee)",
+     "Moussa Diabate: Out (Concussion)",
      "Coby White: Out (Groin)",
-     "Moussa Diabate: Day-To-Day (Concussion)",
-     "Grayson Allen: Day-To-Day (Knee)",
      "Kon Knueppel: Out (Hamstring)"
     ],
     "ultimos_5": [
@@ -2182,7 +2182,7 @@
      {
       "jugador": "Naz Reid",
       "posicion": "C",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2284,7 +2284,7 @@
      {
       "jugador": "Grayson Allen",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2386,7 +2386,7 @@
      {
       "jugador": "Moussa Diabate",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -5340,7 +5340,7 @@
      "Road: 5-11"
     ],
     "lesiones": [
-     "Jusuf Nurkic: Day-To-Day (Foot)",
+     "Jusuf Nurkic: Out (Foot)",
      "Josh Green: Out (Ankle)",
      "Darryn Peterson: Out (Groin)"
     ],
@@ -5763,7 +5763,7 @@
      {
       "jugador": "Jusuf Nurkic",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -6416,6 +6416,7 @@
      "Road: 10-8"
     ],
     "lesiones": [
+     "Robert Williams III: Out (Rest)",
      "Damian Lillard: Out (Calf)",
      "Vit Krejci: Out (Ankle)",
      "Shaedon Sharpe: Out (Knee)"
@@ -8023,11 +8024,11 @@
      "Road: 15-2"
     ],
     "lesiones": [
-     "Victor Wembanyama: Day-To-Day (Ankle)",
+     "Jordan McLaughlin: Day-To-Day (Illness)",
+     "Victor Wembanyama: Out (Ankle)",
      "Maliq Brown: Day-To-Day (Lower Leg)",
      "Jayden Quaintance: Out (Knee)",
-     "De'Aaron Fox: Out (Hamstring)",
-     "Keldon Johnson: Out (Hamstring)"
+     "De'Aaron Fox: Out (Hamstring)"
     ],
     "ultimos_5": [
      "2026-12-19 vs CHI L 111-107",
@@ -8040,7 +8041,7 @@
      {
       "jugador": "Victor Wembanyama",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -12792,5 +12793,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-27T17:19:50.197Z"
+ "generado_utc": "2026-12-27T18:35:17.553Z"
 }
