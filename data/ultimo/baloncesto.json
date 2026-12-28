@@ -552,7 +552,7 @@
     "lesiones": [
      "Scottie Barnes: Out (Knee)",
      "Nate Bittle: Day-To-Day (Lower Leg)",
-     "Jamison Battle: Day-To-Day (Ankle)",
+     "Jamison Battle: Day-To-Day",
      "Trayce Jackson-Davis: Out (Ankle)",
      "Kawhi Leonard: Out (Knee)"
     ],
@@ -873,7 +873,7 @@
      {
       "jugador": "Jamison Battle",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3242,10 +3242,10 @@
      "Road: 11-4"
     ],
     "lesiones": [
+     "Jonathan Kuminga: Out (Shoulder)",
      "Joan Beringer: Out (Knee)",
      "Jaylen Clark: Out (Hamstring)",
      "Terrence Shannon Jr.: Out (Wrist)",
-     "Jonathan Kuminga: Out (Shoulder)",
      "Bones Hyland: Out (Ankle)"
     ],
     "ultimos_5": [
@@ -4292,5 +4292,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-28T21:26:33.347Z"
+ "generado_utc": "2026-12-28T23:30:35.468Z"
 }
