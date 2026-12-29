@@ -9,10 +9,10 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-29T00:30Z",
    "inicio_colombia": "2026-12-28 19:30",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Scotiabank Arena",
    "serie_temporada": [
-    "Series starts 12/28"
+    "Regular Season Series"
    ],
    "visitante": {
     "nombre": "New Orleans Pelicans",
@@ -22,13 +22,7 @@
      "Road: 4-10"
     ],
     "lesiones": [],
-    "ultimos_5": [
-     "2026-12-19 vs SAC L 123-112",
-     "2026-12-21 vs SA L 109-96",
-     "2026-12-22 vs MEM L 102-90",
-     "2026-12-24 vs OKC L 108-98",
-     "2026-12-26 @ BKN L 113-110"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Zion Williamson",
@@ -554,13 +548,7 @@
      "Trayce Jackson-Davis: Out (Ankle)",
      "Kawhi Leonard: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-19 vs GS W 115-112",
-     "2026-12-20 vs HOU W 108-106",
-     "2026-12-23 @ WSH L 109-102",
-     "2026-12-24 @ MEM L 141-104",
-     "2026-12-27 @ ORL L 94-84"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Scottie Barnes",
@@ -1076,7 +1064,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-29T01:00Z",
    "inicio_colombia": "2026-12-28 20:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "TD Garden",
    "serie_temporada": [
     "Regular Season Series"
@@ -1092,13 +1080,7 @@
      "Jaylon Tyson: Out (Ankle)",
      "Nae'Qwan Tomlin: Out (Back)"
     ],
-    "ultimos_5": [
-     "2026-12-19 @ DET L 118-109",
-     "2026-12-20 vs UTAH W 119-115",
-     "2026-12-22 vs NY W 107-100",
-     "2026-12-24 @ WSH W 125-112",
-     "2026-12-27 vs WSH W 123-104"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Donovan Mitchell",
@@ -1620,13 +1602,7 @@
      "Road: 10-6"
     ],
     "lesiones": [],
-    "ultimos_5": [
-     "2026-12-17 vs WSH W 119-114",
-     "2026-12-19 vs UTAH W 144-129",
-     "2026-12-21 vs DET W 118-115",
-     "2026-12-24 vs POR W 107-104 OT",
-     "2026-12-25 vs MIA W 131-85"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Jayson Tatum",
@@ -2148,7 +2124,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-29T02:00Z",
    "inicio_colombia": "2026-12-28 21:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Mortgage Matchup Center",
    "serie_temporada": [
     "Series tied 1-1"
@@ -2161,19 +2137,13 @@
      "Road: 5-12"
     ],
     "lesiones": [
+     "Stephen Curry: Out (Knee)",
      "Draymond Green: Out (Rest)",
      "De'Anthony Melton: Out (Knee)",
      "Al Horford: Out (Rest)",
-     "Stephen Curry: Out (Knee)",
      "Moses Moody: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-21 @ MIL W 116-101",
-     "2026-12-23 vs DAL L 128-118",
-     "2026-12-24 @ LAC L 114-109",
-     "2026-12-26 vs DEN L 116-108",
-     "2026-12-28 vs MIN W 105-104"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Brandin Podziemski",
@@ -2699,13 +2669,7 @@
      "Koa Peat: Out (Ankle)",
      "Mark Williams: Out (Shoulder)"
     ],
-    "ultimos_5": [
-     "2026-12-19 @ MIL W 119-113",
-     "2026-12-20 @ MEM W 105-96",
-     "2026-12-22 @ MIN W 119-113",
-     "2026-12-24 vs IND L 111-82",
-     "2026-12-27 @ DAL L 117-109"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Devin Booker",
@@ -3763,9 +3727,9 @@
      "Road: 11-6"
     ],
     "lesiones": [
+     "Rui Hachimura: Out (Illness)",
      "Trevon Brazile: Out (Thumb)",
-     "Spencer Jones: Out (Thumb)",
-     "Rui Hachimura: Day-To-Day (Illness)"
+     "Spencer Jones: Out (Thumb)"
     ],
     "ultimos_5": [
      "2026-12-20 vs LAL L 114-106",
@@ -3880,7 +3844,7 @@
      {
       "jugador": "Rui Hachimura",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4290,5 +4254,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-29T00:17:35.742Z"
+ "generado_utc": "2026-12-29T02:54:54.845Z"
 }
