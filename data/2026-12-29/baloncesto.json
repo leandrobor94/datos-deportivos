@@ -1103,9 +1103,9 @@
     "lesiones": [
      "Jonathan Isaac: Out (Knee)",
      "Paolo Banchero: Out (Ankle)",
-     "Jase Richardson: Out (Concussion)",
      "Franz Wagner: Out (Ankle)",
-     "Goga Bitadze: Out (Pectoral)"
+     "Goga Bitadze: Out (Pectoral)",
+     "Noah Penda: Out (Hamstring)"
     ],
     "ultimos_5": [
      "2026-12-20 @ ATL L 99-91",
@@ -1631,10 +1631,10 @@
      "Road: 5-9"
     ],
     "lesiones": [
-     "Moussa Diabate: Out (Concussion)",
+     "Kon Knueppel: Out (Hamstring)",
      "Coby White: Out (Groin)",
-     "Naz Reid: Day-To-Day (Knee)",
-     "Kon Knueppel: Out (Hamstring)"
+     "Moussa Diabate: Out (Concussion)",
+     "Naz Reid: Day-To-Day (Knee)"
     ],
     "ultimos_5": [
      "2026-12-19 vs POR L 119-108 OT",
@@ -8617,7 +8617,9 @@
      "Home: 14-3",
      "Road: 8-6"
     ],
-    "lesiones": [],
+    "lesiones": [
+     "Tari Eason: Day-To-Day (Thigh)"
+    ],
     "ultimos_5": [
      "2026-12-17 vs MIL W 122-111",
      "2026-12-19 @ MEM W 131-104",
@@ -8884,7 +8886,7 @@
      {
       "jugador": "Tari Eason",
       "posicion": "F",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -9621,5 +9623,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-29T18:43:00.998Z"
+ "generado_utc": "2026-12-29T20:57:09.677Z"
 }
