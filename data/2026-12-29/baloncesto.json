@@ -9,7 +9,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-30T00:00Z",
    "inicio_colombia": "2026-12-29 19:00",
-   "estado": "Scheduled",
+   "estado": "Halftime",
    "estadio": "State Farm Arena",
    "serie_temporada": [
     "CHI leads series 1-0"
@@ -22,17 +22,9 @@
      "Road: 7-8"
     ],
     "lesiones": [
-     "Zach Collins: Day-To-Day (Illness)",
-     "Nic Claxton: Day-To-Day (Foot)",
      "Jalen Smith: Out (Calf)"
     ],
-    "ultimos_5": [
-     "2026-12-19 @ SA W 111-107",
-     "2026-12-20 @ DAL L 128-107",
-     "2026-12-22 @ MIA L 128-122",
-     "2026-12-24 @ MIA W 143-110",
-     "2026-12-27 vs DET L 115-106"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Caleb Wilson",
@@ -343,7 +335,7 @@
      {
       "jugador": "Nic Claxton",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -554,19 +546,13 @@
      "Road: 10-6"
     ],
     "lesiones": [
-     "CJ McCollum: Out (Calf)",
      "Mouhamed Gueye: Out (Foot)",
      "Aaron Wiggins: Out (Achilles)",
      "Jalen Johnson: Out (Ankle)",
-     "Corey Kispert: Day-To-Day (Personal)"
+     "Asa Newell: Out (Toe)",
+     "Henri Veesaar: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-20 vs ORL W 99-91",
-     "2026-12-21 vs OKC L 120-110",
-     "2026-12-24 vs DET W 129-102",
-     "2026-12-26 vs CHA L 111-107",
-     "2026-12-28 @ SA L 132-96"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Dyson Daniels",
@@ -877,7 +863,7 @@
      {
       "jugador": "CJ McCollum",
       "posicion": "G",
-      "lesion": "Out",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -979,7 +965,7 @@
      {
       "jugador": "Corey Kispert",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -1088,7 +1074,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-30T00:00Z",
    "inicio_colombia": "2026-12-29 19:00",
-   "estado": "Scheduled",
+   "estado": "Halftime",
    "estadio": "Spectrum Center",
    "serie_temporada": [
     "CHA leads series 1-0"
@@ -1107,13 +1093,7 @@
      "Goga Bitadze: Out (Pectoral)",
      "Noah Penda: Out (Hamstring)"
     ],
-    "ultimos_5": [
-     "2026-12-20 @ ATL L 99-91",
-     "2026-12-22 vs SAC W 136-103",
-     "2026-12-24 vs CHA L 129-114",
-     "2026-12-27 vs TOR W 94-84",
-     "2026-12-27 vs MIL W 113-92"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Franz Wagner",
@@ -1632,22 +1612,14 @@
     ],
     "lesiones": [
      "Kon Knueppel: Out (Hamstring)",
-     "Coby White: Out (Groin)",
-     "Moussa Diabate: Out (Concussion)",
-     "Naz Reid: Day-To-Day (Knee)"
+     "Coby White: Out (Groin)"
     ],
-    "ultimos_5": [
-     "2026-12-19 vs POR L 119-108 OT",
-     "2026-12-22 vs PHI W 107-96",
-     "2026-12-24 @ ORL W 129-114",
-     "2026-12-26 @ ATL W 111-107",
-     "2026-12-27 @ MIA W 129-123"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Naz Reid",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -1851,7 +1823,7 @@
      {
       "jugador": "Moussa Diabate",
       "posicion": "F",
-      "lesion": "Out",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2164,7 +2136,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-30T00:00Z",
    "inicio_colombia": "2026-12-29 19:00",
-   "estado": "Scheduled",
+   "estado": "Halftime",
    "estadio": "Gainbridge Fieldhouse",
    "serie_temporada": [
     "IND leads series 1-0"
@@ -2177,19 +2149,11 @@
      "Road: 1-14"
     ],
     "lesiones": [
-     "Baba Miller: Day-To-Day (Foot)",
-     "Isaiah Jackson: Out (Illness)",
-     "Darius Garland: Day-To-Day (Ankle)",
+     "Darius Garland: Out (Ankle)",
      "Bradley Beal: Out (Knee)",
      "Jordan Miller: Out (Shoulder)"
     ],
-    "ultimos_5": [
-     "2026-12-21 vs IND L 132-124",
-     "2026-12-22 vs DEN L 126-88",
-     "2026-12-24 vs GS W 114-109",
-     "2026-12-27 vs MEM L 122-100",
-     "2026-12-28 vs PHI L 119-117"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Brandon Ingram",
@@ -2245,7 +2209,7 @@
      {
       "jugador": "Darius Garland",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2602,7 +2566,7 @@
      {
       "jugador": "Baba Miller",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2708,19 +2672,11 @@
      "Road: 8-10"
     ],
     "lesiones": [
-     "Jarace Walker: Day-To-Day (Illness)",
-     "Pascal Siakam: Day-To-Day (Personal)",
      "Tyrese Haliburton: Out (Hamstring)",
      "Quenton Jackson: Out (Foot)",
      "Ben Sheppard: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-21 @ LAC W 132-124",
-     "2026-12-22 @ LAL L 109-108",
-     "2026-12-24 @ PHX W 111-82",
-     "2026-12-26 @ UTAH W 118-114",
-     "2026-12-28 @ DEN L 125-102"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Andrew Nembhard",
@@ -2827,7 +2783,7 @@
      {
       "jugador": "Pascal Siakam",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3237,7 +3193,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-30T01:00Z",
    "inicio_colombia": "2026-12-29 20:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "American Airlines Center",
    "serie_temporada": [
     "DAL leads series 1-0"
@@ -3250,13 +3206,7 @@
      "Road: 7-7"
     ],
     "lesiones": [],
-    "ultimos_5": [
-     "2026-12-20 vs SAC W 119-107",
-     "2026-12-22 vs CHI W 128-122",
-     "2026-12-24 vs CHI L 143-110",
-     "2026-12-25 @ BOS L 131-85",
-     "2026-12-27 vs CHA L 129-123"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Davion Mitchell",
@@ -3784,13 +3734,7 @@
      "Dereck Lively II: Out (Foot)",
      "Jett Howard: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-18 @ PHI L 111-108",
-     "2026-12-20 vs CHI W 128-107",
-     "2026-12-23 @ GS W 128-118",
-     "2026-12-24 @ SAC W 117-111",
-     "2026-12-27 vs PHX W 117-109"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Cooper Flagg",
@@ -4305,7 +4249,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-30T01:00Z",
    "inicio_colombia": "2026-12-29 20:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "FedExForum",
    "serie_temporada": [
     "SA leads series 1-0"
@@ -4318,24 +4262,17 @@
      "Road: 15-2"
     ],
     "lesiones": [
-     "Jordan McLaughlin: Day-To-Day (Illness)",
-     "Victor Wembanyama: Day-To-Day (Ankle)",
      "Maliq Brown: Day-To-Day (Lower Leg)",
      "Jayden Quaintance: Out (Knee)",
-     "De'Aaron Fox: Out (Hamstring)"
+     "De'Aaron Fox: Out (Hamstring)",
+     "Keldon Johnson: Out (Hamstring)"
     ],
-    "ultimos_5": [
-     "2026-12-21 @ NO W 109-96",
-     "2026-12-22 vs MIL W 118-103",
-     "2026-12-24 @ BKN W 94-90",
-     "2026-12-25 @ NY W 93-91",
-     "2026-12-28 vs ATL W 132-96"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Victor Wembanyama",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4849,19 +4786,13 @@
      "Road: 13-4"
     ],
     "lesiones": [
+     "Kris Murray: Out (Back)",
      "Quinten Post: Out (Ankle)",
-     "Kris Murray: Day-To-Day (Back)",
      "Karim Lopez: Out (Hamstring)",
      "Lawson Lovering: Day-To-Day (Toe)",
      "Ty Jerome: Out (Hamstring)"
     ],
-    "ultimos_5": [
-     "2026-12-20 vs PHX L 105-96",
-     "2026-12-22 @ NO W 102-90",
-     "2026-12-24 vs TOR W 141-104",
-     "2026-12-27 @ LAC W 122-100",
-     "2026-12-28 @ LAL L 110-98"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Cam Spencer",
@@ -5019,7 +4950,7 @@
      {
       "jugador": "Kris Murray",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -5383,7 +5314,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-30T01:00Z",
    "inicio_colombia": "2026-12-29 20:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Paycom Center",
    "serie_temporada": [
     "MIL leads series 1-0"
@@ -5401,13 +5332,7 @@
      "Kyle Kuzma: Out (Abdomen)",
      "Myles Turner: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-19 vs PHX L 119-113",
-     "2026-12-21 vs GS L 116-101",
-     "2026-12-22 @ SA L 118-103",
-     "2026-12-24 vs MIN L 104-96",
-     "2026-12-27 @ ORL L 113-92"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Tyler Herro",
@@ -5935,13 +5860,7 @@
      "Thomas Sorber: Out (Knee)",
      "Cason Wallace: Out (Shoulder)"
     ],
-    "ultimos_5": [
-     "2026-12-21 @ ATL W 120-110",
-     "2026-12-23 vs DET L 127-117",
-     "2026-12-24 @ NO W 108-98",
-     "2026-12-26 @ MIN W 114-107",
-     "2026-12-27 @ HOU W 119-102"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Shai Gilgeous-Alexander",
@@ -6995,7 +6914,6 @@
      "Road: 10-9"
     ],
     "lesiones": [
-     "Donovan Clingan: Day-To-Day (Ankle)",
      "Vit Krejci: Out (Ankle)",
      "Shaedon Sharpe: Out (Knee)"
     ],
@@ -7316,7 +7234,7 @@
      {
       "jugador": "Donovan Clingan",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -9622,5 +9540,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-29T21:55:05.638Z"
+ "generado_utc": "2026-12-30T01:18:33.614Z"
 }
