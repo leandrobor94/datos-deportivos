@@ -5349,8 +5349,11 @@
      "Road: 8-7"
     ],
     "lesiones": [
-     "Julian Phillips: Day-To-Day (Hamstring)",
-     "Tari Eason: Day-To-Day (Thigh)"
+     "Tari Eason: Day-To-Day (Thigh)",
+     "Fred VanVleet: Out (Knee)",
+     "Alperen Sengun: Day-To-Day (Hand)",
+     "Kevin Durant: Out (Rest)",
+     "Julian Phillips: Day-To-Day (Hamstring)"
     ],
     "ultimos_5": [
      "2026-12-19 @ MEM W 131-104",
@@ -5363,7 +5366,7 @@
      {
       "jugador": "Alperen Sengun",
       "posicion": "C",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -5414,7 +5417,7 @@
      {
       "jugador": "Kevin Durant",
       "posicion": "F",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -5567,7 +5570,7 @@
      {
       "jugador": "Fred VanVleet",
       "posicion": "G",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -5829,11 +5832,11 @@
      "Road: 5-13"
     ],
     "lesiones": [
+     "Gary Payton II: Day-To-Day (Knee)",
      "Will Richard: Day-To-Day (Back)",
      "De'Anthony Melton: Out (Knee)",
      "Stephen Curry: Out (Knee)",
-     "Anthony Davis: Out (Not Injury Related)",
-     "Jimmy Butler III: Out (Knee)"
+     "Anthony Davis: Out (Not Injury Related)"
     ],
     "ultimos_5": [
      "2026-12-23 vs DAL L 128-118",
@@ -6358,5 +6361,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-30T20:25:38.264Z"
+ "generado_utc": "2026-12-30T21:39:09.346Z"
 }
