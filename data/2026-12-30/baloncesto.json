@@ -1095,11 +1095,11 @@
      "Road: 5-12"
     ],
     "lesiones": [
+     "Draymond Green: Out (Not Injury Related)",
      "Will Riley: Out (Head)",
      "Kyshawn George: Out (Groin)",
      "Felix Okpara: Day-To-Day (Foot)",
-     "Kristaps Porzingis: Out (Illness)",
-     "Moses Moody: Out (Knee)"
+     "Kristaps Porzingis: Out (Illness)"
     ],
     "ultimos_5": [
      "2026-12-20 @ BKN L 105-102",
@@ -1367,7 +1367,7 @@
      {
       "jugador": "Draymond Green",
       "posicion": "PF",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2700,6 +2700,8 @@
      "Road: 7-9"
     ],
     "lesiones": [
+     "Zach Collins: Day-To-Day (Illness)",
+     "Nic Claxton: Day-To-Day (Foot)",
      "Jalen Smith: Out (Calf)"
     ],
     "ultimos_5": [
@@ -3019,7 +3021,7 @@
      {
       "jugador": "Nic Claxton",
       "posicion": "C",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3243,7 +3245,8 @@
      "Road: 11-5"
     ],
     "lesiones": [
-     "Jaylen Brown: Day-To-Day (Hamstring)",
+     "Joel Embiid: Out (Ankle)",
+     "LeBron James: Out (Back)",
      "Ariel Hukporti: Out (Achilles)"
     ],
     "ultimos_5": [
@@ -3359,7 +3362,7 @@
      {
       "jugador": "LeBron James",
       "posicion": "F",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3410,7 +3413,7 @@
      {
       "jugador": "Joel Embiid",
       "posicion": "C",
-      "lesion": null,
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3461,7 +3464,7 @@
      {
       "jugador": "Jaylen Brown",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -4800,6 +4803,7 @@
      "Road: 6-11"
     ],
     "lesiones": [
+     "Jaxson Hayes: Day-To-Day (Knee)",
      "Jusuf Nurkic: Out (Foot)",
      "Josh Green: Out (Ankle)",
      "Darryn Peterson: Out (Groin)"
@@ -5121,7 +5125,7 @@
      {
       "jugador": "Jaxson Hayes",
       "posicion": "C",
-      "lesion": null,
+      "lesion": "Day-To-Day",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -6354,5 +6358,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-30T18:22:53.434Z"
+ "generado_utc": "2026-12-30T20:25:38.264Z"
 }
