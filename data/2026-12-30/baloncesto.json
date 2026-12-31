@@ -9,7 +9,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-31T00:00Z",
    "inicio_colombia": "2026-12-30 19:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Little Caesars Arena",
    "serie_temporada": [
     "DET leads series 1-0"
@@ -22,16 +22,10 @@
      "Road: 4-11"
     ],
     "lesiones": [
-     "Saddiq Bey: Out (Illness)",
-     "Michael Porter Jr.: Day-To-Day (Illness)"
+     "Michael Porter Jr.: Out (Illness)",
+     "Saddiq Bey: Out (Illness)"
     ],
-    "ultimos_5": [
-     "2026-12-21 vs SA L 109-96",
-     "2026-12-22 vs MEM L 102-90",
-     "2026-12-24 vs OKC L 108-98",
-     "2026-12-26 @ BKN L 113-110",
-     "2026-12-29 @ TOR L 108-95"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Zion Williamson",
@@ -87,7 +81,7 @@
      {
       "jugador": "Michael Porter Jr.",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -554,18 +548,11 @@
     ],
     "lesiones": [
      "Ugonna Onyenso: Day-To-Day (Knee)",
-     "Tolu Smith: Day-To-Day (Knee)",
-     "Jalen Duren: Out (Hamstring)",
      "John Collins: Out (Ankle)",
-     "Taurean Prince: Out (Knee)"
+     "Taurean Prince: Out (Knee)",
+     "Cade Cunningham: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-21 @ BOS L 118-115",
-     "2026-12-23 @ OKC W 127-117",
-     "2026-12-24 @ ATL L 129-102",
-     "2026-12-27 @ CHI W 115-106",
-     "2026-12-28 vs POR W 104-97"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Cade Cunningham",
@@ -978,7 +965,7 @@
      {
       "jugador": "Jalen Duren",
       "posicion": "C",
-      "lesion": "Out",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -1082,7 +1069,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-31T00:30Z",
    "inicio_colombia": "2026-12-30 19:30",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Scotiabank Arena",
    "serie_temporada": [
     "WSH leads series 2-1"
@@ -1101,13 +1088,7 @@
      "Felix Okpara: Day-To-Day (Foot)",
      "Kristaps Porzingis: Out (Illness)"
     ],
-    "ultimos_5": [
-     "2026-12-20 @ BKN L 105-102",
-     "2026-12-23 vs TOR W 109-102",
-     "2026-12-24 vs CLE L 125-112",
-     "2026-12-26 vs POR W 123-113",
-     "2026-12-27 @ CLE L 123-104"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "AJ Dybantsa",
@@ -1629,19 +1610,12 @@
      "Road: 5-11"
     ],
     "lesiones": [
-     "Nate Bittle: Day-To-Day (Lower Leg)",
-     "Immanuel Quickley: Day-To-Day (Finger)",
+     "Immanuel Quickley: Out (Finger)",
      "Scottie Barnes: Out (Knee)",
      "Trayce Jackson-Davis: Out (Ankle)",
      "Kawhi Leonard: Out (Knee)"
     ],
-    "ultimos_5": [
-     "2026-12-20 vs HOU W 108-106",
-     "2026-12-23 @ WSH L 109-102",
-     "2026-12-24 @ MEM L 141-104",
-     "2026-12-27 @ ORL L 94-84",
-     "2026-12-29 vs NO W 108-95"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Scottie Barnes",
@@ -1748,7 +1722,7 @@
      {
       "jugador": "Immanuel Quickley",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -2700,8 +2674,6 @@
      "Road: 7-9"
     ],
     "lesiones": [
-     "Zach Collins: Day-To-Day (Illness)",
-     "Nic Claxton: Day-To-Day (Foot)",
      "Jalen Smith: Out (Calf)"
     ],
     "ultimos_5": [
@@ -3021,7 +2993,7 @@
      {
       "jugador": "Nic Claxton",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3777,8 +3749,8 @@
      "Road: 8-7"
     ],
     "lesiones": [
-     "Dillon Brooks: Out (Knee)",
      "Koa Peat: Out (Ankle)",
+     "Dillon Brooks: Out (Knee)",
      "Mark Williams: Out (Shoulder)"
     ],
     "ultimos_5": [
@@ -4322,9 +4294,9 @@
      "Road: 8-8"
     ],
     "lesiones": [
+     "Mohamed Diawara: Out (Calf)",
      "Miles McBride: Out (Groin)",
-     "Tyler Nickel: Day-To-Day (Hamstring)",
-     "Mohamed Diawara: Out (Calf)"
+     "Tyler Nickel: Day-To-Day (Hamstring)"
     ],
     "ultimos_5": [
      "2026-12-19 @ WSH L 108-105",
@@ -5832,7 +5804,7 @@
      "Road: 5-13"
     ],
     "lesiones": [
-     "Gary Payton II: Day-To-Day (Knee)",
+     "Gary Payton II: Out (Knee)",
      "Will Richard: Day-To-Day (Back)",
      "De'Anthony Melton: Out (Knee)",
      "Stephen Curry: Out (Knee)",
@@ -6361,5 +6333,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-30T21:39:09.346Z"
+ "generado_utc": "2026-12-31T00:59:28.971Z"
 }
