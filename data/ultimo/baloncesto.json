@@ -38,7 +38,7 @@
         "pj": 5,
         "min": 32,
         "pts": 29.8,
-        "reb": 12.8,
+        "reb": 12.6,
         "ast": 1.6,
         "triples": 1.8
        },
@@ -46,7 +46,7 @@
         "pj": 10,
         "min": 33,
         "pts": 31.8,
-        "reb": 13.5,
+        "reb": 13.4,
         "ast": 2.4,
         "triples": 2
        },
@@ -54,7 +54,7 @@
         "pj": 20,
         "min": 33.55,
         "pts": 33.45,
-        "reb": 13.25,
+        "reb": 13.2,
         "ast": 2.7,
         "triples": 2.4
        },
@@ -62,7 +62,7 @@
         "pj": 37,
         "min": 30.57,
         "pts": 29.7,
-        "reb": 11.95,
+        "reb": 11.92,
         "ast": 2.86,
         "triples": 1.95
        }
@@ -77,7 +77,7 @@
        "2026-12-24 vs BKN: 34min 25p 16r 0a 1t",
        "2026-12-25 vs NY: 35min 41p 13r 0a 2t",
        "2026-12-30 vs MEM: 28min 25p 9r 4a 3t",
-       "2026-12-31 vs CHA: 28min 31p 14r 3a 3t"
+       "2026-12-31 vs CHA: 28min 31p 13r 3a 3t"
       ]
      },
      {
@@ -4261,7 +4261,7 @@
    "nota": "regular-season",
    "inicio_utc": "2026-12-31T21:00Z",
    "inicio_colombia": "2026-12-31 16:00",
-   "estado": "Scheduled",
+   "estado": "In Progress",
    "estadio": "Target Center",
    "serie_temporada": [
     "MIN leads series 1-0"
@@ -4279,13 +4279,7 @@
      "Trevon Brazile: Out (Thumb)",
      "Spencer Jones: Out (Thumb)"
     ],
-    "ultimos_5": [
-     "2026-12-22 @ LAC W 126-88",
-     "2026-12-24 @ LAL W 132-110",
-     "2026-12-26 @ GS W 116-108",
-     "2026-12-28 vs IND W 125-102",
-     "2026-12-29 vs MIN L 113-101"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Jamal Murray",
@@ -4813,13 +4807,7 @@
      "Joan Beringer: Out (Knee)",
      "Terrence Shannon Jr.: Out (Wrist)"
     ],
-    "ultimos_5": [
-     "2026-12-22 vs PHX L 119-113",
-     "2026-12-24 @ MIL W 104-96",
-     "2026-12-26 vs OKC L 114-107",
-     "2026-12-28 @ GS L 105-104",
-     "2026-12-29 @ DEN W 113-101"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Jaden McDaniels",
@@ -9521,5 +9509,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2026-12-31T20:41:01.047Z"
+ "generado_utc": "2026-12-31T21:30:53.354Z"
 }
