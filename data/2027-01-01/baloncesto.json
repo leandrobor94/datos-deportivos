@@ -5344,9 +5344,9 @@
      "Road: 11-6"
     ],
     "lesiones": [
-     "Mitchell Robinson: Day-To-Day (Rest)",
-     "Devin Carter: Day-To-Day (Wrist)",
-     "Jayson Tatum: Day-To-Day (Rest)"
+     "Devin Carter: Out (Wrist)",
+     "Mitchell Robinson: Out (Rest)",
+     "Jayson Tatum: Out (Rest)"
     ],
     "ultimos_5": [
      "2026-12-21 vs DET W 118-115",
@@ -5359,7 +5359,7 @@
      {
       "jugador": "Jayson Tatum",
       "posicion": "F",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -5665,7 +5665,7 @@
      {
       "jugador": "Mitchell Robinson",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -6405,5 +6405,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2027-01-01T18:48:49.997Z"
+ "generado_utc": "2027-01-01T20:59:42.169Z"
 }
