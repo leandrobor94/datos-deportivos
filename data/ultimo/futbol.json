@@ -1,10 +1,10 @@
 {
  "fuente": "FotMob (fotmob.com)",
- "fecha": "2026-12-31",
+ "fecha": "2027-01-01",
  "partidos": [],
  "errores": [
   "calendario 403 https://www.fotmob.com/api/data/matches?date=20270101",
-  "calendario 403 https://www.fotmob.com/api/data/matches?date=20261231"
+  "calendario 403 https://www.fotmob.com/api/data/matches?date=20270102"
  ],
- "generado_utc": "2027-01-01T01:21:30.877Z"
+ "generado_utc": "2027-01-01T18:48:47.823Z"
 }
