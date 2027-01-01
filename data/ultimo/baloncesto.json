@@ -555,11 +555,11 @@
      "Road: 5-13"
     ],
     "lesiones": [
+     "Will Riley: Out (Head)",
      "Draymond Green: Out (Not Injury Related)",
      "Tristan Vukcevic: Out (Hip)",
      "Kristaps Porzingis: Out (Illness)",
-     "Will Riley: Day-To-Day (Head)",
-     "Alex Sarr: Day-To-Day (Thumb)"
+     "Kyshawn George: Out (Groin)"
     ],
     "ultimos_5": [
      "2026-12-23 vs TOR W 109-102",
@@ -776,7 +776,7 @@
      {
       "jugador": "Alex Sarr",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -929,7 +929,7 @@
      {
       "jugador": "Will Riley",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -6405,5 +6405,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2027-01-01T20:59:42.169Z"
+ "generado_utc": "2027-01-01T21:48:35.369Z"
 }
