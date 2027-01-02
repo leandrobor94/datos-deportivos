@@ -1,27 +1,27 @@
 {
  "futbol": {
-  "fecha": "2027-01-01",
-  "generado_utc": "2027-01-02T01:10:46.103Z",
+  "fecha": "2027-01-02",
+  "generado_utc": "2027-01-02T17:21:08.206Z",
   "partidos": 0,
   "errores": 2,
   "primeros_errores": [
-   "calendario 403 https://www.fotmob.com/api/data/matches?date=20270102",
-   "calendario 403 https://www.fotmob.com/api/data/matches?date=20270101"
+   "calendario 403 https://www.fotmob.com/api/data/matches?date=20270103",
+   "calendario 403 https://www.fotmob.com/api/data/matches?date=20270102"
   ],
-  "segundos": 10
+  "segundos": 9
  },
  "beisbol": {
-  "fecha": "2027-01-01",
-  "generado_utc": "2027-01-02T01:10:46.315Z",
+  "fecha": "2027-01-02",
+  "generado_utc": "2027-01-02T17:21:08.347Z",
   "partidos": 0,
   "errores": 0,
   "primeros_errores": [],
   "segundos": 0
  },
  "baloncesto": {
-  "fecha": "2027-01-01",
-  "generado_utc": "2027-01-02T01:10:48.032Z",
-  "partidos": 6,
+  "fecha": "2027-01-02",
+  "generado_utc": "2027-01-02T17:21:09.847Z",
+  "partidos": 10,
   "errores": 0,
   "primeros_errores": [],
   "segundos": 2
