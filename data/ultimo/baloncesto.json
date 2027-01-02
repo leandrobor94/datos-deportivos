@@ -9,7 +9,7 @@
    "nota": "regular-season",
    "inicio_utc": "2027-01-02T18:00Z",
    "inicio_colombia": "2027-01-02 13:00",
-   "estado": "Scheduled",
+   "estado": "Halftime",
    "estadio": "Spectrum Center",
    "serie_temporada": [
     "CHA leads series 1-0"
@@ -22,19 +22,12 @@
      "Road: 5-10"
     ],
     "lesiones": [
-     "Craig Porter Jr.: Day-To-Day (Illness)",
-     "Jaylon Tyson: Out (Ankle)",
-     "Jarrett Allen: Day-To-Day (Knee)",
+     "Jarrett Allen: Out (Knee)",
+     "Craig Porter Jr.: Out (Illness)",
      "Ernest Udeh Jr.: Day-To-Day (Personal)",
      "Nae'Qwan Tomlin: Out (Back)"
     ],
-    "ultimos_5": [
-     "2026-12-22 vs NY W 107-100",
-     "2026-12-24 @ WSH W 125-112",
-     "2026-12-27 vs WSH W 123-104",
-     "2026-12-29 @ BOS L 134-120",
-     "2026-12-31 vs LAC W 135-123"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Donovan Mitchell",
@@ -243,7 +236,7 @@
      {
       "jugador": "Jarrett Allen",
       "posicion": "C",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -345,7 +338,7 @@
      {
       "jugador": "Jaylon Tyson",
       "posicion": "G",
-      "lesion": "Out",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -447,7 +440,7 @@
      {
       "jugador": "Craig Porter Jr.",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": "Out",
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -560,13 +553,7 @@
      "Kon Knueppel: Out (Hamstring)",
      "Coby White: Out (Groin)"
     ],
-    "ultimos_5": [
-     "2026-12-24 @ ORL W 129-114",
-     "2026-12-26 @ ATL W 111-107",
-     "2026-12-27 @ MIA W 129-123",
-     "2026-12-30 vs ORL W 102-79",
-     "2026-12-31 vs SA L 115-93"
-    ],
+    "ultimos_5": [],
     "rotacion": [
      {
       "jugador": "Naz Reid",
@@ -3195,8 +3182,7 @@
      "Road: 7-9"
     ],
     "lesiones": [
-     "Pelle Larsson: Day-To-Day (Ankle)",
-     "Tim Hardaway Jr.: Day-To-Day (Illness)"
+     "Simone Fontecchio: Day-To-Day (Toe)"
     ],
     "ultimos_5": [
      "2026-12-24 vs CHI L 143-110",
@@ -3362,7 +3348,7 @@
      {
       "jugador": "Pelle Larsson",
       "posicion": "G",
-      "lesion": "Day-To-Day",
+      "lesion": null,
       "promedios": {
        "ult5": {
         "pj": 5,
@@ -3725,10 +3711,7 @@
      "Home: 4-16",
      "Road: 4-12"
     ],
-    "lesiones": [
-     "Herbert Jones: Day-To-Day (Ankle)",
-     "Michael Porter Jr.: Day-To-Day"
-    ],
+    "lesiones": [],
     "ultimos_5": [
      "2026-12-24 vs OKC L 108-98",
      "2026-12-26 @ BKN L 113-110",
@@ -4270,10 +4253,10 @@
      "Road: 9-6"
     ],
     "lesiones": [
-     "Daniel Gafford: Day-To-Day (Knee)",
-     "Caleb Martin: Day-To-Day (Ankle)",
-     "Cooper Flagg: Day-To-Day (Arm)",
      "Tobi Lawal: Out (Ankle)",
+     "Cooper Flagg: Day-To-Day (Arm)",
+     "Caleb Martin: Day-To-Day (Ankle)",
+     "Daniel Gafford: Day-To-Day (Knee)",
      "Kyrie Irving: Out (Knee)"
     ],
     "ultimos_5": [
@@ -5832,6 +5815,7 @@
     ],
     "lesiones": [
      "Josh Giddey: Day-To-Day (Back)",
+     "Dailyn Swain: Out (Ankle)",
      "Tobe Awaka: Day-To-Day (Shoulder)",
      "Jalen Smith: Out (Calf)"
     ],
@@ -6376,8 +6360,8 @@
      "Road: 6-11"
     ],
     "lesiones": [
+     "Ace Bailey: Out (Hip)",
      "Jaxson Hayes: Day-To-Day (Knee)",
-     "Ace Bailey: Day-To-Day (Hip)",
      "Josh Green: Out (Ankle)",
      "Jusuf Nurkic: Out (Foot)",
      "Chucky Hepburn: Day-To-Day (Undisclosed)"
@@ -10662,5 +10646,5 @@
   }
  ],
  "errores": [],
- "generado_utc": "2027-01-02T17:21:09.847Z"
+ "generado_utc": "2027-01-02T19:06:51.823Z"
 }

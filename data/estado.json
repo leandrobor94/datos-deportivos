@@ -1,7 +1,7 @@
 {
  "futbol": {
   "fecha": "2027-01-02",
-  "generado_utc": "2027-01-02T17:21:08.206Z",
+  "generado_utc": "2027-01-02T19:06:47.589Z",
   "partidos": 0,
   "errores": 2,
   "primeros_errores": [
@@ -12,7 +12,7 @@
  },
  "beisbol": {
   "fecha": "2027-01-02",
-  "generado_utc": "2027-01-02T17:21:08.347Z",
+  "generado_utc": "2027-01-02T19:06:47.831Z",
   "partidos": 0,
   "errores": 0,
   "primeros_errores": [],
@@ -20,10 +20,10 @@
  },
  "baloncesto": {
   "fecha": "2027-01-02",
-  "generado_utc": "2027-01-02T17:21:09.847Z",
+  "generado_utc": "2027-01-02T19:06:51.823Z",
   "partidos": 10,
   "errores": 0,
   "primeros_errores": [],
-  "segundos": 2
+  "segundos": 4
  }
 }
